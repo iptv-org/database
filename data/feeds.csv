@@ -502,6 +502,9 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 51RadioTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 54UnityTV.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 555.ru,SD,SD,,TRUE,s/UA-43;c/RU,Europe/Moscow,rus,576i
+570Barcelona.uk,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,480i
+570League1.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+570Premierleague.uk,SD,SD,,TRUE,c/UK;c/IE,Europe/London,eng,480i
 5AABTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,pan,480i
 5Action.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
 5Action.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -8306,10 +8309,12 @@ Chillayo.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 ChiloeRed25.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 ChinaArabTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara;zho,576i
 ChinaChannel.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
+ChinaenVivo.cn,SD,SD,,TRUE,r/NAM;r/HISPAM,Asia/Shanghai,zho;spa,1080p
 ChinaMovieChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 ChinaTravel.cn,SD,SD,,TRUE,r/AMER;r/APAC;r/EMEA,Asia/Shanghai,zho;eng,1080p
 ChinaWeatherChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 ChinchaTV.pe,SD,SD,,TRUE,ct/PECAA,America/Lima,spa,480i
+ChineMerveille.cn,SD,SD,,TRUE,r/NAM;r/EMEA,Asia/Shanghai,zho;fra,1080p
 ChineseDrama.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,yue,576i
 ChineseOperaChannel.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,yue,576i
 ChineseSpecialityChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
@@ -8811,6 +8816,7 @@ CliqueTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 ClitelHD.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 ClixTV.us,SD,SD,,TRUE,c/US,Europe/Rome,eng,480i
 CLOGTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
+CloseUpChina.cn,SD,SD,,TRUE,r/ARAB,Asia/Shanghai,zho;ara,1080p
 CloudflareTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CloudserverCloudFM.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 CloudserverLatamCSTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
@@ -15463,6 +15469,11 @@ Go3Sport3.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,est;lav;lit,576i
 Go3Sport4.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,est;lav;lit,576i
 Go3SportOpen.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,est;lav;lit,576i
 Goa365.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,kok,576i
+GoalUK.uk,4K,4K,,FALSE,c/UK;c/IE,Europe/London,eng,2160p
+GoalUK.uk,8K,8K,,FALSE,c/UK;c/IE,Europe/London,eng,4320p
+GoalUK.uk,France,France,,FALSE,c/FR,Europe/Paris,fra,480i
+GoalUK.uk,Germany,Germany,,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,480i
+GoalUK.uk,GermanyHD,Germany HD,,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,1080i
 GoalUK.uk,UK,UK,,TRUE,c/UK;c/IE,Europe/London,eng,480i
 GoalZone.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
 GobanimoTV.so,SD,SD,,TRUE,c/SO,Africa/Mogadishu,som,576i
@@ -19648,6 +19659,7 @@ KawanuaTV.id,SD,SD,,TRUE,ct/IDMDC,Asia/Makassar,ind,576i
 Kay2HD.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
 KayesTV.ml,SD,SD,,TRUE,c/ML,Africa/Brazzaville,fra,576i
 KayhanTV.af,SD,SD,,TRUE,c/AF,Asia/Kabul,pus,576i
+KayiTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 KayoPops.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 KayTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 KazakhTV.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz,576i
@@ -22018,6 +22030,7 @@ MakroDigitalTelevision.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 MakulaKiKa.ug,SD,SD,,TRUE,c/UG,Africa/Kampala,lug,576i
 MakulaTV.ug,SD,SD,,TRUE,c/UG,Africa/Kampala,lug,576i
 MalabarChannel.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
+MalabarChannelLive.in,SD,SD,,TRUE,s/IN-KL,Asia/Kolkata,mal,720p
 MalabarPlus.in,SD,SD,,TRUE,s/IN-KL,Asia/Kolkata,mal,720p
 MalabarVision.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
 Malaga24h.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
@@ -22305,6 +22318,7 @@ MAXKids.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 MaxMovie.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 MaxMovies.in,HD,HD,,TRUE,c/IN,Asia/Kolkata,tam,1080p
 MaxMusic.in,HD,HD,,TRUE,c/IN,Asia/Kolkata,tam,1080p
+MaxOne.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 MaxPlusTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 MAXReels.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 MaxSport1.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
@@ -23634,6 +23648,7 @@ Moji.id,HD,HD,,FALSE,c/ID,Asia/Jakarta,ind,1080i
 Moji.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind;eng,576i
 MojitoTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 MojoTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tel,576i
+MojTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,ara,576i
 MokadamTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 MolahitsTV.es,SD,SD,,TRUE,ct/ESSBP,Europe/Madrid,cat,576i
 MolaTV1.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
@@ -24960,6 +24975,7 @@ NativaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 NativaTV.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,576i
 NativaTVSatipo.pe,SD,SD,,TRUE,ct/PESIP,America/Lima,spa,480i
 NativityTV.ps,SD,SD,,TRUE,c/PS,Africa/Johannesburg,ara,576i
+Nattuvartha.in,SD,SD,,TRUE,s/IN-KL,Asia/Kolkata,mal,1080i
 NATTV.us,SD,SD,,TRUE,c/US;c/TH,America/New_York,tha,480i
 NaturalTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,eng;fra,576i
 NaturaTVInternacional.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
@@ -27864,6 +27880,7 @@ PandamaxChannel.cl,SD,SD,,TRUE,r/LATAM;r/LAC,America/Santiago,spa;jpn,480i
 PandoraPerfectHD.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,cmn,480i
 PandoraPink.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,cmn,480i
 PandoVisionCanal45.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
+PanerexTV.pl,HD,HD,,TRUE,c/PL,Europe/Warsaw,pol,1080i
 Panico.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa;eng,480i
 PanikTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 PanjabTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -30986,6 +31003,7 @@ Radio3.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 Radio350.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 Radio3CadenaPatagonia.ar,SD,SD,,TRUE,c/AR,America/Argentina/Catamarca,spa,576i
 Radio3i.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,deu,576i
+Radio4.es,SD,SD,,TRUE,c/ES,Europe/Madrid,cat,1080p
 Radio51TV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Radio538.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 Radio580TV.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
@@ -42864,6 +42882,7 @@ VanithaTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tel,576i
 VanityFair.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 Vannathirai.sg,SD,SD,,TRUE,c/SG,Asia/Singapore,tam,576i
 VanphenhTV.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
+VantageBase.ee,SD,SD,,TRUE,r/EU,Europe/Tallinn,eng,576i
 VantageClassic.ee,HD,HD,,TRUE,r/EU,Europe/Tallinn,eng,1080p
 VantageDance.ee,HD,HD,,TRUE,r/EU,Europe/Tallinn,eng,720p
 VantageMusic.ee,HD,HD,,TRUE,r/EU,Europe/Tallinn,eng,720p

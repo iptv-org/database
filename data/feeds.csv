@@ -223,6 +223,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 360Anime.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
 360Bundesliga.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
 360Golf.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
+360MrBean.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
 360News.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 360News.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 360RFTV.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,576i
@@ -502,9 +503,6 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 51RadioTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 54UnityTV.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 555.ru,SD,SD,,TRUE,s/UA-43;c/RU,Europe/Moscow,rus,576i
-570Barcelona.uk,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,480i
-570League1.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-570Premierleague.uk,SD,SD,,TRUE,c/UK;c/IE,Europe/London,eng,480i
 5AABTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,pan,480i
 5Action.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
 5Action.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -8511,6 +8509,7 @@ CinemaxAction.us,EastHD,East HD,,FALSE,c/US,America/New_York,eng;spa,1080i
 CinemaxAction.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,576i
 CinemaxAction.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,eng;spa,1080i
 CinemaxAsia.sg,HD,HD,,FALSE,r/SEA,Asia/Singapore,eng,1080i
+CinemaxAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Jakarta,ind;eng,576i
 CinemaxAsia.sg,SD,SD,,TRUE,r/SEA,Asia/Singapore,eng,576i
 CinemaxAsia.sg,Taiwan,Taiwan,,FALSE,c/TW,Asia/Taipei,cmn;eng,576i
 CinemaxAsia.sg,Vietnam,Vietnam,,FALSE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
@@ -10111,6 +10110,7 @@ CrimePlusInvestigation.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 CrimePlusInvestigation.ie,SD,SD,,TRUE,c/IE,Europe/Dublin,eng,576i
 CrimePlusInvestigation.it,HD,HD,,FALSE,c/IT,America/Toronto,ita,1080i
 CrimePlusInvestigation.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
+CrimePlusInvestigation.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,eng;ron,576i
 CrimePlusInvestigation.si,SD,SD,,TRUE,c/SI,America/Toronto,slv,576i
 CrimePlusInvestigation.uk,HD,HD,,FALSE,c/UK;c/IE,America/Toronto,eng,1080i
 CrimePlusInvestigation.uk,Plus1,+1,,FALSE,c/UK;c/IE,America/Toronto,eng,576i
@@ -11308,7 +11308,7 @@ DharmSandesh.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 DharsanTV.in,SD,SD,,TRUE,c/IN;s/IN-TN;ct/INKCP,Asia/Kolkata,tam,576i
 DhartiTV.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,snd,576i
 DhaulagiriTelevision.np,SD,SD,,TRUE,c/NP,Asia/Kathmandu,nep,576i
-DHE.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,480i
+DHE.co,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,480i
 DheeranTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 Dhinchaak.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 Dhinchaak2.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
@@ -15469,12 +15469,6 @@ Go3Sport3.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,est;lav;lit,576i
 Go3Sport4.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,est;lav;lit,576i
 Go3SportOpen.ee,SD,SD,,TRUE,c/EE;c/LV;c/LT,Europe/Tallinn,est;lav;lit,576i
 Goa365.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,kok,576i
-GoalUK.uk,4K,4K,,FALSE,c/UK;c/IE,Europe/London,eng,2160p
-GoalUK.uk,8K,8K,,FALSE,c/UK;c/IE,Europe/London,eng,4320p
-GoalUK.uk,France,France,,FALSE,c/FR,Europe/Paris,fra,480i
-GoalUK.uk,Germany,Germany,,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,480i
-GoalUK.uk,GermanyHD,Germany HD,,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,1080i
-GoalUK.uk,UK,UK,,TRUE,c/UK;c/IE,Europe/London,eng,480i
 GoalZone.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,ara,576i
 GobanimoTV.so,SD,SD,,TRUE,c/SO,Africa/Mogadishu,som,576i
 GobiernodelaRepublica.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
@@ -16495,6 +16489,7 @@ HBO3.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 HBO3CentralEurope.hu,HD,HD,,FALSE,r/CEE,Europe/Budapest,hun,1080i
 HBO3CentralEurope.hu,SD,SD,,TRUE,r/CEE,Europe/Budapest,hun,576i
 HBOAsia.sg,HD,HD,,FALSE,r/SEA,Asia/Singapore,eng,1080i
+HBOAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Jakarta,ind;eng,576i
 HBOAsia.sg,SD,SD,,FALSE,r/SEA,Asia/Singapore,eng,576i
 HBOAsia.sg,Taiwan,Taiwan,,FALSE,c/TW,Asia/Taipei,eng;cmn,1080i
 HBOAsia.sg,Vietnam,Vietnam,,TRUE,c/VN,Asia/Jakarta,eng;vie,1080i
@@ -21659,6 +21654,7 @@ LosarchivosdelFBI.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 LosAsesinatosdeMidsomer.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 LosPrimerosTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Tucuman,spa,576i
 LosSantosTV.cr,SD,SD,,TRUE,ct/CRMTZ,America/Costa_Rica,spa,480i
+LostCartoonTreasures.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480p
 LOSTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 LosVolcanesTelevision.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 LotPlusTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
@@ -30311,6 +30307,7 @@ PrimaTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 PrimaTVMoldova.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron;rus,576i
 PrimaTVNapoli.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Primavera15.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
+PrimaWorldTravel.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576p
 PrimaZoom.cz,SD,SD,,TRUE,c/CZ,Europe/Prague,ces,576i
 Prime.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 Prime.sy,HD,HD,,TRUE,c/SY,Asia/Damascus,ara,1080p
@@ -33326,10 +33323,6 @@ SanaPlus.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 SanatanTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 SanatanVedicTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 SanaTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
-SanboxRealities.fr,Czechia,Czechia,,FALSE,c/CZ;c/SK,Europe/Prague,ces,480i
-SanboxRealities.fr,France,France,,TRUE,c/FR;c/CH,Europe/Paris,fra,480i
-SanboxRealities.fr,Germany,Germany,,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,480i
-SanboxRealities.fr,Poland,Poland,,FALSE,c/PL,Europe/Warsaw,pol,480i
 SanCristobalTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 SandeshNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,guj,576i
 SandinoVision.cu,SD,SD,,TRUE,c/CU,America/Havana,spa,576i
@@ -39268,6 +39261,7 @@ TileFOS.gr,SD,SD,,TRUE,ct/GRGAQ,Europe/Athens,ell,576i
 Tilemousiki.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 Tiljulefrokosthosr8Dio.se,DK,DK,,TRUE,c/DK,Europe/Copenhagen,eng;dan,720p
 TilMiddagHos.se,DK,DK,,TRUE,c/DK,Europe/Copenhagen,eng;dan,720p
+Time2Rlx.ch,INT,INT,,TRUE,r/AMER;r/EMEA;r/ASIA,Europe/Zurich,eng,1080i
 TimeChannel.gr,SD,SD,,TRUE,ct/GRSKG,Europe/Athens,ell,576i
 TimelessDiziChannel.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,tur;pol,576i
 TimelessDiziChannel.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
@@ -39380,6 +39374,7 @@ TLCLatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/CL;c/EC;c/BO;c/PE;r/CENA
 TLCLatinAmerica.us,PanregionalHD,PanregionalHD,,FALSE,c/CO;c/CL;c/EC;c/PE,America/New_York,spa,1080i
 TLCLatinAmerica.us,South,South,,FALSE,c/AR;c/UY;c/PY,America/New_York,spa,480i
 TLCSoutheastAsia.sg,SD,SD,,TRUE,r/SEA,Asia/Singapore,eng;tha;ind;msa;yue,576i
+TLCSoutheastAsia.sg,Vietnam,Vietnam,,FALSE,c/VN,Asia/Ho_Chi_Minh,vie;eng,1080i
 TLEstrella.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,480i
 TLN.ca,KKPMCD,KKPM-CD,,FALSE,ct/USYUB,America/Los_Angeles,eng,480p
 TLN.ca,KQSL,KQSL,,FALSE,ct/USCYI,America/New_York,eng,720p
@@ -39601,6 +39596,7 @@ Tooniverse.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 Toonizaki.ar,SD,SD,,TRUE,r/HISPAM,America/Argentina/Buenos_Aires,spa,576i
 ToonLoreTV.uk,SD,SD,,TRUE,r/WW,Europe/London,eng,480p
 ToonmaxTV.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
+ToonTime.us,SD,SD,,TRUE,c/US,America/Phoenix,eng,576i
 ToonToon.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 TooroTV.ug,SD,SD,,TRUE,c/UG,Africa/Kampala,eng;lug;ttj,576i
 TooshehTV.us,SD,SD,,TRUE,c/US,America/New_York,fas,480i
@@ -40573,6 +40569,7 @@ TV7Caaguazu.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 TV7Colmar.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 TV7Guaranda.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 TV7IsraelNews.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,eng,576i
+TV7Kharkiv.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 TV7National.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 TV7Plus.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 TV7RACCN.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
@@ -44083,10 +44080,23 @@ WebTVUniversitedeBejaia.dz,SD,SD,,TRUE,c/DZ,Africa/Algiers,ara;fra,576i
 WECN641.pr,SD,SD,,TRUE,c/PR,America/Puerto_Rico,spa,480i
 WeddingatFirstSightChannel.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
 WeddingTV.it,SD,SD,,TRUE,c/IT,America/Toronto,ita,576i
-WedoBigStories.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,eng,576i
-WedoMoviesNordics.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,fin;dan;swe;nor,576i
-WedoTVAmor.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,eng,576i
-wedotvAuta.pl,FAST,FAST,,TRUE,c/PL,Europe/Warsaw,pol,1080i
+wedotvAmor.ch,INT,INT,,TRUE,r/AMER;r/EMEA;r/ASIA,Europe/Zurich,eng;spa;por,1080i
+wedotvamorPielSalvaje.ch,INT,INT,,TRUE,r/AMER;r/EMEA;r/ASIA,Europe/Zurich,eng;spa;por,1080i
+wedotvAuta.ch,FAST,FAST,,TRUE,c/PL,Europe/Zurich,eng;pol,1080i
+wedotvBigStories.ch,INT,INT,,TRUE,r/AMER;r/EMEA;r/ASIA,Europe/Zurich,eng;deu;ita,1080i
+wedotvCars.ch,INT,INT,,TRUE,r/AMER;r/EMEA;r/ASIA,Europe/Zurich,eng,1080i
+wedotvLegacy.ch,INT,INT,,TRUE,r/AMER;r/EMEA;r/ASIA,Europe/Zurich,eng,1080i
+wedotvMovies.ch,Asia,Asia,,FALSE,r/ASIA,Europe/Zurich,eng;msa;zho;tha;vie;ind,1080i
+wedotvMovies.ch,Benelux,Benelux,,FALSE,r/BENELUX,Europe/Zurich,eng;nld;fra,1080i
+wedotvMovies.ch,DACH,DACH,,TRUE,c/DE;c/AT;c/CH,Europe/Zurich,eng;deu,1080i
+wedotvMovies.ch,Italy,Italy,,FALSE,c/IT,Europe/Zurich,eng;ita,1080i
+wedotvMovies.ch,MENA,MENA,,FALSE,r/MENA,Europe/Zurich,eng;ara,1080i
+wedotvMovies.ch,Nordics,Nordics,,FALSE,r/NORD,Europe/Zurich,eng;fin;dan;swe;nor,1080i
+wedotvMovies.ch,UK,UK,,FALSE,c/UK,Europe/Zurich,eng,1080i
+wedotvSports.ch,Asia,Asia,,FALSE,r/ASIA,Europe/Zurich,eng,1080i
+wedotvSports.ch,DACH,DACH,,TRUE,c/DE;c/AT;c/CH,Europe/Zurich,eng;deu,1080i
+wedotvSports.ch,MENA,MENA,,FALSE,r/MENA,Europe/Zurich,eng;ara,1080i
+wedotvTrueStories.ch,DACH,DACH,,TRUE,c/DE;c/AT;c/CH,Europe/Zurich,eng;deu,1080i
 WeedsNurseJackie.us,SD,SD,,TRUE,c/US,America/New_York,eng,1080p
 WEEFFTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 WeegaTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,swh,576i

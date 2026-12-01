@@ -171,6 +171,7 @@ id,name,alt_names,network,owners,country,categories,is_nsfw,launched,closed,repl
 360Anime.vn,360 Anime,,,Viettel Group,VN,series,FALSE,2025-02-14,,,https://m.tv360.vn/page/anime
 360Bundesliga.vn,360 Bundesliga,,,Viettel Group,VN,sports,FALSE,2025-08-12,,,https://m.tv360.vn/page/bundesliga
 360Golf.vn,360 Golf,,,Viettel Group,VN,sports,FALSE,2025-12-31,,,https://m.tv360.vn/page/golf
+360MrBean.vn,360 Mr. Bean,,,Viettel Group,VN,kids,FALSE,2026-10-26,,,
 360News.ru,360° News,360° Новости,,,RU,news,FALSE,,,,https://360tv.ru/
 360RFTV.cr,360 RFTV,360 Rio Frio Television,,,CR,general,FALSE,,,,https://riofriotv.com/
 360Tennis.vn,360 Tennis,,,Viettel Group,VN,sports,FALSE,2026-01-15,,,
@@ -262,9 +263,6 @@ id,name,alt_names,network,owners,country,categories,is_nsfw,launched,closed,repl
 51RadioTV.it,51 Radio TV,,,,IT,music,FALSE,,,,https://www.51news.it/index.php
 54UnityTV.th,54 Unity TV,ช่อง 54,,D One Solution,TH,general,FALSE,,,,https://artv.watch/hy/TH/54UnityTV.th
 555.ru,555,Телерадиокомания 555,,,RU,general,FALSE,,,,https://trk555.tv/
-570Barcelona.uk,570 Barcelona,,570 Networks,Starfank,UK,sports,FALSE,,,,
-570League1.uk,570 League 1,,570 Networks,Starfank,UK,sports,FALSE,,,,
-570Premierleague.uk,570 Premier league,,570 Networks,Starfank,UK,sports,FALSE,,,,
 5AABTV.ca,5AAB TV,,,,CA,entertainment,FALSE,,,,http://www.5aabtv.ca/
 5Action.uk,5Action,Paramount Network,,Paramount Networks UK & Australia,UK,entertainment,FALSE,2022-01-19,,,http://www.channel5.com/channels/5action
 5BuildingBritain.us,5 Building Britain,,Pluto TV,,US,series,FALSE,,,,https://pluto.tv/en/live-tv/5-building-britain-gb
@@ -6685,6 +6683,7 @@ CrimePlusInvestigation.ca,Crime + Investigation,,,Corus Entertainment Inc.,CA,en
 CrimePlusInvestigation.de,Crime + Investigation,A&E,A+E Networks EMEA,The History Channel Germany GmbH & Co. KG,DE,entertainment,FALSE,2019-06-29,,,https://www.crimeandinvestigation.de/
 CrimePlusInvestigation.ie,Crime + Investigation,,,,IE,entertainment,FALSE,,,,
 CrimePlusInvestigation.it,Crime + Investigation,,,A&E Networks,IT,series,FALSE,2013-12-16,2023-11-01,,
+CrimePlusInvestigation.ro,Crime + Investigation,,,,RO,documentary,FALSE,,,,
 CrimePlusInvestigation.si,Crime + Investigation,Crime & Investigation,,,SI,entertainment,FALSE,2006-07-10,,,
 CrimePlusInvestigation.uk,Crime + Investigation,,A+E Networks EMEA,The Hearst Corporation;The Walt Disney Company,UK,entertainment,FALSE,2006-07-10,,,https://www.crimeandinvestigation.co.uk/
 CrimePlusInvestigation.us,Crime + Investigation,,,A+E Global Media;Hearst Communications Inc.;The Walt Disney Company,US,entertainment,FALSE,2005-04-01,,,http://www.crimeandinvestigationnetwork.com/
@@ -7342,7 +7341,7 @@ DharmSandesh.in,Dharm Sandesh,,,,IN,religious,FALSE,,,,
 DharsanTV.in,Dharsan TV,,,,IN,religious,FALSE,,,,
 DhartiTV.pk,Dharti TV,,,Makhdoom Nadim Hashmi,PK,general,FALSE,2008-02-01,,,http://dhartitv.tv/
 DhaulagiriTelevision.np,Dhaulagiri Television,,,,NP,general,FALSE,,,,https://edhaulagiritv.com/
-DHE.us,DHE,,,DHE Group,US,movies,FALSE,,,,https://www.canaldhe.com/
+DHE.co,DHE,,,,CO,movies,FALSE,,,,https://www.canaldhe.com/
 DheeranTV.in,Dheeran TV,,,,IN,religious,FALSE,,,,https://dheeran.tv/
 Dhinchaak.in,Dhinchaak,,,Dhinchak Pooja TV Network Private Limited,IN,movies,FALSE,2020-05-24,2022-04-01,Goldmines.in,
 Dhinchaak2.in,Dhinchaak 2,,,Dhinchak Pooja TV Network Private Limited,IN,movies,FALSE,2021-04-01,2023-04-01,GoldminesBollywood.in,
@@ -9681,7 +9680,7 @@ Fox.us,Fox,,,Fox Entertainment,US,general,FALSE,1986-10-09,,,https://www.fox.com
 FOX13MemphisNow.us,FOX13 Memphis Now,,,,US,news,FALSE,,,,https://www.fox13memphis.com/video/
 FOX23TulsaNow.us,FOX23 Tulsa Now,,,,US,news,FALSE,,,,https://www.fox23.com/video/
 Fox8.au,Fox8,,,Foxtel,AU,general,FALSE,1995-10-23,,,https://www.foxtel.com.au/tv-guide/channel/FOX8/FOX
-FoxActionMoviesMENA.hk,Fox Action Movies MENA,,,Fox Networks Group Asia Pacific,HK,movies,FALSE,2012-10-01,,,
+FoxActionMoviesMENA.hk,Fox Action Movies MENA,,,Fox Networks Group Asia Pacific,HK,movies,FALSE,2012-10-01,2024-03-01,StarAction.us,
 FoxActionMoviesSoutheastAsia.hk,Fox Action Movies Southeast Asia,,,Fox Networks Group Asia Pacific,HK,movies,FALSE,2012-10-01,2021-10-01,,https://foxactionmovies.foxmoviesasia.com/
 FoxArabia.ae,Fox Arabia,,,,AE,general,FALSE,,,,https://foxarabia.tv//
 FoxBoxWeb.br,Fox Box Web,,,Globio SAT Fox Box Web,BR,kids,FALSE,2026-05-03,,,https://foxboxweb.github.io/FoxBoxWeb/
@@ -10379,7 +10378,6 @@ Go3Sport3.ee,Go3 Sport 3,,,TV3 Group,EE,sports,FALSE,2019-12-01,,,https://go3.tv
 Go3Sport4.ee,Go3 Sport 4,,,TV3 Group,EE,sports,FALSE,2023-08-08,,,https://go3.tv/
 Go3SportOpen.ee,Go3 Sport Open,,,TV3 Group,EE,sports,FALSE,2023-08-08,,,https://go3.tv/
 Goa365.in,Goa365,,,,IN,news,FALSE,,,,https://www.goa365.tv
-GoalUK.uk,GoalUK,,,Starfank,UK,sports,FALSE,,,,
 GoalZone.sa,Goal Zone,Spooky Nights,Shahid,MBC Group,SA,sports,FALSE,,,,
 GobanimoTV.so,Gobanimo TV,,,,SO,general,FALSE,,,,https://5f36f55e11f20.site123.me/
 GobiernodelaRepublica.mx,Gobierno de la Republica,Gobierno de la República,,,MX,legislative,FALSE,,,,http://www.presidencia.gob.mx/
@@ -14716,6 +14714,7 @@ LosarchivosdelFBI.us,Los archivos del FBI,,Pluto TV,,US,series,FALSE,,,,https://
 LosAsesinatosdeMidsomer.us,Los Asesinatos de Midsomer,,Pluto TV,,US,series,FALSE,,,,https://pluto.tv/en/live-tv/los-asesinatos-de-midsomer-es
 LosPrimerosTV.ar,Los Primeros TV,,,,AR,news,FALSE,,,,https://losprimeros.tv/
 LosSantosTV.cr,Los Santos TV,,,,CR,general,FALSE,,,,https://www.lossantostv.com/
+LostCartoonTreasures.us,Lost Cartoon Treasures,,,,US,animation,FALSE,,,,
 LOSTV.nl,LOS TV,,,,NL,,FALSE,,,,
 LosVolcanesTelevision.cl,Los Volcanes Television,Los Volcanes Televisión,,,CL,general,FALSE,,,,https://losvolcanesradioytelevision.cl/
 LotPlusTV.pe,LotPlus TV,,,,PE,general,FALSE,,,,https://lot-plus.com/
@@ -17031,7 +17030,7 @@ NationalGeographic.ro,National Geographic,National Geographic România,,,RO,docu
 NationalGeographic.rs,National Geographic,,,,RS,documentary,FALSE,,,,https://nationalgeographic.rs/
 NationalGeographic.ru,National Geographic,National Geographic Россия,,,RU,documentary,FALSE,,2022-10-01,TERRA.ru,http://www.natgeotv.com/ru
 NationalGeographic.se,National Geographic,,,The Walt Disney Company Nordic,SE,documentary,FALSE,1997-09-01,,,http://www.natgeotv.com/se
-NationalGeographic.sg,National Geographic,,,,SG,documentary,FALSE,,,,http://natgeotv.com/asia
+NationalGeographic.sg,National Geographic,,,,SG,documentary,FALSE,,2023-10-01,,http://natgeotv.com/asia
 NationalGeographic.si,National Geographic,,,,SI,documentary,FALSE,,,,https://www.nationalgeographic.si/
 NationalGeographic.th,National Geographic,,,,TH,documentary,FALSE,,,,http://natgeotv.com/asia
 NationalGeographic.tr,National Geographic,,,,TR,documentary,FALSE,,,,http://www.natgeotv.com/tr
@@ -17072,7 +17071,7 @@ NationalGeographicWild.ro,National Geographic Wild,,,National Geographic Society
 NationalGeographicWild.rs,National Geographic Wild,,,,RS,documentary,FALSE,,,,https://www.natgeotv.com/rs
 NationalGeographicWild.ru,National Geographic Wild,National Geographic Wild Россия,,National Geographic Society,RU,documentary,FALSE,,2022-10-01,,http://natgeotv.com/ru/wild
 NationalGeographicWild.se,National Geographic Wild,,,,SE,documentary,FALSE,,,,http://www.natgeotv.com/se
-NationalGeographicWild.sg,National Geographic Wild,,,National Geographic Global Networks,SG,documentary,FALSE,,,,http://natgeotv.com/asia
+NationalGeographicWild.sg,National Geographic Wild,,,National Geographic Global Networks,SG,documentary,FALSE,,2023-10-01,,http://natgeotv.com/asia
 NationalGeographicWild.si,National Geographic Wild,,,,SI,documentary,FALSE,,,,https://www.natgeotv.com/si
 NationalGeographicWild.th,National Geographic Wild,,,,TH,documentary,FALSE,2021-12-01,,,http://natgeotv.com/asia
 NationalGeographicWild.tr,National Geographic Wild,,,National Geographic Society,TR,documentary,FALSE,2011-10-01,,,http://natgeotv.com/tr/wild
@@ -19108,16 +19107,16 @@ ParamountNetwork.dk,Paramount Network,,,Paramount Global,DK,series;movies,FALSE,
 ParamountNetwork.es,Paramount Network,Paramount Channel Spain,,Paramount Networks EMEAA,ES,series;movies,FALSE,2012-03-30,2025-12-31,Squirrel2.es,http://www.paramountchannel.es/
 ParamountNetwork.fr,Paramount Network,Paramount Channel,,Paramount Networks EMEAA,FR,series;movies,FALSE,2013-09-05,2025-12-31,,http://www.paramountchannel.fr/
 ParamountNetwork.hu,Paramount Network,Paramount Channel Hungary,,MTV Networks s.r.o.,HU,series;movies,FALSE,2014-02-14,,,https://www.paramountnetwork.hu/
-ParamountNetwork.id,Paramount Network,,,Paramount Global,ID,series;movies,FALSE,2021-09-27,,,https://www.paramountnetwork.com/
+ParamountNetwork.id,Paramount Network,,,Paramount Global,ID,series;movies,FALSE,2021-09-27,2024-04-01,,https://www.paramountnetwork.com/
 ParamountNetwork.it,Paramount Network,,,Paramount Global Italia S r l,IT,series;movies,FALSE,2016-02-27,2022-01-17,,
 ParamountNetwork.my,Paramount Network,,,Paramount Global,MY,series;movies,FALSE,2017-01-01,2024-04-01,,https://www.paramountnetwork.com/
 ParamountNetwork.nl,Paramount Network,,,Paramount Global,NL,series;movies,FALSE,2022-05-24,,,https://www.paramountnetwork.nl/
-ParamountNetwork.ph,Paramount Network,,,Paramount Global,PH,series;movies,FALSE,2019-06-01,,,https://www.paramountnetwork.com/
+ParamountNetwork.ph,Paramount Network,,,Paramount Global,PH,series;movies,FALSE,2019-06-01,2024-04-01,,https://www.paramountnetwork.com/
 ParamountNetwork.pl,Paramount Network,Paramount Channel Poland;Viacom Blink!,,Paramount Global,PL,series;movies,FALSE,2011-01-01,,,http://www.paramountchannel.pl/
 ParamountNetwork.ro,Paramount Network,,,Paramount Global,RO,series;movies,FALSE,2014-05-28,2021-01-12,TeenNick.ro,https://www.paramountnetwork.hu/
 ParamountNetwork.se,Paramount Network,,,Paramount Global,SE,series;movies,FALSE,2014-12-16,2022-01-01,,
-ParamountNetwork.sg,Paramount Network,,,Paramount Global,SG,series;movies,FALSE,2021-02-01,,,https://www.paramountnetwork.com/
-ParamountNetwork.th,Paramount Network,,,Paramount Global,TH,series;movies,FALSE,2016-02-01,,,https://www.paramountnetwork.com/
+ParamountNetwork.sg,Paramount Network,,,Paramount Global,SG,series;movies,FALSE,2021-02-01,2024-04-01,,https://www.paramountnetwork.com/
+ParamountNetwork.th,Paramount Network,,,Paramount Global,TH,series;movies,FALSE,2016-02-01,2024-04-01,,https://www.paramountnetwork.com/
 ParamountNetwork.uk,Paramount Network,,,Paramount Global,UK,series;movies,FALSE,2018-07-04,2022-01-19,,
 ParamountNetwork.us,Paramount Network,,,Paramount Network Broadcasting Ltd;Paramount Skydance Corporation,US,series;movies,FALSE,1983-03-07,,,http://www.paramountnetwork.com/
 ParamountNetwork.vn,Paramount Network,,,Paramount Global,VN,series;movies,FALSE,2017-01-01,2022-12-31,,https://www.paramountnetwork.com/
@@ -20441,6 +20440,7 @@ PrimaTV.ro,Prima TV,Canal 38 Amerom Bucureşti,,Clever Group,RO,general,FALSE,19
 PrimaTVMoldova.md,Prima TV Moldova,,,Clever Group,MD,general,FALSE,,,,https://www.primatv.ro/
 PrimaTVNapoli.it,Prima TV Napoli,,,,IT,general,FALSE,,,,http://www.primatvnapoli.com/
 Primavera15.pe,Primavera 15,,,,PE,general,FALSE,,,,https://www.radioprimaveratv.com.pe/
+PrimaWorldTravel.ro,Prima World & Travel,Prima World;Prima Food & Travel;Arcadia World,Clever Group,Clever Group,RO,cooking;lifestyle,FALSE,2024-05-24,,,https://www.primaworld.ro/
 PrimaZoom.cz,Prima Zoom,,,,CZ,,FALSE,,,,http://zoom.iprima.cz/
 Prime.hu,Prime,,,TV2 Média Csoport Kft.,HU,,FALSE,,,,https://tv2play.hu/prime
 Prime.sy,Prime,برايم,Prime,,SY,general;sports,FALSE,,,,https://prime1tv.com/
@@ -22641,7 +22641,6 @@ SanaPlus.in,Sana Plus,,,,IN,music,FALSE,,,,
 SanatanTV.in,Sanatan TV,,,,IN,religious,FALSE,,,,
 SanatanVedicTV.in,Sanatan Vedic TV,,,,IN,religious,FALSE,,,,
 SanaTV.in,Sana TV,,,,IN,entertainment,FALSE,,,,
-SanboxRealities.fr,Sanbox Realities,,Sanbox Networks,Starfank,FR,,FALSE,,,,https://www.sanboxrealities.com.fr/
 SanCristobalTV.bo,San Cristobal TV,San Cristóbal TV,,,BO,general,FALSE,,,,
 SandeshNews.in,Sandesh News,,,,IN,news,FALSE,,,,https://sandesh.com/
 SandinoVision.cu,Sandino Vision,Sandino Visión,ICRT,,CU,general,FALSE,2006-11-13,,,https://www.sandinovision.icrt.cu/
@@ -26749,6 +26748,7 @@ TileFOS.gr,TileFOS,ΤηλεΦΩΣ,,Tilefos - Nea Zoi S.A.,GR,outdoor,FALSE,1994-
 Tilemousiki.gr,Tilemousiki,,,,GR,,FALSE,,,,
 Tiljulefrokosthosr8Dio.se,Til julefrokost hos r8Dio,,Pluto TV,r8Dio ApS;Viaplay Group AB (publ);VIMN Nordic AB;Paramount Skydance Corporation,SE,entertainment,FALSE,,,,https://pluto.tv/live-tv/til-julefrokost-hos-r8dio-dk/details
 TilMiddagHos.se,Til Middag Hos,,Pluto TV,Viaplay Group AB (publ);VIMN Nordic AB;Paramount Skydance Corporation,SE,cooking;lifestyle,FALSE,,,,https://pluto.tv/live-tv/til-middag-hos-dk/details
+Time2Rlx.ch,Time2Rlx,,wedotv,Video Solutions AG;ZDF Studios,CH,relax,FALSE,,,,https://wedotv.com/
 TimeChannel.gr,Time Channel,,,Radiotelevision Time Channel S.A.,GR,shop,FALSE,1991-01-01,2023-10-01,,
 TimelessDiziChannel.pl,Timeless Dizi Channel,Timeless Dizi Channel Polska,,SPI International,PL,,FALSE,,,,https://dizi.pl/
 TimelessDiziChannel.ro,Timeless Dizi Channel,,,SPI International,RO,,FALSE,,,,https://timelessdramachannel.com/dizi-romania/
@@ -27009,6 +27009,7 @@ Tooniverse.kr,Tooniverse,투니버스,,CJ ENM E&M Division,KR,animation;kids,FAL
 Toonizaki.ar,Toonizaki,,,Michy Networks,AR,animation,FALSE,,,,
 ToonLoreTV.uk,ToonLore TV,,,,UK,animation,FALSE,,,,
 ToonmaxTV.cn,Toonmax TV,,,,CN,kids,FALSE,,,,http://www.toonmax.com/
+ToonTime.us,Toon Time,,,,US,animation,FALSE,,,,
 ToonToon.th,Toon Toon,,,,TH,animation;kids,FALSE,,,,
 TooroTV.ug,Tooro TV,,,,UG,general,FALSE,,,,
 TooshehTV.us,Toosheh TV,,,,US,,FALSE,,,,https://www.toosheh.org/
@@ -27770,6 +27771,7 @@ TV7Caaguazu.py,TV 7 Caaguazu,TV 7 Caaguazú;Canal Siete TV,,,PY,general,FALSE,,,
 TV7Colmar.fr,TV7 Colmar,,,,FR,general,FALSE,,,,https://www.tv7.fr/
 TV7Guaranda.ec,TV 7 Guaranda,,,,EC,general,FALSE,,,,
 TV7IsraelNews.il,TV7 Israel News,,,,IL,news,FALSE,,,,https://www.tv7israelnews.com/
+TV7Kharkiv.ua,TV7 Kharkiv,Седьмой канал Харьков;Tonis-Center,,,UA,entertainment,FALSE,,,,
 TV7National.in,TV7 National,,,,IN,news,FALSE,,,,
 TV7Plus.ua,TV7+,,,Vinskevich Anatoly Anatolievich,UA,general,FALSE,2013-09-05,,,http://tv7plus.com/
 TV7RACCN.ni,TV7 RACCN,,,,NI,general,FALSE,,,,
@@ -30747,10 +30749,15 @@ WebTVUniversitedeBejaia.dz,WebTV Universite de Bejaia,WebTV Université de Béja
 WECN641.pr,WECN 64.1,Único TV;Canal 64,,,PR,religious,FALSE,,,,https://canal64.tv/
 WeddingatFirstSightChannel.il,Wedding at First Sight Channel,ערוץ חתונה ממבט ראשון,,,IL,sports,FALSE,,,,
 WeddingTV.it,Wedding TV,,,,IT,culture,FALSE,,,,https://www.weddingtv.it/
-WedoBigStories.ch,Wedo Big Stories,,,,CH,documentary,FALSE,,,,https://wedotv.com/channels?program=wedobigdocs
-WedoMoviesNordics.ch,Wedo Movies Nordics,,,,CH,movies,FALSE,,,,https://wedotv.com/channels?program=wedo-movies-nordics
-WedoTVAmor.ch,Wedo TV Amor,,,,CH,general,FALSE,,,,https://www.wedotv.com/en-int/wedo-amor
-wedotvAuta.pl,wedotv Auta,,,,PL,auto,FALSE,,,,
+wedotvAmor.ch,wedotv Amor,,wedotv,Video Solutions AG,CH,general,FALSE,,,,https://wedotv.com/
+wedotvamorPielSalvaje.ch,wedotv amor: Piel Salvaje,,,Video Solutions AG,CH,series,FALSE,,,,https://wedotv.com/
+wedotvAuta.ch,wedotv Auta,,wedotv,Video Solutions AG,CH,auto,FALSE,,,,https://wedotv.com/
+wedotvBigStories.ch,wedotv Big Stories,,wedotv,Video Solutions AG,CH,documentary,FALSE,,,,https://wedotv.com/
+wedotvCars.ch,wedotv Cars,,wedotv,Video Solutions AG,CH,auto,FALSE,,,,https://wedotv.com/
+wedotvLegacy.ch,wedotv: Legacy,,,Video Solutions AG;ZDF Studios,CH,series,FALSE,,,,https://wedotv.com/
+wedotvMovies.ch,wedotv Movies,,wedotv,Video Solutions AG,CH,movies,FALSE,,,,https://wedotv.com/
+wedotvSports.ch,wedotv Sports,,wedotv,Video Solutions AG,CH,sports,FALSE,,,,https://wedotv.com/
+wedotvTrueStories.ch,wedotv True Stories,,wedotv,Video Solutions AG,CH,documentary,FALSE,,,,https://wedotv.com/
 WeedsNurseJackie.us,Weeds & Nurse Jackie,Weeds / Nurse Jackie,,Lionsgate Studios Corp.,US,series,FALSE,,,,https://lionsgatechannels.com/channel/weeds-and-nurse-jackie
 WEEFFTV.nl,WEEFF TV,,,,NL,general,FALSE,,,,https://weeff.nl/weeff-tv/
 WeegaTV.ke,Weega TV,,,,KE,entertainment,FALSE,,,,

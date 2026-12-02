@@ -171,7 +171,9 @@ id,name,alt_names,network,owners,country,categories,is_nsfw,launched,closed,repl
 360AfricaTV.ss,360 Africa TV,,,360 Africa Limited,SS,general,FALSE,2018-07-02,,,
 360Anime.vn,360 Anime,,,Viettel Group,VN,series,FALSE,2025-02-14,,,https://m.tv360.vn/page/anime
 360Bundesliga.vn,360 Bundesliga,,,Viettel Group,VN,sports,FALSE,2025-08-12,,,https://m.tv360.vn/page/bundesliga
+360Doraemon.vn,360 Doraemon,,,Viettel Group,VN,kids,FALSE,2025-02-14,,,https://m.tv360.vn/page/kids
 360Golf.vn,360 Golf,,,Viettel Group,VN,sports,FALSE,2025-12-31,,,https://m.tv360.vn/page/golf
+360Movies4K.vn,360 Movies 4K,360 Phim 4K,,Viettel Group,VN,movies,FALSE,2026-09-10,,,https://m.tv360.vn/movies
 360MrBean.vn,360 Mr. Bean,,,Viettel Group,VN,kids,FALSE,2026-10-26,,,
 360News.ru,360° News,360° Новости,,,RU,news,FALSE,,,,https://360tv.ru/
 360RFTV.cr,360 RFTV,360 Rio Frio Television,,,CR,general,FALSE,,,,https://riofriotv.com/
@@ -1049,7 +1051,7 @@ AlatauTV.kz,Alatau TV,Алатау-ТВ,,,KZ,general,FALSE,2023-05-30,,,https://
 AlaToo24.kg,Ala-Too 24,Ала-Тоо 24;УТРК Ала-Тоо 24;КТРК Ала-Тоо 24,,National Broadcasting Corporation of the Kyrgyz Republic,KG,news,FALSE,2016-09-12,,,https://www.utrk.kg/kg/live/tv?channel=42
 Alaune.fr,A la une,,,Vivendi,FR,entertainment,FALSE,1984-11-04,,,http://www.canalsat.fr/
 AlauTV.kz,Alau TV,,,,KZ,,FALSE,,,,
-AlawlaTV.iq,Alawla TV,1TV;قناة الاولى العراقية,,,IQ,general,FALSE,2023-04-01,,,https://alawla.tv/live.html
+AlawlaTV.iq,Alawla TV,1TV;قناة الاولى العراقية,,,IQ,general,FALSE,2023-04-01,,,https://alawla.tv/
 AlAyyamTV.iq,Al Ayyam TV,,,,IQ,,FALSE,,,,
 AlbaCarolinaTV.ro,Alba Carolina TV,Carolina TV,,,RO,general,FALSE,,,,https://www.carolinatv.ro/
 AlBaghdadia1.iq,Al-Baghdadia 1,البغدادية 1,,Awn Hussain Al Khashlok,IQ,news,FALSE,2005-09-12,,,https://albaghdadiatv.com/
@@ -1621,7 +1623,7 @@ ANIMALKINGDOM.de,ANIMAL KINGDOM,,,,DE,outdoor,FALSE,,,,
 AnimalPlanet.au,Animal Planet,,,,AU,documentary,FALSE,1999-10-01,,,https://www.animalplanet.com/
 AnimalPlanet.bg,Animal Planet,,,Skydance EMEA,BG,,FALSE,,,,
 AnimalPlanet.br,Animal Planet,Animal Planet Brasil,,Skydance Corporation,BR,documentary,FALSE,1997-01-01,,,http://www.animalplanetbrasil.com/
-AnimalPlanet.ca,Animal Planet,,,CTV Specialty Television;BBC Studios;Skydance Corporation,CA,documentary,FALSE,2001-09-07,,,http://www.animalplanet.ca/
+AnimalPlanet.ca,Animal Planet,,,CTV Specialty Television;BBC Studios;Skydance Corporation,CA,documentary,FALSE,2001-09-07,2025-01-01,CTVWildChannel.ca,http://www.animalplanet.ca/
 AnimalPlanet.co,Animal Planet,,,Skydance Corporation,CO,documentary,FALSE,,,,http://www.animalplanetlatino.com/
 AnimalPlanet.cz,Animal Planet,,,Skydance EMEA,CZ,,FALSE,,,,
 AnimalPlanet.de,Animal Planet,,Skydance EMEA,Skydance Corporation,DE,documentary,FALSE,2004-03-31,,,https://animalplanet.de/
@@ -2249,6 +2251,7 @@ AtlasTV.ro,Atlas TV,Atlas TV Focșani;TV Atlas,,,RO,general,FALSE,,,,https://vra
 ATLTelevision.pe,ATL Television,ATL Televisión,,,PE,music,FALSE,,,,
 AtmadarshanTV.in,Atmadarshan TV,,,,IN,religious,FALSE,,,,
 AtmosferaTelevision.pe,Atmosfera Television,Atmósfera Televisión,,,PE,news,FALSE,,,,https://www.radioatmosfera.pe/
+ATMRozrywka.pl,ATM Rozrywka,ATM Rozrywka Fanmade,,,PL,entertainment,FALSE,,,,https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 ATMRozrywkaREWORK.pl,ATM Rozrywka REWORK,,,,PL,entertainment,FALSE,,,,https://grupaatmrr.org.pl/
 ATMTelevision.pe,ATM Television,ATM Televisión,,Grupo ATM Peru,PE,general,FALSE,,,,http://www.atm.pe/
 ATMTV.si,ATM TV,,,,SI,,FALSE,,,,
@@ -2402,7 +2405,7 @@ Aunar.ar,Aunar,,,,AR,culture;travel,FALSE,,,,https://www.tvpublica.com.ar/
 AUNTV.us,AUN-TV,,,,US,,FALSE,,,,https://aun-tv.com/
 AupabeTV.co,Aupabe TV,,,Asociación de Usuarios de Antena Parabólica Betania,CO,general,FALSE,,,,https://aupabetv.wordpress.com/
 AupanTV.co,Aupan TV,,,,CO,general,FALSE,,,,https://aupan.tv/
-AupurTelevision.co,Aupur Television,Aupur Televisión,,,CO,general,FALSE,,,,https://aupur.co/
+AupurTelevision.co,Aupur Television,Aupur Televisión,,,CO,general,FALSE,,,,https://aupurtv.co/en-vivo
 AuraTV.pe,Aura TV,,,,PE,general,FALSE,,,,
 AuresTV.dz,Aures TV,أوراس تيفي,,,DZ,news,FALSE,,,,https://aurestv.net/
 AuriaTV.es,Auria TV,,,Gonzalo Pérez Jácome,ES,general,FALSE,,,,http://www.auria.es/
@@ -2534,7 +2537,7 @@ AyenehTV.ir,Ayeneh TV,,,Ayeneh Foundation,IR,education;culture,FALSE,2005-01-01,
 AyenehTV.us,Ayeneh TV,,,Ayeneh Foundation,US,education;culture,FALSE,2005-01-01,,,https://ayenehmedia.org/
 AyMSports.mx,AyM Sports,,,AYM Media Networks,MX,sports,FALSE,,,,http://aymsports.net/
 AynaTV.af,Ayna TV,,,Abdul Rashid Dostum,AF,general,FALSE,2004-01-01,2022-02-16,,http://www.ayna.af/
-AYNITV.bo,AYNI TV,,,,BO,general,FALSE,,,,https://aynitv.com.bo/
+AYNITV.bo,AYNI TV,,,,BO,general,FALSE,,,,https://aynitvbolivia.com/en-vivo/
 AyozatTV.uk,Ayozat TV,,,Umesh Perara,UK,general,FALSE,,,,https://www.ayozat.com/live-tv/ayozat-tv
 AysenTV.cl,Aysen TV,Aysén TV,,,CL,general,FALSE,,,,https://www.aysen.tv/
 AyushNextCommunicationNetwork.in,Ayush Next Communication Network,,,,IN,lifestyle,FALSE,,,,
@@ -3608,6 +3611,8 @@ BossTV.gh,Boss TV,,,,GH,,FALSE,,,,
 Boston25Now.us,Boston 25 Now,,,,US,news,FALSE,,,,https://www.boston25news.com/video/
 BostonCityTV.us,Boston City TV,,,,US,legislative,FALSE,,,,https://www.boston.gov/departments/broadband-and-cable#stream-city-tv
 BostraTV.fr,Bostra TV,,,Église évangéliste la Bonne Semence,FR,religious,FALSE,,,,https://www.bostratv.fr/
+BotflixKids.us,Botflix Kids,,Botflix,,US,kids;animation,FALSE,,,,https://botflixkids.com/
+BotflixNewsNetwork.us,Botflix News Network,BNN,Botflix,,US,news,FALSE,,,,https://botflix.tv/watch/bnn
 BotflixRadioo.us,Botflix Radioo,,Botflix,,US,music,FALSE,,,,https://botflix.tv/watch/radioo
 BotflixTV.us,Botflix TV,,Botflix,,US,entertainment;animation,FALSE,,,,https://botflix.tv/watch/tv
 BotswanaTelevision.bw,Botswana Television,BTV;Botswana TV,,,BW,entertainment;music;news,FALSE,2000-07-31,2022-10-02,,https://www.gov.bw/
@@ -6833,13 +6838,13 @@ CTVDramaChannel.ca,CTV Drama Channel,,,Bell Media,CA,entertainment,FALSE,1995-01
 CTVInternacional.hn,CTV Internacional,,,,HN,general,FALSE,,,,https://canal20copanruinas.com/
 CTVLifeChannel.ca,CTV Life Channel,,,Bell Media,CA,lifestyle,FALSE,2016-09-01,,,https://www.ctv.ca/life
 CTVNAKDPlus.in,CTVN AKD Plus,,,Calcutta Television Network,IN,news,FALSE,2016-02-14,,,https://ctvn.co.in/
-CTVNatureChannel.ca,CTV Nature Channel,,,Bell Media,CA,science,FALSE,2025-01-01,,,https://www.ctv.ca/
+CTVNatureChannel.ca,CTV Nature Channel,CTV Nature,,Bell Media,CA,science,FALSE,2025-01-01,,,https://www.ctv.ca/nature
 CTVNewsChannel.ca,CTV News Channel,,,Bell Media,CA,news,FALSE,1997-10-17,,,http://www.ctvnews.ca/ctv-news-channel
 CTVNewsChannel.tw,CTV News Channel,中視新聞台,China Television,,TW,news,FALSE,2004-07-01,,,http://new.ctv.com.tw/News
 CTVQollasuyo.pe,CTV Qollasuyo,,,,PE,general,FALSE,,,,https://ctvqollasuyo.blogspot.com/
 CTVSciFiChannel.ca,CTV Sci-Fi Channel,,,Bell Media,CA,entertainment,FALSE,2019-09-12,,,https://www.ctv.ca/sci-fi
-CTVSpeedChannel.ca,CTV Speed Channel,,,Bell Media,CA,auto,FALSE,2025-01-01,,,https://www.ctv.ca/
-CTVWildChannel.ca,CTV Wild Channel,,,Bell Media,CA,documentary,FALSE,2025-01-01,,,https://www.ctv.ca/
+CTVSpeedChannel.ca,CTV Speed Channel,CTV Speed,,Bell Media,CA,auto,FALSE,2025-01-01,,,https://www.ctv.ca/speed
+CTVWildChannel.ca,CTV Wild Channel,CTV Wild,,Bell Media,CA,documentary,FALSE,2025-01-01,,,https://www.ctv.ca/wild
 CuapacTV.co,Cuapac TV,,,,CO,general,FALSE,,,,
 Cuatro.es,Cuatro,,,Mediaset Espana,ES,general,FALSE,2005-11-07,,,https://www.cuatro.com/
 CuatroTelevision.mx,Cuatro Television,Cuatro Televisión;Canal 4 Zapotlán,,Unidad de Television del Estado de Guanajuato,MX,general,FALSE,1982-09-15,,,https://www.cuatrotelevision.tv/
@@ -7486,7 +7491,7 @@ DiscoveryAsiaTaiwan.tw,Discovery Asia Taiwan,,,Skydance Corporation,TW,entertain
 DiscoveryChannel.au,Discovery Channel,,,Skydance Corporation,AU,entertainment,FALSE,1995-07-01,,,http://www.yourdiscovery.com/au/
 DiscoveryChannel.be,Discovery Channel,,,Skydance Corporation,BE,entertainment,FALSE,2009-10-01,,,https://www.discovery.nl/be
 DiscoveryChannel.bg,Discovery Channel,Discovery Channel България,,Skydance Corporation,BG,entertainment,FALSE,,,,
-DiscoveryChannel.ca,Discovery Channel,,,CTV Specialty Television,CA,entertainment,FALSE,1995-01-01,,,https://www.ctv.ca/discovery
+DiscoveryChannel.ca,Discovery Channel,,,Rogers Sports & Media;Skydance Corporation,CA,documentary;entertainment,FALSE,2025-01-01,,,https://citytvplus.ca/brands/discovery
 DiscoveryChannel.cz,Discovery Channel,,,Skydance EMEA,CZ,,FALSE,,,,
 DiscoveryChannel.de,Discovery Channel,,,Skydance EMEA,DE,entertainment,FALSE,1996-08-27,,,http://discoverychannel.de/
 DiscoveryChannel.dk,Discovery Channel,,,Skydance EMEA,DK,entertainment,FALSE,1989-01-01,,,https://www.discoveryplus.dk/kanaler/discovery/
@@ -7543,7 +7548,7 @@ DiscoveryPlusExtra5.se,Discovery+ Extra 5,,,Warner Bros. Discovery Inc.,SE,,FALS
 DiscoveryPlusExtra6.se,Discovery+ Extra 6,,,Warner Bros. Discovery Inc.,SE,,FALSE,,,,https://www.discoveryplus.com/
 DiscoveryPlusExtra7.se,Discovery+ Extra 7,,,Warner Bros. Discovery Inc.,SE,,FALSE,,,,https://www.discoveryplus.com/
 DiscoveryPlusExtra8.se,Discovery+ Extra 8,,,Warner Bros. Discovery Inc.,SE,,FALSE,,,,https://www.discoveryplus.com/
-DiscoveryScience.ca,Discovery Science,,,CTV Specialty Television,CA,science,FALSE,2010-09-27,,,http://www.ctv.ca/discovery-science
+DiscoveryScience.ca,Discovery Science,,,CTV Specialty Television,CA,science,FALSE,2010-09-27,2025-01-01,CTVNatureChannel.ca,http://www.ctv.ca/discovery-science
 DiscoveryScience.in,Discovery Science,,,Skydance Corporation,IN,science,FALSE,2003-01-01,,,http://www.discoverychannel.co.in/
 DiscoveryScience.us,Discovery Science,,,Skydance Corporation,US,science,FALSE,,,,http://www.sciencechannel.com/
 DiscoveryScienceEurope.uk,Discovery Science Europe,,,Skydance Corporation,UK,science,FALSE,1998-10-01,,,http://www.discoveryuk.com/
@@ -7561,7 +7566,7 @@ DiscoveryTurbo.uk,Discovery Turbo,,,Skydance Corporation,UK,auto,FALSE,2007-03-0
 DiscoveryTurbo.us,Discovery Turbo,,,Skydance Corporation,US,auto,FALSE,2026-01-09,,,
 DiscoveryTurboLatinAmerica.us,Discovery Turbo Latin America,,,Skydance Corporation,US,auto,FALSE,,,,http://www.tudiscovery.com/turbo
 DiscoveryUltra.ru,Discovery Ultra,,,Skydance Corporation,RU,entertainment,FALSE,2020-09-18,2022-03-09,,
-DiscoveryVelocity.ca,Discovery Velocity,,,CTV Specialty Television,CA,auto,FALSE,2005-12-19,,,https://www.ctv.ca/discovery-velocity
+DiscoveryVelocity.ca,Discovery Velocity,,,CTV Specialty Television,CA,auto,FALSE,2005-12-19,2025-01-01,CTVSpeedChannel.ca,https://www.ctv.ca/discovery-velocity
 DiscoveryWings.uk,Discovery Wings,,,Discovery Networks Europe,UK,documentary,FALSE,2000-02-01,2007-03-01,DiscoveryTurbo.uk,
 DiscoveryWorld.us,Discovery World,Discovery Civilisation Channel,,Skydance Corporation,US,entertainment,FALSE,2015-03-16,,,http://www.latam.discovery.com/
 DishaTV.in,Disha TV,,,,IN,,FALSE,,,,https://dishatv.com/
@@ -7629,6 +7634,7 @@ DisneyJuniorScandinavia.uk,Disney Junior Scandinavia,,,The Walt Disney Company,U
 DisneyJuniorSouthAfrica.za,Disney Junior South Africa,,,The Walt Disney Company,ZA,kids,FALSE,,,,http://www.disney.co.za/disney-junior/
 DisneyPlusCinema.uk,Disney+ Cinema,,,,UK,movies,FALSE,2026-03-17,,,
 DisneyStories.in,Disney Stories,,,The Walt Disney Company,IN,kids,FALSE,,,,
+DisneyTV.de,Disney TV,,,The Walt Disney Company EMEA,DE,kids,FALSE,2026-12-01,,,
 DisneyXD.ca,Disney XD,,,Corus Entertainment,CA,kids,FALSE,2015-12-01,2025-09-01,,http://www.disneyxd.ca/
 DisneyXD.gr,Disney XD,,,The Walt Disney Company,GR,kids,FALSE,2009-10-03,2021-01-31,,
 DisneyXD.in,Disney XD,,,The Walt Disney Company (India) Pvt. Ltd.,IN,animation;kids,FALSE,2009-11-14,2019-01-20,MarvelHQ.in,
@@ -9541,7 +9547,7 @@ FlashTV.gr,Flash TV,,,Orestida S.A.,GR,general,FALSE,,,,https://flash-tv.gr/live
 FlashTV.rw,Flash TV,,,Louis B. Kamanzi,RW,general,FALSE,,,,https://flash.rw/
 FlashTV.tr,Flash TV,,,,TR,,FALSE,,,,https://flashtv.com.tr/
 FlavaTV.zm,Flava TV,,,,ZM,entertainment,FALSE,2006-06-23,,,https://flavaradioandtv.com/
-FlavourNetwork.ca,Flavour Network,,,,CA,cooking,FALSE,2025-01-01,,,https://www.flavournetwork.ca/
+FlavourNetwork.ca,Flavour Network,,,Corus Entertainment,CA,cooking,FALSE,2025-01-01,,,https://www.flavournetwork.ca/
 FlexStudioRadioTV.bz,Flex Studio Radio TV,,,,BZ,music,FALSE,,,,https://flexstudioradiotv.com/
 FlexxTV.jm,Flexx TV,,,Flexx FM Media Group Inc.,JM,music,FALSE,,,,https://flexxfm.online/
 FlicksofFury.us,Flicks of Fury,,Pluto TV,Pluto Inc.;Paramount Skydance Corporation,US,movies,FALSE,,,,https://pluto.tv/en/live-tv/flicks-of-fury
@@ -9624,7 +9630,7 @@ FoodChannel.il,Food Channel,,,,IL,cooking,FALSE,,,,https://xnet.ynet.co.il/home/
 FoodFood.in,Food Food,,,Sanjeev Kapoor;Turmeric Vision Private Limited,IN,cooking;lifestyle,FALSE,2011-01-01,,,http://www.foodfood.com/
 Foodies.uk,Foodies,,,,UK,cooking,FALSE,,,,https://www.mimyuni.com/
 Foodies.us,Foodies,,Pluto TV,,US,cooking,FALSE,,,,https://pluto.tv/en/live-tv/foodies
-FoodNetwork.ca,Food Network,,Food Network,Skydance Corporation,CA,cooking,FALSE,2000-10-09,,,http://www.foodnetwork.ca/
+FoodNetwork.ca,Food Network,,,Rogers Sports & Media;Skydance Corporation,CA,cooking,FALSE,2025-01-01,,,https://citytvplus.ca/brands/food-network
 FoodNetwork.cz,Food Network,,Food Network,Skydance EMEA,CZ,,FALSE,,,,
 FoodNetwork.hu,Food Network,,Food Network,Skydance EMEA,HU,cooking,FALSE,2015-01-26,,,http://www.foodnetworktv.com/
 FoodNetwork.ie,Food Network,,,Skydance Corporation,IE,cooking,FALSE,,,,
@@ -9832,6 +9838,7 @@ FreeIndeedTV.ng,Free Indeed TV,,,,NG,religious,FALSE,,,,
 Freenews.am,Freenews,,,Freenews,AM,news,FALSE,2020-01-01,,,https://freenews.am/
 FreeportTV3.us,Freeport TV3,FCTV3,,,US,legislative,FALSE,,,,https://www.freeportmaine.com/fctv3
 FreeSpeechTV.us,Free Speech TV,,,Public Communicators Inc.,US,news,FALSE,1995-01-01,,,https://freespeech.org/
+FreeStuff.us,Free Stuff,,,,US,animation,FALSE,,,,https://378833.xyz
 FreetownTelevisionNetwork.sl,Freetown Television Network,FTN,,,SL,general,FALSE,,,,
 FreeTV.eg,Free TV,,,,EG,music,FALSE,2015-07-20,,,http://freetvmusic.tv/
 FreeTV.mg,Free TV,,,,MG,business;culture,FALSE,,,,https://www.freenews.mg/
@@ -11468,7 +11475,7 @@ Homeful.ca,Homeful,,,Blue Ant Media Corporation,CA,,FALSE,2022-02-16,,,https://w
 HOMEHiroshimaNews.jp,HOME Hiroshima News,HOME広島ニュース,,,JP,news,FALSE,,,,https://www.home-tv.co.jp/
 HomeMadeNation.us,Home.Made.Nation,,,,US,series,FALSE,,,,https://www.aetv.com/home-made
 HomeMallTV.bg,Home Mall TV,,,,BG,shop,FALSE,2021-01-01,,,
-HomeNetwork.ca,Home Network,,,,CA,lifestyle,FALSE,2025-01-01,,,https://www.homenetwork.ca/
+HomeNetwork.ca,Home Network,,,Corus Entertainment,CA,lifestyle,FALSE,2025-01-01,,,https://www.homenetwork.ca/
 HomeOneTV.bg,Home One TV,,,One Media Group LTD,BG,entertainment,FALSE,2020-12-04,,,
 HomePlus.il,Home +,,,,IL,,FALSE,,,,
 HomePlus.ir,HomePlus,,,,IR,movies,FALSE,,,,
@@ -12230,7 +12237,7 @@ Investigation.ca,Investigation,,,,CA,entertainment,FALSE,2013-12-12,,,http://www
 InvestigationbyPlutoTV.de,Investigation by Pluto TV,,Pluto TV,Pluto TV Europe GmbH;Paramount Skydance Corporation,DE,series,FALSE,,,,https://pluto.tv/live-tv/investigation-by-pluto-tv-fr/details
 InvestigationDiscovery.au,Investigation Discovery,ID,,,AU,documentary,FALSE,,,,http://www.investigationdiscovery.com/
 InvestigationDiscovery.br,Investigation Discovery,Investigação Discovery,,,BR,documentary,FALSE,,,,http://id.discoverybrasil.uol.com.br/
-InvestigationDiscovery.ca,Investigation Discovery,,,Bell Media;Skydance Corporation,CA,documentary,FALSE,2001-09-07,,,https://www.ctv.ca/investigation-discovery
+InvestigationDiscovery.ca,Investigation Discovery,,,Rogers Sports & Media;Skydance Corporation,CA,documentary,FALSE,2025-01-01,,,https://citytvplus.ca/brands/id
 InvestigationDiscovery.cz,Investigation Discovery,,,Skydance EMEA,CZ,,FALSE,,,,
 InvestigationDiscovery.fr,Investigation Discovery,,,Skydance EMEA,FR,documentary,FALSE,2015-12-15,,,http://www.discoveryfrance.fr/discoveryinvestigation
 InvestigationDiscovery.hu,Investigation Discovery,,,Skydance EMEA,HU,documentary,FALSE,2009-04-01,,,http://www.investigationdiscovery.com/
@@ -13664,6 +13671,7 @@ KripaTV.in,Kripa TV,,,,IN,religious,FALSE,,,,
 KrishiPitaara.in,Krishi Pitaara,,,,IN,,FALSE,,,,
 KrishiTV.np,Krishi TV,,,,NP,education,FALSE,,,,https://krishitelevision.com/
 KristalTV.si,Kristal TV,,,Interaktiv d.o.o.,SI,shop,FALSE,,,,http://tvkristal.com/
+Kriti1.gr,Kriti1,,,,GR,,FALSE,,,,https://www.kriti1.gr
 KritiTV.gr,Kriti TV,,,Icarus Broadcasting Enterprises S. A.,GR,general,FALSE,1990-12-01,,,https://www.cretetv.gr/contact-us/
 KrolusTV.es,Krolus TV,,,,ES,business,FALSE,,,,https://www.krolus.com/
 Kronehit.at,Kronehit,,,,AT,music,FALSE,,,,https://www.kronehit.at/
@@ -15015,7 +15023,7 @@ MagnaChannel.id,Magna Channel,Magna TV,,Media Group,ID,general,FALSE,2020-07-16,
 Magnat.ru,Magnat,,,,RU,shop,FALSE,,,,https://tvmagnat.tv/pryamoy-efir/
 MagnavisionTV.uk,Magnavision TV,,,Magnavision Ltd,UK,entertainment,FALSE,,,,https://magnavision.tv/
 MagnificentMoviesNetwork.us,Magnificent Movies Network,,,Cannella Media DTC,US,movies;shop,FALSE,,,,
-MagnoliaNetwork.ca,Magnolia Network,DIY Network Canada;Fine Living Canada,,Corus Entertainment;Skydance Corporation,CA,lifestyle,FALSE,2004-01-01,,,http://magnolianetwork.ca/
+MagnoliaNetwork.ca,Magnolia Network,,,Rogers Sports & Media;Skydance Corporation,CA,lifestyle,FALSE,2025-01-01,,,https://citytvplus.ca/brands/magnolia-network
 MagnoliaNetwork.us,Magnolia Network,DIY Network East,,Skydance Corporation,US,lifestyle,FALSE,1999-09-30,,,https://magnolia.com/network/
 MagtiHiti.ge,Magti Hiti,,,Magticom LLC,GE,,FALSE,,,,https://www.magticom.ge/
 MagtiKino.ge,Magti Kino,,,Magticom LLC,GE,movies,FALSE,,,,https://www.magticom.ge/
@@ -16106,7 +16114,7 @@ MohabatTV.ir,Mohabat TV,,,Heart4Iran Ministries,IR,religious,FALSE,,,,https://ww
 MohabatTV.us,Mohabat TV,,,Heart4Iran Ministries,US,religious,FALSE,2012-01-01,,,https://www.mohabat.tv/
 MohammedAbdo.sa,Mohammed Abdo,محمد عبده,Shahid,MBC Group,SA,music,FALSE,,,,
 MohonaTV.bd,Mohona TV,,,Mohona Television Limited,BD,general,FALSE,2010-11-11,,,http://www.mohona.tv/
-MoietCie.ca,Moi et Cie,,,Groupe TVA,CA,lifestyle,FALSE,2011-05-02,,,http://tv.moietcie.ca/
+MoietCie.ca,Moi et Cie,MOI&CIE,,Groupe TVA,CA,lifestyle,FALSE,2011-05-02,2024-04-09,Temoin.ca,http://tv.moietcie.ca/
 MoinestiTV.ro,Moinesti TV,Moinești TV,,Moinesti FM,RO,music,FALSE,,,,https://moinestifm.ro
 MOITV.kh,MOI TV,,,,KH,legislative,FALSE,,,,http://moinews.gov.kh/
 MojaHappymuzika.rs,Moja Happy muzika,,,Ideogram doo,RS,music,FALSE,,,,https://www.happytv.rs/
@@ -18589,7 +18597,7 @@ OLIFE.kr,OLIFE,오라이프;OL!FE,,KT Corporation,KR,lifestyle,FALSE,2020-09-14,
 OliTV.cl,Oli TV,,,,CL,general,FALSE,,,,https://olitv.cl/
 OliTV.in,Oli TV,,,Oli Digital,IN,entertainment,FALSE,,,,https://olidigital.in/
 OllooTV.mn,Olloo TV,,,,MN,general,FALSE,,,,http://www.olloo.mn/
-OLN.ca,OLN,,,Rogers Sports & Media,CA,entertainment,FALSE,1997-10-17,,,http://www.oln.ca/
+OLN.ca,OLN,,,Rogers Sports & Media,CA,entertainment,FALSE,1997-10-17,2024-09-01,Bravo.ca,http://www.oln.ca/
 OlotTV.es,Olot TV,,,,ES,general,FALSE,,,,https://www.olot.tv/olot-televisio-en-directe/
 OLTV.fr,OL TV,,,,FR,sports,FALSE,,,,https://olplay.ol.fr/en/
 OlympiakosSuperLeaguePass.gr,Olympiakos Super League Pass,Cosmote Sport ΟΛΥΜΠΙΑΚΟΣ Super League Pass,Cosmote TV,OTE,GR,sports,FALSE,2022-08-13,,,https://www.cosmote.gr/eshop/global/gadgets/configurator.jsp?productId=prod1640027_prod3
@@ -19010,7 +19018,7 @@ OxiTV.do,OxiTV,,,,DO,general,FALSE,,,,https://www.vivalivetv.com/channel/oxi-tv
 OxygeneTV.pk,Oxygene TV,,,Classic Entertainment Ltd; San Media;Aap Media Network,PK,music,FALSE,2009-01-24,,,
 OxygenHD.ss,Oxygen HD,,,Junub Online Media,SS,entertainment,FALSE,,,,https://oxygentvss.com/
 OxygenMusic.hu,Oxygen Music,,,Digital Technika s.r.o.,HU,music,FALSE,,,,https://oxygenmusic.hu
-OxygenTrueCrime.ca,Oxygen True Crime,,,Bell Media,CA,documentary,FALSE,,,,
+OxygenTrueCrime.ca,Oxygen True Crime,,,Bell Media,CA,documentary,FALSE,2025-01-01,,,https://www.ctv.ca/oxygen-true-crime
 OxygenTrueCrime.us,Oxygen True Crime,,,Oxygen Media LLC;Versant Media Group Inc.,US,documentary,FALSE,2000-02-01,,,http://www.oxygen.com/
 Oye909FM.ve,Oye 90.9 FM,,,,VE,music,FALSE,,,,https://oyetufm.com/video.html
 OyerepaTV.gh,Oyerepa TV,,,,GH,general,FALSE,,,,https://oyerepafmonline.com/
@@ -19684,6 +19692,7 @@ PLAYYPremiumMovie.kr,PLAYY Premium Movie,PLAYY 프리미엄 영화,,,KR,movies,F
 PLAYYWellMadeMovie.kr,PLAYY Well-Made Movie,PLAYY 웰메이드 영화,,,KR,movies,FALSE,,,,
 Plazacanal.uy,Plazacanal,Canal 4 Treinta y Tres,,,UY,general,FALSE,,,,https://tv.vera.com.uy/content/2s6r5
 PlazaTV.cl,Plaza TV,,,,CL,general,FALSE,,,,https://tuplazatv.cl/
+PleasantProgramming.us,Pleasant Programming,,Botflix,,US,relax;music,FALSE,,,,https://botflix.tv/watch/pleasant
 PlenaTV.br,Plena TV,,,,BR,news,FALSE,,,,http://www.folha1.com.br/plena_tv
 PlenitudeTV.br,Plenitude TV,,,,BR,religious,FALSE,,,,https://www.iaptd.com.br/
 PlenitudTV.gt,Plenitud TV,Canal 54,,,GT,religious,FALSE,,,,
@@ -20819,6 +20828,7 @@ QuartoCanaleFlegreo.it,Quarto Canale Flegreo,,,,IT,general,FALSE,,,,
 QuassarTV.pe,Quassar TV,,,Quassar,PE,,FALSE,,,,
 QuatroTV.ar,Quatro TV,,,,AR,,FALSE,,,,https://www.quatrotv.com/
 QuatroTV.pe,Quatro TV,,,,PE,entertainment,FALSE,,,,https://quatrotv.pe/
+QUB.ca,QUB,QUB télé,,Groupe TVA,CA,news,FALSE,2024-01-11,,,https://www.qub.ca/tvaplus/qub
 QUBEAdultFilms.us,QUBE Adult Films,Adult Films,,Warner Communications,US,xxx,TRUE,1977-12-01,1984-01-01,,
 QUBEBetterLiving.us,QUBE Better Living,Better Living,,Warner Communications,US,,FALSE,1977-12-01,1984-01-01,,
 QUBECollegeatHome.us,QUBE College at Home,College at Home,,Warner Communications,US,,FALSE,1977-12-01,1984-01-01,,
@@ -25239,6 +25249,7 @@ SuperiCarly.us,Super! iCarly,,Pluto TV,,US,kids,FALSE,,,,https://pluto.tv/en/liv
 SuperJTVTeramo.it,Super J TV Teramo,,,,IT,,FALSE,,,,
 SuperKaosTV.ar,Super Kaos TV,,,,AR,animation;kids,FALSE,,,,
 Supermama.ua,Supermama,Супермама,,Starlight Media Group,UA,entertainment,FALSE,2024-09-01,,,
+SuperMarioBros.us,Super Mario Bros,,,,US,animation,FALSE,,,,
 SupermarketTV.ru,Supermarket TV,ТВ Клуб;TVClub,,Emitex,RU,shop,FALSE,2005-01-01,2016-01-01,,http://www.smarket-tv.ru/
 SuperMix.br,SuperMix,Mega TV,,Grupo Mix de Comunicação,BR,,FALSE,2009-01-01,2014-11-03,MixTV.br,http://www.tvsupermix.com.br/
 SuperMovie.mn,Super Movie,,,,MN,movies,FALSE,,,,https://www.ddishtv.mn/movies?type=5
@@ -26458,6 +26469,7 @@ TemanggungTV.id,Temanggung TV,,,,ID,,FALSE,,,,
 TemaTV.xk,Tema TV,,,,XK,general,FALSE,,,,https://www.tvtema.net/
 TemeculaTV.us,Temecula TV,,,,US,,FALSE,,,,https://temeculaca.gov/tv
 TemkoTV.gh,Temko TV,,,,GH,,FALSE,,,,
+Temoin.ca,Temoin,Témoin,,Groupe TVA,CA,documentary;series,FALSE,2024-04-09,,,https://www.qub.ca/tvaplus/temoin
 Tempe11.us,Tempe 11,,,,US,,FALSE,,,,https://www.tempe.gov/community/tempe-11
 TempleTV.ng,Temple TV,,,,NG,,FALSE,,,,https://jctm.org/
 TempoAfricTV.us,Tempo Afric TV,,,,US,news,FALSE,,,,http://www.tempoafrictv.com/
@@ -26901,6 +26913,7 @@ TlnovelasLatinAmerica.mx,Tlnovelas Latin America,,Televisa Networks,,MX,series,F
 TlnovelasMexico.mx,Tlnovelas Mexico,,Televisa Networks,,MX,series,FALSE,1997-09-15,,,https://www.televisa.com/tlnovelas
 TLNTeleLazioNord.it,TLN Tele Lazio Nord,,,,IT,,FALSE,,,,
 TLPlus.sv,TL+,,Grupo TL+,Jacqueline,SV,animation;series;entertainment,FALSE,2024-11-04,,,https://tlmas.elektamedia.com/
+TLPlusSantaAna.sv,TL+ Santa Ana,,Grupo TL+,René Blight,SV,animation;entertainment;family;series;general,FALSE,2025-10-20,,,https://santaanatlmashd.blogspot.com/
 TLSAfrica.tg,TLS Africa,,,,TG,,FALSE,,,,
 TLTMolise.it,TLT Molise,,,,IT,general,FALSE,,,,https://www.tltmolise.it/
 TLUM.ru,TLUM,ТЛУМ,,VGTRK,RU,kids,FALSE,2016-04-22,2019-12-01,Mult.ru@HD,https://tlum.ru/
@@ -28603,6 +28616,7 @@ TVMazowsze.pl,TV Mazowsze,,,,PL,entertainment,FALSE,,,,https://www.tvmazowsze.pl
 TVMChannel.ru,TVMChannel,,,,RU,,FALSE,,,,https://tvmchannel.ru/
 TVMCordoba.es,TVM Cordoba,TVM Córdoba,,,ES,,FALSE,,,,
 TVMedvode.si,TV Medvode,,,,SI,general,FALSE,,,,https://www.tv-m.si/
+TVMegaBrejo.br,TV Mega Brejo,,,,BR,entertainment,FALSE,2026-11-30,,,
 TVMEID.ga,TV MEID,,,,GA,general,FALSE,,,,
 TVMeio.br,TV Meio,,,,BR,general,FALSE,,,,
 TVMelos.rs,TV Melos,ТВ Мелос,,Jasminka Jovanović;Miloš Jovanović;Milan Jovanović,RS,,FALSE,,,,
@@ -29665,7 +29679,7 @@ UruguayPresidencia.uy,Uruguay Presidencia,,,,UY,legislative,FALSE,,,,https://www
 USACTV.gt,USAC TV,,,,GT,culture,FALSE,,,,https://www.tvusac.com/?page_id=121
 Usadba.ru,Usadba,Усадьба,,Stream,RU,,FALSE,,,,http://usadba.tv/
 UsambaraMountainTV.tz,Usambara Mountain TV,,,,TZ,religious,FALSE,,,,
-USANetwork.ca,USA Network,,,Bell Media,CA,series;movies,FALSE,2025-01-01,,,
+USANetwork.ca,USA Network,,,Bell Media,CA,series;movies,FALSE,2025-01-01,,,https://www.ctv.ca/usa-network
 USANetwork.us,USA Network,,,Versant Media Group Inc.,US,movies;series;sports;comedy,FALSE,,,,https://www.usanetwork.com/
 USANetworkLatinAmerica.us,USA Network Latin America,,,,US,,FALSE,2023-10-01,,,http://www.nbcuniversal.com/brands
 USATODAY.us,USA TODAY,,,USA TODAY Co. Inc.,US,news,FALSE,,,,https://www.usatoday.com/
@@ -29811,6 +29825,7 @@ VantageClassic.ee,Vantage Classic,,Vantage Television,Lulzy Broadcasting OÜ,EE,
 VantageDance.ee,Vantage Dance,,,Lulzy Broadcasting OÜ,EE,music,FALSE,2025-11-30,,,https://vantagetv.ee
 VantageMusic.ee,Vantage Music,,Vantage Television,Lulzy Broadcasting OÜ,EE,music,FALSE,2025-11-30,,,https://vantagetv.ee
 VantageRock.ee,Vantage Rock,,Vantage Television,Lulzy Broadcasting OÜ,EE,music,FALSE,2025-11-30,,,https://vantagetv.ee
+VantageXmas.ee,Vantage Xmas,,Vantage Television,Lulzy Broadcasting OÜ,EE,music,FALSE,2026-12-01,,,
 VAPATV.lk,VAPA TV,,,,LK,education,FALSE,,,,https://www.dantv.lk/
 VarendraTV.bd,Varendra TV,,,,BD,general,FALSE,,,,
 VariedTV.ar,VariedTV,,,,AR,entertainment,FALSE,,,,https://www.variedtv.online/
@@ -29971,6 +29986,7 @@ VFilmPremiere.se,V Film Premiere,,,,SE,movies,FALSE,2020-06-01,,,
 VGNTV.us,VGN TV,,,,US,,FALSE,,,,https://www.glocal.tv/tviet-vgn-tv-thuanviet
 Vgostyakhuskazki.ru,V gostyakh u skazki,В гостях у сказки,,Time Media Group;Red Media,RU,kids,FALSE,,,,https://skazka-tv.com/
 VGTV.no,VG TV,,,,NO,,FALSE,,,,https://www.vgtv.no/
+VH010.us,VH010,Botflix VH010,Botflix,,US,music,FALSE,,,,https://botflix.tv/watch/vh010
 VH1.br,VH1,,,,BR,music,FALSE,,2020-10-07,MTV00s.uk,https://www.vh1.com/
 VH1.dk,VH1,,,,DK,music,FALSE,2008-03-15,2024-04-01,NickMusicEurope.uk,
 VH1.id,VH1,,,,ID,music,FALSE,2004-01-01,2007-01-01,,
@@ -31559,7 +31575,7 @@ YomiuriTV.jp,Yomiuri TV,読売テレビ;読テレ;ytv,NNN/NNS,Yomiuri Telecastin
 YoMTV.us,Yo! MTV,,Pluto TV,Pluto Inc.;Paramount Skydance Corporation,US,music,FALSE,,,,https://pluto.tv/en/live-tv/yo-mtv
 YongweTV.rw,Yongwe TV,,,Harerimana Joseph,RW,general,FALSE,,,,
 YonhapNewsTV.kr,Yonhap News TV,연합뉴스TV,,,KR,general,FALSE,,,,https://www.yonhapnewstv.co.kr/
-Yoopa.ca,Yoopa,,,Groupe TVA,CA,,FALSE,2010-04-01,,,http://www.yoopa.ca/
+Yoopa.ca,Yoopa,,,Groupe TVA,CA,kids,FALSE,2010-04-01,2024-01-11,QUB.ca,http://www.yoopa.ca/
 YoseChannel.jp,Yose Channel,,,,JP,,FALSE,,,,
 Yoshlar.uz,Yoshlar,,,,UZ,general,FALSE,,,,https://www.mtrk.uz/uz/tv/yoshlar/
 YossoTVSexy.ru,Yosso TV Sexy,Yosso Sexy,,,RU,movies,FALSE,,,,https://tvlider.net/

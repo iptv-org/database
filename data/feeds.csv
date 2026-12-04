@@ -230,6 +230,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 360News.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 360RFTV.cr,SD,SD,,TRUE,c/CR,America/Costa_Rica,spa,576i
 360Tennis.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
+360ThamTuConan.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie;eng,576i
 360TuneBox.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,eng,576i
 360TV.ar,SD,SD,,TRUE,ct/ARBUE,America/Argentina/Buenos_Aires,spa,576i
 360TV.lv,SD,SD,,TRUE,c/LV,Europe/Riga,lav,576i
@@ -23152,7 +23153,7 @@ MiMusicaRegional.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,576i
 MiMusicaRomantica.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,576i
 MiMusicaSalsa.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,576i
 MinberTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh;orm,576i
-MindanowNetworkTV.ph,HD,HD,,TRUE,c/PH,Asia/Manila,eng;tgl;ceb,1080p
+MindanowNetwork.ph,HD,HD,,TRUE,c/PH,Asia/Manila,eng;tgl;ceb,1080p
 MindCastTV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 MinecrafTV.us,Germany,Germany,,FALSE,c/DE,Europe/Berlin,deu,576i
 MinecrafTV.us,UK,UK,,FALSE,c/UK,Europe/London,eng,576i
@@ -31409,7 +31410,6 @@ RaiYoyo.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RaizalTV.co,SD,SD,,TRUE,c/CO,America/Bogota,eng;icr,480i
 RajAsia.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 RajdhaniTV.bd,HD,HD,,TRUE,c/BD,Asia/Dhaka,ben,1080p
-RajdhaniTV.bd,SD,SD,,FALSE,c/BD,Asia/Dhaka,ben,576i
 RajDigitalPlus.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 RajeenTV.ps,SD,SD,,TRUE,c/PS,Asia/Gaza,ara,576i
 RajMusixKannada.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,kan,576i
@@ -41406,7 +41406,8 @@ TVMazowsze.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,1080p
 TVMChannel.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 TVMCordoba.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 TVMedvode.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
-TVMegaBrejo.br,HD,HD,,TRUE,c/BR,America/Sao_Paulo,por,1080i
+TVMegaBrejo.br,HD,HD,,FALSE,c/BR,America/Sao_Paulo,por,1080i
+TVMegaBrejo.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,720p
 TVMEID.ga,SD,SD,,TRUE,c/GA,Africa/Libreville,fra,576i
 TVMeio.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,576i
 TVMelos.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i

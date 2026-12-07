@@ -936,6 +936,7 @@ AhiTV.tr,Ahi TV,,,,TR,general,FALSE,,,,https://www.ahitv.com.tr/
 AhlAlquranTV.sa,Ahl-Alquran TV,أهل القرآن,,,SA,religious,FALSE,,,,https://www.ahlu.tv/
 AhlebaitTV.uk,Ahlebait TV,أهل البيت,,Ahlebait Network Ltd.,UK,religious,FALSE,2009-08-01,,,https://ahlebaittv.net/
 AhlouMourideTV.sn,Ahlou Mouride TV,,,,SN,religious,FALSE,,,,https://www.mourides.com/
+AhlouSunnahTV.sn,Ahlou Sunnah TV,Sunnah Media Groupe,Sunnah.Media.Groupe,Sunnah-Media-Groupe,SN,religious,FALSE,,,,https://sunnahmediagroupe.com
 AhluAlQuranTV.sa,Ahlu Al Quran TV,,,,SA,religious,FALSE,,,,https://makkahlive.net/tvquran.aspx
 AhlulbaytTV.uk,Ahlulbayt TV,,,,UK,religious,FALSE,2009-08-17,,,https://ahlulbayt.co.uk/
 AhoraTV.do,Ahora TV,ATV Canal 35,,ACD Media,DO,general,FALSE,,,,https://www.ahoratv.com/
@@ -1164,7 +1165,7 @@ AlikhbariaSyria.sy,Alikhbaria Syria,الإخبارية السورية,,RTV Syria
 AlIman.ye,Al-Iman,,,,YE,religious,FALSE,,,,https://alemaanwebtv.net/
 AlImanTV.id,Al-Iman TV,,,,ID,religious,FALSE,,,,https://aliman.id/
 AlImanTV.lb,Al-Iman TV,,,,LB,religious,FALSE,,,,https://www.alimantv.com.lb/
-AlInsenTV.tn,Al Insen TV,قناة الإنسان,,,TN,religious,FALSE,2012-08-13,,,https://www.alinsen.tv/
+AlInsenTV.tn,Al Insen TV,قناة الإنسان,,Mohamed Ali Chebbi,TN,religious,FALSE,2012-08-13,,,https://www.alinsen.tv/
 AlIraqia.iq,Al Iraqia,العراقيّة,,Iraqi Media Network,IQ,general,FALSE,2003-04-22,,,http://imn.iq/
 AlIraqiaKurdish.iq,Al Iraqia Kurdish,,Iraqi Media Network,,IQ,,FALSE,,,,http://imn.iq/
 AlIraqiaNews.iq,Al Iraqia News,,,Iraqi Media Network,IQ,news,FALSE,2003-04-22,,,http://imn.iq/
@@ -1743,28 +1744,48 @@ ANTENNAComedy.ru,ANTENNA Comedy,ANTENNA Комедии,ANTENNA,Antenna Media Net
 ANTENNACrime.ru,ANTENNA Crime,ANTENNA Криминал,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNADetective.ru,ANTENNA Detective,ANTENNA Детективы,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNADisasterMovies.ru,ANTENNA Disaster Movies,ANTENNA Фильмы-катастрофы,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAEasternEurope.ru,ANTENNA Eastern Europe,ANTENNA Восточная Европа,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAEpicsLegends.ru,ANTENNA Epics & Legends,ANTENNA Эпосы и легенды,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAFairyTales.ru,ANTENNA Fairy Tales,ANTENNA Сказки,ANTENNA,Antenna Media Network,RU,kids,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAFamily.ru,ANTENNA Family,ANTENNA Для всей семьи,ANTENNA,Antenna Media Network,RU,family,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAFamilyComedy.ru,ANTENNA Family Comedy,ANTENNA Семейные комедии,ANTENNA,Antenna Media Network,RU,family,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAFantasy.ru,ANTENNA Fantasy,ANTENNA Фэнтези,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAGermanCinema.ru,ANTENNA German Cinema,ANTENNA Немецкое кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAHeist.ru,ANTENNA Heist,ANTENNA Ограбления,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAHistoryMovies.ru,ANTENNA History Movies,ANTENNA История,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAHollywoodClassics.ru,ANTENNA Hollywood Classics,ANTENNA Голливудская классика,ANTENNA,Antenna Media Network,RU,classic,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAHorror.ru,ANTENNA Horror,ANTENNA Ужасы,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAHorrorComedy.ru,ANTENNA Horror Comedy,ANTENNA Комедии ужасов,ANTENNA,Antenna Media Network,RU,comedy,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAJapaneseCinema.ru,ANTENNA Japanese Cinema,ANTENNA Японское кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAKids.ru,ANTENNA Kids,ANTENNA Детское кино,ANTENNA,Antenna Media Network,RU,kids,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAKoreanCinema.ru,ANTENNA Korean Cinema,ANTENNA Корейское кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAMafiaGangsters.ru,ANTENNA Mafia & Gangsters,ANTENNA Мафия и гангстеры,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAMartialArts.ru,ANTENNA Martial Arts,ANTENNA Боевые искусства,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAMonstersZombies.ru,ANTENNA Monsters & Zombies,ANTENNA Монстры и зомби,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNANewReleases.ru,ANTENNA New Releases,ANTENNA Новинки,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNANewYearMovies.ru,ANTENNA New Year Movies,ANTENNA Новогоднее кино,ANTENNA,Antenna Media Network,RU,family,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNANoir.ru,ANTENNA Noir,ANTENNA Нуар,ANTENNA,Antenna Media Network,RU,classic,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAPrisonEscape.ru,ANTENNA Prison & Escape,ANTENNA Тюрьма и побег,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNARetro.ru,ANTENNA Retro,ANTENNA Ретро,ANTENNA,Antenna Media Network,RU,classic,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNARetroSciFi.ru,ANTENNA Retro Sci-Fi,ANTENNA Ретро-фантастика,ANTENNA,Antenna Media Network,RU,classic,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNARomanticComedy.ru,ANTENNA Romantic Comedy,ANTENNA Романтические комедии,ANTENNA,Antenna Media Network,RU,comedy,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNARussianCinema.ru,ANTENNA Russian Cinema,ANTENNA Российское кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNARussianComedy.ru,ANTENNA Russian Comedy,ANTENNA Российские комедии,ANTENNA,Antenna Media Network,RU,comedy,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAScandinavianCinema.ru,ANTENNA Scandinavian Cinema,ANTENNA Скандинавское кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 AntennaSicilia.it,Antenna Sicilia,,,La Sicilia Multimedia,IT,general,FALSE,1979-01-01,,,https://www.lasiciliaweb.it/live-antennasicilia/
+ANTENNASovietDetective.ru,ANTENNA Soviet Detective,ANTENNA Советские детективы,ANTENNA,Antenna Media Network,RU,classic,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNASpyMovies.ru,ANTENNA Spy Movies,ANTENNA Шпионское кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 AntennaSud.it,Antenna Sud,,,,IT,general,FALSE,,,,https://www.antennasud.com/streaming/
 AntennaSudExtra.it,Antenna Sud Extra,,,,IT,general,FALSE,,,,https://www.antennasud.com/streaming-92/
+ANTENNASuperheroes.ru,ANTENNA Superheroes,ANTENNA Супергерои,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNASurvival.ru,ANTENNA Survival,ANTENNA Выживание,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNATeenMovies.ru,ANTENNA Teen Movies,ANTENNA Подростковое кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 AntennaTre.it,Antenna Tre,A3,,,IT,general,FALSE,,,,https://antennatre.medianordest.it/
+ANTENNATurkishCinema.ru,ANTENNA Turkish Cinema,ANTENNA Турецкое кино,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 AntennaTV.us,Antenna TV,,,Nexstar Media Group,US,entertainment,FALSE,2010-08-30,,,https://antennatv.tv/
 ANTENNAWar.ru,ANTENNA War,ANTENNA Военные,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 ANTENNAWesterns.ru,ANTENNA Westerns,ANTENNA Вестерны,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
+ANTENNAWWII.ru,ANTENNA WWII,ANTENNA Великая Отечественная,ANTENNA,Antenna Media Network,RU,movies,FALSE,2026-11-01,,,https://antenna-tv.com
 AntenneA.cd,Antenne A,,,Antenne A SPRL,CD,general,FALSE,1991-06-13,,,https://antennetva.com/
 AntenneKaernten.at,Antenne Kaernten,,,Antenne Kärnten Regionalradio GmbH & Co KG,AT,music,FALSE,1998-05-05,,,https://kaernten.antenne.at/
 AntenneReunion.fr,Antenne Reunion,Antenne Réunion,,Cirano Group,FR,general,FALSE,1990-03-02,,,https://www.antennereunion.fr/
@@ -2628,7 +2649,7 @@ B4UKadak.in,B4U Kadak,,B4U,B4U Television Network India Limited,IN,movies,FALSE,
 B4UMovies.in,B4U Movies,,B4U,B4U Television Network India Limited,IN,movies,FALSE,2000-09-03,,,http://b4umovies.in/
 B4UMusic.in,B4U Music,,B4U,B4U Television Network India Limited,IN,music,FALSE,2000-09-03,,,https://b4umusic.in/
 B92.rs,B92,,,Kopernikus Technology,RS,music,FALSE,,,,https://b92.tv/
-BaanBaanTV73.th,Baan Baan TV 73,,,,TH,,FALSE,,,,http://baanbaantv73.com/
+BaanBaanTV73.th,Baan Baan TV 73,,,,TH,,FALSE,,,,https://www.baanbaantv.com/
 BabaIjebu1.ng,Baba Ijebu 1,,,,NG,shop,FALSE,,,,https://babaijebu.ng/
 BabaIjebu2.ng,Baba Ijebu 2,,,,NG,shop,FALSE,,,,https://babaijebu.ng/
 BabaIjebu3.ng,Baba Ijebu 3,,,,NG,shop,FALSE,,,,https://babaijebu.ng/
@@ -5983,7 +6004,7 @@ CineporMovistarPlusPlus.es,Cine por Movistar Plus+,Estrenos por Movistar Plus+;M
 CinePremiere.us,Cine Premiere,,Pluto TV,Pluto Inc.;Paramount Skydance Corporation,US,movies,FALSE,,,,https://pluto.tv/en/live-tv/cine-premiere
 CinePremium.us,Cine Premium,,,Latin Entertainment Group,US,movies,FALSE,,,,https://www.latingroup.us/cp.html
 CinePride.us,CinePride,,,,US,lifestyle,FALSE,,,,https://watch.plex.tv/live-tv/channel/cinepride-2
-CineramaTelevision.bo,Cinerama Television,,,,BO,entertainment,FALSE,,,,https://cineramatv.com/
+CineramaTelevision.bo,Cinerama Television,,,,BO,entertainment,FALSE,,,,https://cineramatvbo.com/
 CineReal.us,Cine Real,,,,US,,FALSE,,,,https://watch.plex.tv/live-tv/channel/cine-real
 CineRetrobyPlutoTV.de,Cine Retro by Pluto TV,Ciné Rétro by Pluto TV,Pluto TV,Pluto TV Europe GmbH;Paramount Skydance Corporation,DE,movies,FALSE,,,,https://pluto.tv/live-tv/cine-retro-by-pluto-tv-fr/details
 CineRomancebyPlutoTV.de,Cine Romance by Pluto TV,Ciné Romance by Pluto TV,Pluto TV,Pluto TV Europe GmbH;Paramount Skydance Corporation,DE,movies,FALSE,,,,https://pluto.tv/live-tv/cine-romance-by-pluto-tv-fr/details
@@ -8944,6 +8965,7 @@ Europe1.gr,Europe1,,,Europe 1 Radiotileoptiki S.A.,GR,general;news,FALSE,,,,http
 Europe1TV.fr,Europe 1 TV,,,Lagardère Radios,FR,news,FALSE,2025-12-08,,,https://www.europe1.fr/
 Europe2PopTV.fr,Europe2 Pop TV,CStar Hits France,Europe2,Canal+ Group,FR,music,FALSE,2016-02-27,,,https://www.europe2.fr/
 EuropeanLeagueofFootballTV.us,European League of Football TV,,Pluto TV,,US,sports,FALSE,,,,https://pluto.tv/en/live-tv/european-league-of-football-tv-gb
+EuropeanRacingChannel.uk,European Racing Channel,,,,UK,sports,FALSE,,,,
 Eurosport.fr,Eurosport,,,Skydance Corporation,FR,sports,FALSE,,,,https://www.eurosport.fr/
 Eurosport.in,Eurosport,,,Skydance Corporation,IN,sports,FALSE,2020-03-18,,,https://eurosport.co.in/
 Eurosport.no,Eurosport,,,Skydance Corporation,NO,sports,FALSE,,,,https://www.eurosport.no/
@@ -11366,6 +11388,7 @@ HitTVChannel.kz,Hit TV Channel,,,Shahar Media Group,KZ,music,FALSE,2003-10-21,,,
 HiTV.cm,Hi TV,,,,CM,,FALSE,,,,
 HiTV.lk,Hi TV,,,,LK,,FALSE,,,,http://hitv.dailymirror.lk/
 HITV.ru,HITV,,,,RU,music,FALSE,2015-12-18,2017-12-31,,http://hittv.ru
+HiTV.vn,HiTV,,,Hanoi Media Group,VN,,FALSE,2007-10-20,,,https://hitv.com.vn/
 Hitz1067FM.bb,Hitz 106.7 FM,,,,BB,music,FALSE,,,,https://www.hitzfm106.com/
 HitzTV.bz,Hitz TV,,,Rick Alcoser,BZ,music,FALSE,,,,https://www.hitz100-oyefm.com/
 HiWayTV.at,HiWay TV,,,,AT,general,FALSE,,,,http://www.hiway-tv.at/
@@ -12025,6 +12048,7 @@ IHeart90s.us,I Heart 90s,,,,US,music,FALSE,,,,https://www.iheart.com/live/iheart
 IHeartMovies.ph,I Heart Movies,,,GMA Network Inc.,PH,movies,FALSE,2021-04-05,,,https://www.gmanetwork.com/entertainment/tv/i_heart_movies/
 iHolyfieldTV.us,iHolyfield TV,,,,US,,FALSE,,,,http://www.myholyfieldtv.com/
 iHQDrama.kr,iHQ Drama,,,EMB Production Comapny,KR,series,FALSE,2022-02-21,,,https://ihq.co.kr/drama/
+iHypnosisTV.uk,iHypnosis TV,,,iHypnosis,UK,relax;lifestyle;education;music,FALSE,,,,https://ihypnosis.org.uk
 IIPCTV.ca,IIPC TV,,,,CA,religious,FALSE,,,,https://www.iipccanada.com/contacts/
 IjsselmondTV.nl,Ijsselmond TV,,,,NL,general,FALSE,,,,https://rtvijsselmond.nl/contact/
 IkhZasagTV.mn,Ikh Zasag TV,Их Засаг Телевиз,,,MN,education,FALSE,,,,https://www.ikhzasag.edu.mn/
@@ -17071,7 +17095,6 @@ NationalGeographic.au,National Geographic,,,The Walt Disney Company,AU,documenta
 NationalGeographic.bg,National Geographic,,,,BG,documentary,FALSE,,,,http://www.natgeotv.com/bg
 NationalGeographic.br,National Geographic,National Geographic Brasil,,National Geographic Partners LLC,BR,documentary,FALSE,2000-11-01,2025-02-28,,http://www.foxplaybrasil.com.br/channel/natgeo
 NationalGeographic.ca,National Geographic,,,Corus Entertainment,CA,documentary,FALSE,2001-08-15,,,http://natgeotv.com/ca
-NationalGeographic.co,National Geographic,,,,CO,documentary,FALSE,,,,
 NationalGeographic.cz,National Geographic,,,,CZ,documentary,FALSE,,,,http://www.natgeotv.com/cz
 NationalGeographic.de,National Geographic,National Geographic Channel,,The Walt Disney Company Germany GmbH,DE,documentary,FALSE,2004-11-01,,,http://www.nationalgeographic.de/
 NationalGeographic.dk,National Geographic,,,The Walt Disney Company Nordic,DK,documentary,FALSE,1997-09-01,,,http://www.natgeotv.com/dk
@@ -17737,6 +17760,7 @@ NHTamilGold.in,NH Tamil Gold,NH தமிழ் தங்கம்,,,IN,movies,F
 NHTV.kr,NHTV,NHTV 농협방송,,,KR,entertainment,FALSE,,,,http://nhtv.co.kr/
 NhyirabaTV.gh,Nhyiraba TV,,,,GH,general,FALSE,,,,
 NiagaTV.id,Niaga TV,,,,ID,religious,FALSE,,,,http://www.niaga.tv/
+NicaPlus.ni,Nica+,,,,NI,,TRUE,2026-10-23,,,
 NicaraoTV.ni,Nicarao TV,Canal 51,,Gobierno de Nicaragua,NI,entertainment,FALSE,2022-05-31,,,
 NicaSportsTV.ni,NicaSports TV,,,Real Estelí Fútbol Club,NI,sports,FALSE,2024-03-11,,,https://nicasports.tv/
 Nice.de,Nice,,,,DE,music,FALSE,,,,https://du-bist-nice.de/
@@ -19450,6 +19474,7 @@ PersianaSports2.fr,Persiana Sports 2,,,Persiana Media Group,FR,sports,FALSE,,,,h
 PersianaSports3.fr,Persiana Sports 3,,,Persiana Media Group,FR,sports,FALSE,,,,https://www.persianagroup.tv/
 PersianaSports4.fr,Persiana Sports 4,,,Persiana Media Group,FR,sports,FALSE,,,,https://www.persianagroup.tv/
 PersianaTeen.fr,Persiana Teen,,,Persiana Media Group,FR,kids,FALSE,,,,https://www.persianagroup.tv/
+PersianaTeen.ir,Persiana Teen,,,Pesiana Media Group,IR,,FALSE,,,,
 PersianaTravel.fr,Persiana Travel,,,Persiana Media Group,FR,documentary,FALSE,,,,https://www.persianagroup.tv/
 PersianaTurkiye.fr,Persiana Turkiye,,,Persiana Media Group,FR,entertainment,FALSE,2016-01-01,,,https://www.persianagroup.tv/live/persiana-turkiye
 PersianaTwo.fr,Persiana Two,,Persiana,Persiana Media Group,FR,general,FALSE,2016-01-01,,,https://www.persianagroup.tv/live/persiana-two
@@ -20381,7 +20406,7 @@ PowervisionTV.in,Powervision TV,,,,IN,religious,FALSE,,,,https://www.powervision
 PowranMedia.in,Powran Media,Powran TV,,,IN,entertainment,FALSE,,,,
 PoyoTV.kr,Poyo TV,뽀요TV,,,KR,kids,FALSE,,,,
 PPMtv.us,PPMtv,,,,US,general,FALSE,,,,https://www.ppmtvnh.org/
-PPPTV.ke,PPP TV,,,,KE,,FALSE,,,,https://triplep.tv/
+PPPTV.ke,PPP TV,,,,KE,,FALSE,,,,https://www.pppfan.com/tv
 PPTV.th,PPTV,PPTV HD;PPTV HD 36;Prasert Prasarttong-Osoth Television,,,TH,,FALSE,,,,https://www.pptvhd36.com/
 PPVChoice940.jp,PPV Choice 940,,,,JP,,TRUE,,,,
 PPVChoice941.jp,PPV Choice 941,,,,JP,,TRUE,,,,
@@ -27089,6 +27114,7 @@ ToonamiAfrica.us,Toonami Africa,,,Skydance EMEA,US,animation,FALSE,,,,https://ww
 ToonamiAftermath.us,Toonami Aftermath,,,,US,animation,FALSE,,,,https://www.toonamiaftermath.com/
 ToonAVision.ca,ToonAVision,,,,CA,animation;kids,FALSE,,,,http://www.toonavision.ca/
 Tooncast.us,Tooncast,,,Skydance Corporation,US,animation;kids,FALSE,2008-12-01,,,http://www.tooncast.tv/
+TooncastBrasil.br,Tooncast Brasil,Tooncast WebTV,Grupo Classic,,BR,kids,FALSE,,,,
 ToonDisney.in,Toon Disney,,,Walt Disney Television International (India);Satellite Television Asian Region Ltd. (STAR),IN,animation;kids,FALSE,2004-12-17,2009-11-14,DisneyXD.in,
 Toonee.th,Toonee,,,,TH,animation;kids,FALSE,,,,https://toonee.tv/
 ToonGoggles.us,ToonGoggles,,,ToonGoggles,US,kids,FALSE,,,,https://www.toongoggles.com/
@@ -31632,7 +31658,7 @@ YouSatTV.us,YouSat TV,يوسات,,,US,,FALSE,,,,https://yousat.tv/
 YoutooAmerica.us,Youtoo America,,,,US,entertainment,FALSE,,,,
 YouTubeTVZen.us,YouTube TV Zen,,,YouTube Inc.,US,relax,FALSE,2024-12-04,,,
 Youtv.au,You.tv,,Network 10,,AU,shop,FALSE,2024-07-01,,,https://youtv.com.au/
-YouTV.vn,You TV,,,Hanoi Media Group,VN,family;entertainment,FALSE,2009-10-28,,,https://hanoionline.vn/
+YouTV.vn,YouTV,,,Hanoi Media Group,VN,family;entertainment,FALSE,2009-10-28,,,https://youtv.vn/
 YOYInternational.id,YOY International,,,Edge Group,ID,general,FALSE,2026-06-25,,,https://yoyinternational.renderforestsites.com/
 YRFMusic.in,YRF Music,,,Yash Raj Films (YRF) Pvt. Ltd.,IN,music,FALSE,2024-07-14,,,https://www.yashrajfilms.com/divisions/yrf-digital/yrf-music-fast-channel
 YSTV.mu,YSTV,,,,MU,general,FALSE,2011-01-01,,MBC11.mu,https://mbcradio.tv/ystv

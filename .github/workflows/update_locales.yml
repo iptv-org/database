@@ -1,0 +1,47 @@
+name: Update Locales
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'data/*.csv'
+permissions:
+  contents: write
+concurrency:
+  group: update-locales
+  cancel-in-progress: false
+jobs:
+  main:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        if: ${{ !env.ACT }}
+        id: create-app-token
+        with:
+          app-id: ${{ secrets.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ env.ACT && github.token || steps.create-app-token.outputs.token }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.12.0'
+          cache: 'npm'
+      - name: install dependencies
+        run: npm ci
+      - name: generate locales
+        run: npm run locales:generate
+      - name: setup git
+        run: |
+          git config user.name "iptv-bot[bot]"
+          git config user.email "84861620+iptv-bot[bot]@users.noreply.github.com"
+      - name: commit and push changes
+        run: |
+          git add locales/eng/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "[Bot] Update locales" -m "Committed by [iptv-bot](https://github.com/apps/iptv-bot) via [update_locales](https://github.com/iptv-org/database/actions/runs/${{ github.run_id }}) workflow." --no-verify
+            if [ "${{ !env.ACT && github.ref == 'refs/heads/master' }}" = "true" ]; then
+              git pull --rebase
+              git push
+            fi
+          fi

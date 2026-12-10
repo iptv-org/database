@@ -9,7 +9,7 @@
     "db:validate": "tsx scripts/commands/db/validate.ts",
     "db:export": "tsx scripts/commands/db/export.ts",
     "db:update": "tsx scripts/commands/db/update.ts",
-    "locales:generate": "tsx scripts/commands/locales/generate.ts",
+    "locales:update": "tsx scripts/commands/locales/update.ts",
     "issue:validate": "tsx scripts/commands/issue/validate.ts",
     "lint": "npx eslint \"{scripts,tests}/**/*.{ts,js}\"",
     "test": "npx vitest run --no-file-parallelism",

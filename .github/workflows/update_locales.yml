@@ -29,8 +29,8 @@ jobs:
           cache: 'npm'
       - name: install dependencies
         run: npm ci
-      - name: generate locales
-        run: npm run locales:generate
+      - name: update locales
+        run: npm run locales:update
       - name: setup git
         run: |
           git config user.name "iptv-bot[bot]"

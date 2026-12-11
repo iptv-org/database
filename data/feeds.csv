@@ -1970,6 +1970,7 @@ AllSportsTVNetwork.us,SD,SD,,TRUE,c/US,America/Phoenix,eng,480i
 AlltheKPop.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 AllTimeMovies.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 AlltimeTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
+AllTV.ca,HD,HD,,TRUE,c/CA,America/Toronto,kor,1080i
 AllTV.ph,HD,HD,,FALSE,c/PH,Asia/Manila,tgl;eng,1080i
 AllTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
 AllWeddingsWEtv.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -4485,6 +4486,7 @@ Bellavision.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 BelleAmie.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 BellevueTV.us,SD,SD,,TRUE,ct/USBVE,America/New_York,eng,480i
 BellezaAndina.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
+BellFibeTV1.ca,HD,HD,,TRUE,s/CA-ON;s/CA-QC,America/Toronto,eng;fra,1080i
 BellinghamGovernmentChannel.us,SD,SD,,TRUE,ct/USBJX,America/Los_Angeles,eng,480i
 BelmediaTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 BelmontTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
@@ -5982,6 +5984,7 @@ CampusTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 CampusTV.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,480i
 CamTele3.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 CamuTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
+CanadaChineseTelevision.ca,HD,HD,,TRUE,c/CA,America/Toronto,zho,1080i
 CanadaOne.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 CanadaStarTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 CanadianArabTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,ara,480i
@@ -8127,6 +8130,7 @@ ChannelOneCIS.ru,SD,SD,,TRUE,r/CIS,Europe/Moscow,rus,576i
 ChannelOneEurasia.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz;rus,576i
 ChannelOneTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 ChannelPlusBuenaventura.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
+ChannelPunjabi.ca,HD,HD,,TRUE,ct/CAVAN,America/Vancouver,pan,1080i
 ChannelS.bd,SD,SD,,TRUE,c/BD,Asia/Dhaka,ben;eng,576i
 ChannelS.uk,SD,SD,,TRUE,c/UK;c/IE;c/BD,America/Toronto,ben;eng,576i
 Channels24.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
@@ -8456,6 +8460,7 @@ CielTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 CiftciTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 CIGTV.ky,SD,SD,,TRUE,c/KY,America/Cayman,eng,480i
 CihanTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,kur,576i
+CIITDT.ca,HD,HD,,TRUE,ct/CAWNP,America/Winnipeg,eng,1080i
 Cima.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 CIMIDITV.bf,SD,SD,,TRUE,c/BF,Africa/Ouagadougou,fra,576i
 CINAFTV.be,SD,SD,,TRUE,r/SSA,Europe/Brussels,fra,576i
@@ -13851,7 +13856,7 @@ FightFactor.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 FightingSpirit.fr,SD,SD,,TRUE,c/FR,Europe/Paris,eng;fra,576i
 FIGHTINGTVSamurai.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 FightKlub.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
-FightNetwork.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+FightNetwork.ca,SD,SD,,TRUE,c/CA;c/US,America/Toronto,eng,480i
 FightNight.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 FightSports.us,SD,SD,,TRUE,r/SEA;r/EMEA;r/ASIA,America/New_York,eng,480i
 Fightstream.nl,SD,SD,,TRUE,r/AMER;r/EMEA;r/APAC,Europe/Amsterdam,eng,576i
@@ -17252,7 +17257,9 @@ HollywoodClassicsColor.us,SD,SD,,TRUE,c/US,America/New_York,eng,576i
 HollywoodKino.mn,HD,HD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,1080i
 HollywoodMovieChannel.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 HollywoodSuite00sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+HollywoodSuite2010sPlus.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 HollywoodSuite70sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+HollywoodSuite80s90s.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 HollywoodSuite80sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HollywoodSuite90sMovies.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HollywoodTsuvral.mn,HD,HD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,1080i
@@ -17453,6 +17460,7 @@ HPATVEducationalChannel95.us,SD,SD,,TRUE,ct/USHFD,America/New_York,eng,480i
 HPATVGovernmentChannel96.us,SD,SD,,TRUE,ct/USHFD,America/New_York,eng,480i
 HPATVPublicChannel5.us,SD,SD,,TRUE,ct/USHFD,America/New_York,eng,480i
 HPItv.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+HPItvCanada.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 HPItvInternational.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HPItvWest.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 HPSTV.cm,SD,SD,,TRUE,c/CM;c/CI;c/SN,Africa/Douala,fra,576i
@@ -22616,6 +22624,7 @@ MegaChannel.gr,HD,HD,,FALSE,c/GR,Europe/Athens,ell,1080i
 MegaChannel.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 MegaChapines.gt,SD,SD,,TRUE,c/GT,America/Argentina/Cordoba,spa,480i
 MegaCineTV.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
+MegaCosmos.ca,HD,HD,,TRUE,c/CA,America/Toronto,ell,1080i
 MegaExtrenoHD.us,HD,HD,,TRUE,c/US;r/LATAM,America/New_York,spa;eng,720p
 MegaFiccion.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 MegafonTV.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
@@ -22725,6 +22734,7 @@ MerejaTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
 MeribaTV.zw,SD,SD,,TRUE,c/ZW,Africa/Harare,eng,576i
 MeridianoTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 MeritStreet.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+MeritTV.ca,SD,SD,,TRUE,c/CA,America/Edmonton,eng,480i
 MeritTV.us,KAAHTV,KAAH-TV,,FALSE,ct/USHNL,Pacific/Honolulu,eng,720p
 MeritTV.us,KDORTV,KDOR-TV,,FALSE,ct/USBVO,America/Chicago,eng,720p
 MeritTV.us,KDTXTV,KDTX-TV,,FALSE,ct/USDAL,America/Chicago,eng,720p
@@ -25068,6 +25078,7 @@ NatureTime.ca,UK,UK,,FALSE,c/UK,Europe/London,eng,1080p
 NatureTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 Naturkanal1.no,SD,SD,,TRUE,c/NO,Europe/Oslo,nor,576i
 NATV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
+NatyfTV.ca,HD,HD,,TRUE,ct/CAMTR,America/Toronto,fra,1080i
 Nauchpop.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Naughty.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,eng,576i
 Nauka.ru,International,International,,FALSE,c/RU,Europe/Moscow,rus,576i
@@ -26074,6 +26085,7 @@ NHLCenterIce9.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 NHLCentreIce1.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce10.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce11.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
+NHLCentreIce12.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080i
 NHLCentreIce2.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce3.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
 NHLCentreIce4.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng;fra,480i
@@ -27346,6 +27358,7 @@ OnePiece.us,US,US,,TRUE,c/US,America/New_York,jap,720p
 OnePlanet.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 OneRadioTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 OneScreen.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl,480i
+OneSoccer.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080p
 OneSports.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng;fil,480i
 OneSportsPlus.ph,SD,SD,,TRUE,c/PH,Asia/Manila,eng,480i
 OneTelevision.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
@@ -36891,6 +36904,7 @@ SuperChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 SuperChannel12.mx,SD,SD,,TRUE,c/MX,America/Matamoros,spa,480i
 SuperChannelFuse.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 SuperChannelHeartHome.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+SuperChannelQuest.ca,HD,HD,,TRUE,c/CA,America/Edmonton,eng,1080i
 SuperChannelVault.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 SuperClassicsTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 SuperDigitalTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
@@ -37025,6 +37039,7 @@ SuroyoTV.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,syr,576i
 SurPeru.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 SurpriseTV.us,SD,SD,,TRUE,ct/USURS,America/New_York,eng;spa,480i
 SurprizeTV.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
+SurSagarTV.ca,HD,HD,,TRUE,ct/CATOR,America/Toronto,pan,1080i
 SURTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,576i
 SURTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 SurTv.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
@@ -37323,6 +37338,7 @@ TamilanTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 TamilCinemaClub.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 TamilEntertainmentTelevision.ca,HD,HD,,TRUE,c/CA,America/Toronto,tam,1080i
 TamilJanam.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
+TamilOne.ca,HD,HD,,TRUE,c/CA,America/Toronto,tam,1080i
 TamilVisionTV.ca,SD,SD,,TRUE,c/CA;c/IN,America/Toronto,tam,480i
 TammaTV.lr,SD,SD,,TRUE,c/LR,Africa/Monrovia,eng,576i
 TAMTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
@@ -44726,6 +44742,7 @@ WOWOWPlus.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 WOWOWPrime.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 WowShopChinese.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,zho,576i
 WowShopMalay.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,msa,576i
+WOWtv.ca,HD,HD,,TRUE,c/CA,America/Toronto,zho,1080i
 WOWTV.sv,SD,SD,,TRUE,c/SV;c/PE,America/El_Salvador,spa,480i
 WOXTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,576i
 WPAATV.us,SD,SD,,TRUE,ct/USWFD,America/New_York,eng,480i

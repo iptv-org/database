@@ -6,6 +6,12 @@ User editable database for TV channels.
 
 All data is stored in the [/data](data) folder as [CSV](https://en.wikipedia.org/wiki/Comma-separated_values) (Comma-separated values) files and can be edited with any spreadsheet editor (such as [Google Sheets](https://www.google.com/sheets/about/), [LibreOffice](https://www.libreoffice.org/discover/libreoffice/), ...).
 
+## Locales
+
+All data in the [/data](data) folder is stored only in English.
+
+Translations for other languages are stored separately in the [/locales](locales) folder in i18n JSON format.
+
 ## API
 
 All data is also available through the API, documentation for which can be found in the [iptv-org/api](https://github.com/iptv-org/api) repository.

@@ -3835,6 +3835,7 @@ BabyTV.uk,FranceHD,France HD,,FALSE,c/FR,Europe/Paris,fra,1080i
 BabyTV.uk,Israel,Israel,,FALSE,c/IL,America/Toronto,heb,576i
 BabyTV.uk,Italy,Italy,,FALSE,c/IT,America/Toronto,ita,576i
 BabyTV.uk,LatinAmerica,Latin America,,FALSE,c/US,America/New_York,spa,576i
+BabyTV.uk,MENA,MENA,,FALSE,r/MENA,Europe/London,eng;ara,576i
 BabyTV.uk,Netherlands,Netherlands,,FALSE,c/NL,Europe/Amsterdam,eng,576i
 BabyTV.uk,NetherlandsHD,Netherlands HD,,FALSE,c/NL,Europe/Amsterdam,eng,1080i
 BabyTV.uk,Poland,Poland,,FALSE,c/PL,Europe/Warsaw,pol,576i
@@ -37668,10 +37669,12 @@ TCM.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 TCM10HD.br,SD,SD,,TRUE,s/BR-RN,America/Sao_Paulo,por,480i
 TCMCinema.fr,HD,HD,,FALSE,c/FR,Europe/Paris,fra;eng,1080i
 TCMCinema.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra;eng,576i
+TCMEllada.gr,SD,SD,,TRUE,c/GR,America/Toronto,eng,576i
 TCMLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 TCMLatinAmerica.us,Chile,Chile,,FALSE,c/CL,America/New_York,spa,480i
 TCMLatinAmerica.us,Panregional,Panregional,,TRUE,r/HISPAM;r/CARIB,America/New_York,spa,480i
 TCMLatinAmerica.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/New_York,spa,480i
+TCMMiddleEast.us,SD,SD,,TRUE,r/MENA,America/Toronto,eng,576i
 TCMMovies.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
 TCMMovies.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 TCNN47.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i

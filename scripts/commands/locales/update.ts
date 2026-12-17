@@ -2,6 +2,7 @@ import { Storage } from '@freearhey/storage-js'
 import { DATA_DIR, LOCALES_DIR } from '../../constants'
 import { parseCSV } from '../../core'
 
+const DEFAULT_LOCALE = 'en'
 const TRANSLATABLE_TABLES: Record<string, { primaryKey: string; fields: string[] }> = {
   channels: { primaryKey: 'id', fields: ['name'] },
   feeds: { primaryKey: 'id', fields: ['name'] },
@@ -9,6 +10,7 @@ const TRANSLATABLE_TABLES: Record<string, { primaryKey: string; fields: string[]
   cities: { primaryKey: 'code', fields: ['name'] },
   countries: { primaryKey: 'code', fields: ['name'] },
   languages: { primaryKey: 'code', fields: ['name'] },
+  locales: { primaryKey: 'code', fields: ['name'] },
   regions: { primaryKey: 'code', fields: ['name'] },
   subdivisions: { primaryKey: 'code', fields: ['name'] },
 }
@@ -36,7 +38,7 @@ async function main() {
       }
     }
 
-    await localesStorage.save(`eng/${table}.json`, JSON.stringify(resources, null, 2))
+    await localesStorage.save(`${DEFAULT_LOCALE}/${table}.json`, JSON.stringify(resources, null, 2))
   }
 }
 

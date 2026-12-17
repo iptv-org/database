@@ -185,7 +185,7 @@ export async function probeImage(url: string): Promise<ImageProbeResult> {
       format: 'JPEG'
     }
   } else {
-    const imageInfo = await probe(url).catch(() => {})
+    const imageInfo = await probe(url).catch(() => { })
 
     if (imageInfo) {
       width = Math.round(imageInfo.width)
@@ -258,7 +258,9 @@ export async function parseCSV(data: string): Promise<Collection<CSVRow>> {
       width: numberParser,
       height: numberParser,
       parent: stringParser,
-      in_use: boolParser
+      in_use: boolParser,
+      country: stringParser,
+      script: stringParser
     }
   }
 

@@ -99,6 +99,16 @@ If the current logo isn't showing up, you can also report it using this [form](h
 | name  | Official language name                                                    | Required | `Croatian` |
 | code  | [ISO 639-3](https://en.wikipedia.org/wiki/ISO_639-3) code of the language | Required | `hrv`      |
 
+### locales
+
+| Field    | Description                                                                                | Required | Example                             |
+| -------- | ------------------------------------------------------------------------------------------ | -------- | ----------------------------------- |
+| code     | [BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) code of the locale               | Required | `zh-Hant-HK`                        |
+| name     | Official locale name                                                                       | Required | `Chinese (Traditional - Hong Kong)` |
+| language | [ISO 639-3](https://en.wikipedia.org/wiki/ISO_639-3) code of the language                  | Required | `zho`                               |
+| script   | [ISO 15924](https://en.wikipedia.org/wiki/ISO_15924) code of the writing script            | Optional | `Hant`                              |
+| country  | [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) code of the country | Optional | `HK`                                |
+
 ### countries
 
 | Field     | Description                                                                                                                                             | Required | Example   |

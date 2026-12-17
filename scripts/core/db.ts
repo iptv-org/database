@@ -17,7 +17,8 @@ import {
   Timezone,
   Category,
   City,
-  Logo
+  Logo,
+  Locale
 } from '../models'
 
 let data: DatabaseData = {
@@ -25,6 +26,7 @@ let data: DatabaseData = {
   feeds: new Collection<Feed>(),
   categories: new Collection<Category>(),
   languages: new Collection<Language>(),
+  locales: new Collection<Locale>(),
   blocklistRecords: new Collection<BlocklistRecord>(),
   timezones: new Collection<Timezone>(),
   regions: new Collection<Region>(),
@@ -45,6 +47,7 @@ let data: DatabaseData = {
   regionsKeyByCode: new Dictionary<Region>(),
   timezonesKeyById: new Dictionary<Timezone>(),
   languagesKeyByCode: new Dictionary<Language>(),
+  localesKeyByCode: new Dictionary<Locale>(),
   locationsKeyByCode: new Dictionary<Location>(),
   logosGroupedByUrl: new Dictionary<Logo[]>(),
   blocklistRecordsGroupedByChannelId: new Dictionary<BlocklistRecord[]>()
@@ -55,6 +58,7 @@ let cache: DatabaseData = {
   feeds: new Collection<Feed>(),
   categories: new Collection<Category>(),
   languages: new Collection<Language>(),
+  locales: new Collection<Locale>(),
   blocklistRecords: new Collection<BlocklistRecord>(),
   timezones: new Collection<Timezone>(),
   regions: new Collection<Region>(),
@@ -75,6 +79,7 @@ let cache: DatabaseData = {
   regionsKeyByCode: new Dictionary<Region>(),
   timezonesKeyById: new Dictionary<Timezone>(),
   languagesKeyByCode: new Dictionary<Language>(),
+  localesKeyByCode: new Dictionary<Locale>(),
   locationsKeyByCode: new Dictionary<Location>(),
   logosGroupedByUrl: new Dictionary<Logo[]>(),
   blocklistRecordsGroupedByChannelId: new Dictionary<BlocklistRecord[]>()
@@ -151,6 +156,10 @@ async function loadData(): Promise<DatabaseData> {
         data.languages = parsed.map((row: CSVRow) => Language.fromRow(row))
         break
       }
+      case 'locales': {
+        data.locales = parsed.map((row: CSVRow) => Locale.fromRow(row))
+        break
+      }
       case 'countries': {
         data.countries = parsed.map((row: CSVRow) => Country.fromRow(row))
         break
@@ -176,6 +185,7 @@ async function loadData(): Promise<DatabaseData> {
   data.timezonesKeyById = data.timezones.keyBy((timezone: Timezone) => timezone.id)
   data.regionsKeyByCode = data.regions.keyBy((region: Region) => region.code)
   data.languagesKeyByCode = data.languages.keyBy((language: Language) => language.code)
+  data.localesKeyByCode = data.locales.keyBy((locale: Locale) => locale.code)
   data.countriesKeyByCode = data.countries.keyBy((country: Country) => country.code)
   data.subdivisionsKeyByCode = data.subdivisions.keyBy(
     (subdivision: Subdivision) => subdivision.code
@@ -212,6 +222,7 @@ function cacheData() {
     feeds: data.feeds.clone(),
     categories: data.categories.clone(),
     languages: data.languages.clone(),
+    locales: data.locales.clone(),
     blocklistRecords: data.blocklistRecords.clone(),
     timezones: data.timezones.clone(),
     regions: data.regions.clone(),
@@ -231,6 +242,7 @@ function cacheData() {
     regionsKeyByCode: data.regionsKeyByCode.clone(),
     timezonesKeyById: data.timezonesKeyById.clone(),
     languagesKeyByCode: data.languagesKeyByCode.clone(),
+    localesKeyByCode: data.localesKeyByCode.clone(),
     locationsKeyByCode: data.locationsKeyByCode.clone(),
     logosGroupedByUrl: data.logosGroupedByUrl.clone(),
     blocklistRecordsGroupedByChannelId: data.blocklistRecordsGroupedByChannelId.clone()
@@ -243,6 +255,7 @@ function resetData() {
     feeds: cache.feeds,
     categories: cache.categories,
     languages: cache.languages,
+    locales: cache.locales,
     blocklistRecords: cache.blocklistRecords,
     timezones: cache.timezones,
     regions: cache.regions,
@@ -262,6 +275,7 @@ function resetData() {
     regionsKeyByCode: cache.regionsKeyByCode,
     timezonesKeyById: cache.timezonesKeyById,
     languagesKeyByCode: cache.languagesKeyByCode,
+    localesKeyByCode: cache.localesKeyByCode,
     locationsKeyByCode: cache.locationsKeyByCode,
     logosGroupedByUrl: cache.logosGroupedByUrl,
     blocklistRecordsGroupedByChannelId: cache.blocklistRecordsGroupedByChannelId

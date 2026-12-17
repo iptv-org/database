@@ -7,6 +7,7 @@ import {
   Country,
   Feed,
   Language,
+  Locale,
   Logo,
   Region,
   Subdivision,
@@ -27,6 +28,7 @@ export type DatabaseData = {
   categories: Collection<Category>
   countries: Collection<Country>
   languages: Collection<Language>
+  locales: Collection<Locale>
   blocklistRecords: Collection<BlocklistRecord>
   timezones: Collection<Timezone>
   regions: Collection<Region>
@@ -42,6 +44,7 @@ export type DatabaseData = {
   regionsKeyByCode: Dictionary<Region>
   timezonesKeyById: Dictionary<Timezone>
   languagesKeyByCode: Dictionary<Language>
+  localesKeyByCode: Dictionary<Locale>
   locationsKeyByCode: Dictionary<Location>
   logosGroupedByUrl: Dictionary<Logo[]>
   blocklistRecordsGroupedByChannelId: Dictionary<BlocklistRecord[]>

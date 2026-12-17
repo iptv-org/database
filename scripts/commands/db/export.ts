@@ -8,25 +8,6 @@ async function main() {
   const localesStorage = new Storage(LOCALES_DIR)
   const apiStorage = new Storage(API_DIR)
 
-  const languagesByCode = new Map<string, string>()
-
-  const dataFiles = await dataStorage.list('*.csv')
-  for (const filepath of dataFiles) {
-    const file = new File(filepath)
-    const filename = file.name()
-    const data = await dataStorage.load(file.basename())
-    const parsed = await parseCSV(data)
-    const items = parsed.map((row: CSVRow) => row.data)
-
-    if (filename === 'languages') {
-      for (const item of items.all()) {
-        languagesByCode.set(item.code, item.name)
-      }
-    }
-
-    await apiStorage.save(`${filename}.json`, items.toJSON())
-  }
-
   const namespacesByLocale = new Map<string, string[]>()
 
   const localesFiles = await localesStorage.list('**/*.json')
@@ -53,15 +34,26 @@ async function main() {
     }
   }
 
-  const locales = Array.from(namespacesByLocale.entries())
-    .sort(([a], [b]) => a.localeCompare(b))
-    .map(([code, namespaces]) => ({
-      code,
-      name: languagesByCode.get(code) || null,
-      namespaces: namespaces.sort(),
-    }))
+  const dataFiles = await dataStorage.list('*.csv')
+  for (const filepath of dataFiles) {
+    const file = new File(filepath)
+    const filename = file.name()
+    const data = await dataStorage.load(file.basename())
+    const parsed = await parseCSV(data)
+    const items = parsed.map((row: CSVRow) => {
+      if (filename === 'locales') {
+        const namespaces = namespacesByLocale.get(row.data.code?.toString() || '')
+        return {
+          ...row.data,
+          namespaces: namespaces ? namespaces.sort() : []
+        }
+      }
 
-  await apiStorage.save('locales.json', JSON.stringify(locales))
+      return row.data
+    })
+
+    await apiStorage.save(`${filename}.json`, items.toJSON())
+  }
 }
 
 main()

@@ -8,6 +8,7 @@ import {
   Subdivision,
   Category,
   Language,
+  Locale,
   Timezone,
   Channel,
   Country,
@@ -33,6 +34,7 @@ async function main() {
   validateSubdivisions()
   validateLanguages()
   validateTimezones()
+  validateLocales()
 
   if (totalErrors > 0) {
     console.log(chalk.red(`\r\n${totalErrors} error(s)`))
@@ -280,6 +282,27 @@ function validateTimezones() {
   })
 
   if (errors.count()) displayErrors('timezones.csv', errors)
+
+  totalErrors += errors.count()
+}
+
+function validateLocales() {
+  let errors = new Collection<ValidatorError>()
+
+  findDuplicatesBy<Locale>(data.locales, (locale: Locale) => locale.code.toLowerCase()).forEach(
+    (locale: Locale) => {
+      errors.add({
+        line: locale.line,
+        message: `locale with code "${locale.code}" already exists`
+      })
+    }
+  )
+
+  data.locales.forEach((locale: Locale) => {
+    errors = errors.concat(locale.validate())
+  })
+
+  if (errors.count()) displayErrors('locales.csv', errors)
 
   totalErrors += errors.count()
 }

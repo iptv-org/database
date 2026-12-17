@@ -11,7 +11,7 @@ export class Locale extends sdk.Models.Locale implements Validator {
   line: number = -1
 
   static fromRow(row: CSVRow): Locale {
-    const requiredColumns = ['code', 'name', 'language', 'country', 'script', 'namespaces']
+    const requiredColumns = ['code', 'name', 'language']
     requiredColumns.forEach(col => {
       if (!row.data[col])
         throw new Error(`[locales.csv] Line ${row.line} is missing the required "${col}" column`)
@@ -23,7 +23,7 @@ export class Locale extends sdk.Models.Locale implements Validator {
       language: row.data.language?.toString() || '',
       country: row.data.country?.toString() || '',
       script: row.data.script?.toString() || '',
-      namespaces: Array.isArray(row.data.namespaces) ? row.data.namespaces : []
+      namespaces: []
     })
 
     locale.line = row.line
@@ -47,7 +47,7 @@ export class Locale extends sdk.Models.Locale implements Validator {
         .regex(/^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|\d{3}))?(-([a-z0-9]{5,8}|\d[a-z0-9]{3}))*$/)
         .required(),
       name: Joi.string()
-        .regex(/^[\sA-Za-z\u00C0-\u024F().,'-]+$/)
+        .regex(/^[\s0-9A-Za-z\u00C0-\u024F().,'-]+$/)
         .required(),
       language: Joi.string()
         .regex(/^[a-z]{3}$/)
@@ -59,7 +59,8 @@ export class Locale extends sdk.Models.Locale implements Validator {
       script: Joi.string()
         .regex(/^[A-Z][a-z]{3}$/)
         .allow(null)
-        .required()
+        .required(),
+      namespaces: Joi.array().items(Joi.string())
     })
   }
 

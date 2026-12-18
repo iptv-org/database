@@ -37,7 +37,7 @@ jobs:
           git config user.email "84861620+iptv-bot[bot]@users.noreply.github.com"
       - name: commit and push changes
         run: |
-          git add locales/eng/*.json
+          git add locales/en/*.json
           if ! git diff --cached --quiet; then
             git commit -m "[Bot] Update locales" -m "Committed by [iptv-bot](https://github.com/apps/iptv-bot) via [update_locales](https://github.com/iptv-org/database/actions/runs/${{ github.run_id }}) workflow." --no-verify
             if [ "${{ !env.ACT && github.ref == 'refs/heads/master' }}" = "true" ]; then

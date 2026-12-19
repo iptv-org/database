@@ -1776,6 +1776,7 @@ AlbanianCommunityTelevision.us,SD,SD,,TRUE,c/US;c/AL,America/New_York,sqi,480i
 AlbanianTVAmerica.us,SD,SD,,TRUE,c/US,America/New_York,sqi,480i
 AlbaniaTVChicago.us,SD,SD,,TRUE,c/US;c/AL,America/Chicago,sqi,480i
 AlbaniyTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,hau,576i
+AlBarakaTV.dz,SD,SD,,TRUE,c/DZ,Africa/Algiers,ara,576i
 AlBarlemania.mr,SD,SD,,TRUE,c/MR,Africa/Nouakchott,ara,576i
 AlbasatTV.md,SD,SD,,TRUE,c/MD,Europe/Chisinau,ron,576i
 AlbaTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
@@ -1911,6 +1912,7 @@ AlJazeeraDocumentary.qa,SD,SD,,TRUE,c/QA;r/ARAB,Asia/Qatar,ara,576i
 AlJazeeraMubasher.qa,SD,SD,,TRUE,r/ARAB,Asia/Qatar,ara,576i
 AlJazeeraMubasher24.qa,SD,SD,,TRUE,r/ARAB,Asia/Qatar,ara,576i
 AlJazeeraMubasherBroadcast2.qa,SD,SD,,TRUE,r/ARAB,Asia/Qatar,ara,576i
+AlJoumhouriyaTV.ye,SD,SD,,TRUE,c/YE,Asia/Aden,ara,576i
 AlkafeelBetweenthetwoholyshrines.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 AlkafeelTheentranceoftheholysanctuary.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 AlkafeelTheHolyTomb.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
@@ -2136,6 +2138,7 @@ AlterChannel.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 AlternativaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 AlternativnaTV.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,srp,576i
 AlternaTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
+Althania.sy,SD,SD,,TRUE,c/SY,Asia/Damascus,ara,576i
 Althingi.is,SD,SD,,TRUE,c/IS,Atlantic/Reykjavik,isl;eng,576i
 AlticeStudio.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 AltInfoTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
@@ -4165,42 +4168,42 @@ BBCNewsMarathi.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mar,576i
 BBCNewsPashto.uk,HD,HD,,TRUE,c/UK,Europe/London,pus;prd;tuk,720p
 BBCNL.nl,HD,HD,,TRUE,c/NL,Europe/Amsterdam,nld,1080i
 BBCNordic.uk,SD,SD,,TRUE,r/NEU;c/DK;c/SE;c/NO;c/IS,Europe/London,dan;eng;fin;isl;nor;swe,576i
-BBCOne.uk,Cambridgeshire,Cambridgeshire,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,CambridgeshireHD,Cambridgeshire HD,,FALSE,c/UK,Europe/London,eng,1080i
+BBCOne.uk,Cambridgeshire,Cambridgeshire,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,CambridgeshireHD,Cambridgeshire HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
 BBCOne.uk,ChannelIslands,Channel Islands,,FALSE,c/GG,Europe/London,eng,576i
 BBCOne.uk,ChannelIslandsHD,Channel Islands HD,,FALSE,c/GG,Europe/London,eng,1080i
-BBCOne.uk,East,East,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,EastHD,East HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,EastMidlands,East Midlands,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,EastMidlandsHD,East Midlands HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,London,London,,TRUE,c/UK,Europe/London,eng,576i
-BBCOne.uk,LondonHD,London HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,NorthEastCumbria,North East & Cumbria,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,NorthEastCumbriaHD,North East & Cumbria HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,NorthernIreland,Northern Ireland,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,NorthernIrelandHD,Northern Ireland HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,NorthWest,North West,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,NorthWestHD,North West HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,Oxfordshire,Oxfordshire,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,OxfordshireHD,Oxfordshire HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,Scotland,Scotland,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,ScotlandHD,Scotland HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,South,South,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,SouthEast,South East,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,SouthEastHD,South East HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,SouthHD,South HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,SouthWest,South West,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,SouthWestHD,South West HD,,FALSE,c/UK,Europe/London,eng,1080i
+BBCOne.uk,East,East,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,EastHD,East HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,EastMidlands,East Midlands,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,EastMidlandsHD,East Midlands HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,London,London,,TRUE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,LondonHD,London HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,NorthEastCumbria,North East & Cumbria,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,NorthEastCumbriaHD,North East & Cumbria HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,NorthernIreland,Northern Ireland,,FALSE,s/GB-NIR,Europe/London,eng,576i
+BBCOne.uk,NorthernIrelandHD,Northern Ireland HD,,FALSE,s/GB-NIR,Europe/London,eng,1080i
+BBCOne.uk,NorthWest,North West,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,NorthWestHD,North West HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,Oxfordshire,Oxfordshire,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,OxfordshireHD,Oxfordshire HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,Scotland,Scotland,,FALSE,s/GB-SCT,Europe/London,eng,576i
+BBCOne.uk,ScotlandHD,Scotland HD,,FALSE,s/GB-SCT,Europe/London,eng,1080i
+BBCOne.uk,South,South,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,SouthEast,South East,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,SouthEastHD,South East HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,SouthHD,South HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,SouthWest,South West,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,SouthWestHD,South West HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
 BBCOne.uk,Wales,Wales,,FALSE,s/GB-WLS,Europe/London,eng,576i
 BBCOne.uk,WalesHD,Wales HD,,FALSE,s/GB-WLS,Europe/London,eng,1080i
-BBCOne.uk,West,West,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,WestHD,West HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,WestMidlands,West Midlands,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,WestMidlandsHD,West Midlands HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,Yorkshire,Yorkshire,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,YorkshireHD,Yorkshire HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCOne.uk,YorkshireLincolnshire,Yorkshire & Lincolnshire,,FALSE,c/UK,Europe/London,eng,576i
-BBCOne.uk,YorkshireLincolnshireHD,Yorkshire & Lincolnshire HD,,FALSE,c/UK,Europe/London,eng,1080i
+BBCOne.uk,West,West,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,WestHD,West HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,WestMidlands,West Midlands,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,WestMidlandsHD,West Midlands HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,Yorkshire,Yorkshire,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,YorkshireHD,Yorkshire HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+BBCOne.uk,YorkshireLincolnshire,Yorkshire & Lincolnshire,,FALSE,s/GB-ENG,Europe/London,eng,576i
+BBCOne.uk,YorkshireLincolnshireHD,Yorkshire & Lincolnshire HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
 BBCParliament.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
 BBCParliament.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 BBCPersian.uk,SD,SD,,TRUE,c/UK,Europe/London,fas,576i
@@ -4241,8 +4244,8 @@ BBCTorontoGaundaPunjab.ca,SD,SD,,TRUE,c/CA,America/Toronto,pan,480i
 BBCTravel.us,Germany,Germany,,TRUE,c/DE,Europe/Berlin,deu,576i
 BBCTwo.uk,England,England,,TRUE,c/UK,Europe/London,eng,576i
 BBCTwo.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
-BBCTwo.uk,NorthernIreland,Northern Ireland,,FALSE,c/UK,Europe/London,eng,576i
-BBCTwo.uk,NorthernIrelandHD,Northern Ireland HD,,FALSE,c/UK,Europe/London,eng,1080i
+BBCTwo.uk,NorthernIreland,Northern Ireland,,FALSE,s/GB-NIR,Europe/London,eng,576i
+BBCTwo.uk,NorthernIrelandHD,Northern Ireland HD,,FALSE,s/GB-NIR,Europe/London,eng,1080i
 BBCTwo.uk,Wales,Wales,,FALSE,s/GB-WLS,Europe/London,eng,576i
 BBCTwo.uk,WalesHD,Wales HD,,FALSE,s/GB-WLS,Europe/London,eng,1080i
 BBCUHD1.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -4935,6 +4938,7 @@ BlessingTVTamil.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 BlessTV.jm,SD,SD,,TRUE,c/JM,America/Jamaica,eng,480i
 BlickTV.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,deu,576i
 BlicTV.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
+BlippiFriends.uk,SD,SD,,TRUE,r/EMEA;r/APAC,Europe/London,eng,576i
 Bliss.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,eng,576i
 Blitstv.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 BLKRegionalTV.de,HD,HD,,FALSE,c/DE,Europe/Berlin,deu,1080i
@@ -5576,6 +5580,7 @@ BTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
 BTV.lt,HD,HD,,FALSE,c/LT,Europe/Vilnius,lit,1080i
 BTV.lt,SD,SD,,TRUE,c/LT,Europe/Vilnius,lit,576i
 BTV.mu,SD,SD,,TRUE,c/MU,Indian/Mauritius,fra,576i
+BTV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 BTV.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 BTV.rw,SD,SD,,TRUE,c/RW,Africa/Kigali,eng;kin,576i
 BTV.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
@@ -12440,9 +12445,10 @@ EchtJetztTV.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 EclatDivinTV.bj,SD,SD,,TRUE,c/BJ,Africa/Porto-Novo,fra,576i
 EclipseTV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 EclipsTV.be,SD,SD,,TRUE,c/BE,Europe/Brussels,nld,576i
-eClutchAccess.ae,HD,HD,,TRUE,r/MENA,Asia/Dubai,eng,576i
-eClutchArabic.ae,HD,HD,,TRUE,r/MENA,Asia/Dubai,ara,576i
-eClutchLive1.ae,HD,HD,,TRUE,r/MENA,Asia/Dubai,eng,576i
+eCLUTCHAcesss.fr,HD,HD,,TRUE,r/MENA,Asia/Dubai,eng,576i
+eCLUTCHArabic.fr,HD,HD,,TRUE,r/MENA,Asia/Dubai,ara,576i
+eCLUTCHLive1.fr,HD,HD,,TRUE,r/MENA,Asia/Dubai,eng,576i
+eClutchLive2.ae,SD,SD,,TRUE,r/MENA,Asia/Dubai,eng,576i
 ECN12.us,SD,SD,,TRUE,ct/USEDQ,America/Chicago,eng,480i
 EcoConscienceTV.tg,SD,SD,,TRUE,c/TG,Africa/Lome,fra,576i
 ECOFINTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
@@ -19017,42 +19023,42 @@ ITV.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 ITV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 ITV.tz,SD,SD,,TRUE,c/TZ,Africa/Dar_es_Salaam,eng;swa,576i
 ITV.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
-ITV1.uk,Anglia,Anglia,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,AngliaHD,Anglia HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,AngliaPlus1,Anglia +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,BorderEngland,Border England,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,BorderHD,Border HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,BorderPlus1,Border +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,BorderScotland,Border Scotland,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,BorderScotlandHD,Border Scotland HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,Central,Central,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,CentralHD,Central HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,CentralPlus1,Central +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,ChannelTelevision,Channel Television,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,Granada,Granada,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,GranadaHD,Granada HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,GranadaPlus1,Granada +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,London,London,,TRUE,c/UK,Europe/London,eng,576i
-ITV1.uk,LondonHD,London HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,LondonPlus1,London +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,Meridian,Meridian,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,MeridianHD,Meridian HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,MeridianPlus1,Meridian +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,TyneTees,TyneTees,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,TyneTeesHD,Tyne Tees HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,TyneTeesPlus1,Tyne Tees +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,Wales,Wales,,FALSE,c/UK,Europe/London,eng;cym,576i
-ITV1.uk,WalesHD,Wales HD,,FALSE,c/UK,Europe/London,eng;cym,1080i
-ITV1.uk,WalesPlus1,Wales +1,,FALSE,c/UK,Europe/London,eng;cym,576i
-ITV1.uk,West,West,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,WestCountry,West Country,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,WestCountryHD,West Country HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,WestCountryPlus1,West Country +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,WestHD,West HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,WestPlus1,West +1,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,Yorkshire,Yorkshire,,FALSE,c/UK,Europe/London,eng,576i
-ITV1.uk,YorkshireHD,Yorkshire HD,,FALSE,c/UK,Europe/London,eng,1080i
-ITV1.uk,YorkshirePlus1,Yorkshire +1,,FALSE,c/UK,Europe/London,eng,576i
+ITV1.uk,Anglia,Anglia,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,AngliaHD,Anglia HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,AngliaPlus1,Anglia +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,BorderEngland,Border England,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,BorderHD,Border HD,,FALSE,s/GB-ENG;s/GB-SCT,Europe/London,eng,1080i
+ITV1.uk,BorderPlus1,Border +1,,FALSE,s/GB-ENG;s/GB-SCT,Europe/London,eng,576i
+ITV1.uk,BorderScotland,Border Scotland,,FALSE,s/GB-SCT,Europe/London,eng,576i
+ITV1.uk,BorderScotlandHD,Border Scotland HD,,FALSE,s/GB-SCT,Europe/London,eng,1080i
+ITV1.uk,Central,Central,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,CentralHD,Central HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,CentralPlus1,Central +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,ChannelTelevision,Channel Television,,FALSE,c/GG;c/JE,Europe/London,eng,576i
+ITV1.uk,Granada,Granada,,FALSE,s/GB-ENG;c/IM,Europe/London,eng,576i
+ITV1.uk,GranadaHD,Granada HD,,FALSE,s/GB-ENG;c/IM,Europe/London,eng,1080i
+ITV1.uk,GranadaPlus1,Granada +1,,FALSE,s/GB-ENG;c/IM,Europe/London,eng,576i
+ITV1.uk,London,London,,TRUE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,LondonHD,London HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,LondonPlus1,London +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,Meridian,Meridian,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,MeridianHD,Meridian HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,MeridianPlus1,Meridian +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,TyneTees,TyneTees,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,TyneTeesHD,Tyne Tees HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,TyneTeesPlus1,Tyne Tees +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,Wales,Wales,,FALSE,s/GB-WLS,Europe/London,eng;cym,576i
+ITV1.uk,WalesHD,Wales HD,,FALSE,s/GB-WLS,Europe/London,eng;cym,1080i
+ITV1.uk,WalesPlus1,Wales +1,,FALSE,s/GB-WLS,Europe/London,eng;cym,576i
+ITV1.uk,West,West,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,WestCountry,West Country,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,WestCountryHD,West Country HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,WestCountryPlus1,West Country +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,WestHD,West HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,WestPlus1,West +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,Yorkshire,Yorkshire,,FALSE,s/GB-ENG,Europe/London,eng,576i
+ITV1.uk,YorkshireHD,Yorkshire HD,,FALSE,s/GB-ENG,Europe/London,eng,1080i
+ITV1.uk,YorkshirePlus1,Yorkshire +1,,FALSE,s/GB-ENG,Europe/London,eng,576i
 ITV2.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
 ITV2.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
 ITV2.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -20358,7 +20364,7 @@ KMoviesPinoy.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl,480i
 kmpChannel.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 KMT.mq,SD,SD,,TRUE,c/MQ,America/Martinique,fra,480i
 KMTV.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor;tha;eng;zho,480i
-KMTV.uk,SD,SD,,TRUE,c/UK,America/New_York,eng,576i
+KMTV.uk,SD,SD,,TRUE,ct/GBMDT,America/New_York,eng,576i
 KMTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 KMTVNews.lr,SD,SD,,TRUE,c/LR,Africa/Monrovia,eng,576i
 Knal4Quiche.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
@@ -21298,7 +21304,7 @@ LaTele.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,576i
 LaTele.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 Latele.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 LaTeleTuya.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
-LatestTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+LatestTV.uk,SD,SD,,TRUE,ct/GBBSH,Europe/London,eng,576i
 LatidoMusic.us,SD,SD,,TRUE,c/US,America/Santiago,spa,480i
 Latina.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 LatinaClasicos.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
@@ -22107,7 +22113,7 @@ M6.fr,SD,SD,,FALSE,c/FR,Europe/Paris,fra,576i
 M6.fr,Suisse,Suisse,,TRUE,c/CH,Europe/Paris,fra,1080p
 M6International.fr,SD,SD,,TRUE,c/AE;c/CA,Europe/Paris,fra,576i
 M6Music.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
-M7TV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra,576i
+M7TV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra;bam,576i
 M95TelevisionMarbella.es,SD,SD,,TRUE,ct/ESMQE,Europe/Madrid,spa,576i
 M9TVRomania.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 MaahTV.my,SD,SD,,TRUE,c/IR;c/AF,Asia/Kuala_Lumpur,fas,576i
@@ -22322,7 +22328,7 @@ Manavision.ec,SD,SD,,TRUE,ct/ECPVO,America/Guayaquil,spa,480i
 ManchesterPublicTVChannel16.us,SD,SD,,TRUE,ct/USMHT,Europe/London,eng,480i
 ManchesterPublicTVChannel22.us,SD,SD,,TRUE,ct/USMHT,Europe/London,eng,480i
 ManchesterPublicTVChannel23.us,SD,SD,,TRUE,ct/USMHT,Europe/London,eng,480i
-ManchesterTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+ManchesterTV.uk,SD,SD,,TRUE,ct/GBMNC,Europe/London,eng,576i
 MandarinTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,cmn,576i
 MANDEKA.ml,SD,SD,,TRUE,c/ML;c/SN;c/CI;c/BF;c/GN,Africa/Bamako,man;bam,576i
 MandeTV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra,576i
@@ -23504,6 +23510,7 @@ MisionTVDigital.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 MisionVidaTV.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 MiskFM.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,ara,576i
 MiskolcTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
+MiskSyria.sy,SD,SD,,TRUE,c/SY,Asia/Damascus,ara,576i
 MisrAlBalad.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 MisrAlZeraya.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 MissionAsia.au,SD,SD,,TRUE,c/AU,Australia/Melbourne,eng;ara,576i
@@ -23534,6 +23541,7 @@ MIXIATV.es,HD,HD,,TRUE,c/ES;r/HISPAM,Europe/Madrid,spa,720p
 Mixible.us,SD,SD,,TRUE,c/US,America/Argentina/Cordoba,eng,480i
 Mixkurdy.iq,HD,HD,,TRUE,c/IQ,Asia/Baghdad,kur,1080p
 MixMusicChannel.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,576i
+MixOne.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 MixtapeTV.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 MixTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 MIxxx.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,eng,576i
@@ -27184,7 +27192,7 @@ NuViewTV.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 NVCCTV.us,SD,SD,,TRUE,s/US-VA,America/New_York,eng,480i
 NVision.in,SD,SD,,TRUE,s/IN-KL,Asia/Kolkata,mal,1080p
 NVKSakha.ru,SD,SD,,TRUE,s/RU-SA,Asia/Yakutsk,sah;eng;rus,576i
-NVTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+NVTV.uk,SD,SD,,TRUE,ct/GBBEL,Europe/London,eng,576i
 NWBCTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 NWCinema.tg,SD,SD,,TRUE,c/TG,Africa/Lome,fra,576i
 NWEconomie.tg,SD,SD,,TRUE,c/TG,Africa/Lome,fra,576i
@@ -27805,6 +27813,7 @@ OsiosNikanor.gr,SD,SD,,TRUE,ct/GRGVA,Europe/Athens,ell,576i
 Osjecketelevizije.hr,SD,SD,,TRUE,c/HR,Europe/Zagreb,hrv,576i
 OSN.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 OSNComedy.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
+OSNDocumentary.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
 OSNFamily.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng;ara,576i
 OSNKids.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng;ara,576i
 OSNKidzone.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng;ara,576i
@@ -27819,6 +27828,7 @@ OSNPopUp.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
 OSNSeriesPrime.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
 OSNShowcase.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
 OSNShowcaseClassics.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
+OSNtviQIYI.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
 OSNW.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng;ara,576i
 OSNYahala.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara;tur,576i
 OSNYahalaAflam.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara;tur,576i
@@ -32436,7 +32446,7 @@ RewindTV.us,WXTVDT,WXTV-DT,,FALSE,ct/USPAT,America/New_York,eng,480i
 RewmiTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 Reyali.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 ReydeSalem.us,SD,SD,,TRUE,c/US,America/New_York,eng;spa;por;ita,480i
-REYTVCanal39.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
+REYTVCanal39.ec,HD,HD,Rey TV Canal 39; Rey Television; SOMOS TU IMAGEN,TRUE,c/EC,America/Guayaquil,spa,720p
 RFDTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 RFDTVCanada.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 RFH.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
@@ -33166,6 +33176,7 @@ RTV1.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 RTV1Amstelveen.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 RTV2.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 RTV21.xk,SD,SD,,TRUE,c/XK,Europe/Belgrade,sqi,576i
+RTV21Sat.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,ser,576i
 RTV38.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RTV527.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 RTV7.nl,SD,SD,,TRUE,c/NL;c/CW;c/AW;c/SR,Europe/Amsterdam,nld;pap,576i
@@ -34352,6 +34363,7 @@ Sharjah2.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 SharjahRadio.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 SharjahRadioQuran.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 SharjahSports.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara;eng,576i
+SharjahSports2.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 SharjahTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 SharnamTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 SharonTV.us,SD,SD,,TRUE,ct/USSHM,America/New_York,eng,480i
@@ -34383,7 +34395,7 @@ ShchyolkovskoeTV.ru,SD,SD,,TRUE,s/RU-MOS,Europe/Moscow,rus,576i
 SHCTV15.us,SD,SD,,TRUE,ct/USSYM,America/New_York,eng,480i
 ShebaTV.ye,SD,SD,,TRUE,c/YE,Asia/Aden,ara,576i
 Shef.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-SheffieldLiveTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+SheffieldLiveTV.uk,SD,SD,,TRUE,ct/GBSHE,Europe/London,eng,576i
 SheikhYoussefFtouniTV.lb,SD,SD,,TRUE,c/LB,Asia/Beirut,ara,576i
 ShekinahFM.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 ShekinahTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
@@ -36958,9 +36970,9 @@ STV.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz,576i
 STV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 STV.ru,SD,SD,,TRUE,s/UA-43;c/RU,Europe/Moscow,rus;ukr,576i
 STV.ug,SD,SD,,TRUE,c/UG,Africa/Kampala,eng;lug,576i
-STV.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
-STV.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
-STV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+STV.uk,HD,HD,,FALSE,s/GB-SCT,Europe/London,eng,1080i
+STV.uk,Plus1,+1,,FALSE,s/GB-SCT,Europe/London,eng,576i
+STV.uk,SD,SD,,TRUE,s/GB-SCT,Europe/London,eng,576i
 STV.us,HD,HD,,TRUE,c/US,America/New_York,eng,1080p
 STV1Regionalfernsehen.at,SD,SD,,TRUE,c/AT,Europe/Vienna,spa,576i
 STV218.us,KVQTLD,KVQT-LD,,FALSE,ct/USHOU,America/Chicago,zho,480i
@@ -36968,16 +36980,16 @@ STV218.us,SD,SD,,TRUE,c/US,America/New_York,zho,480i
 STV24.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 STV24News.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 STVBangla.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben,576i
-STVCentral.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
-STVCentral.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+STVCentral.uk,Plus1,+1,,FALSE,s/GB-SCT,Europe/London,eng,576i
+STVCentral.uk,SD,SD,,TRUE,s/GB-SCT,Europe/London,eng,576i
 STVCity.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 STVETelebasica.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,480i
 STVFolk.al,SD,SD,,TRUE,c/AL,Europe/Tirane,sqi,576i
 STVHaryanaNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 STVNewsandGeneral.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 STVNewsHokkaido.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
-STVNorth.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
-STVNorth.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+STVNorth.uk,Plus1,+1,,FALSE,s/GB-SCT,Europe/London,eng,576i
+STVNorth.uk,SD,SD,,TRUE,s/GB-SCT,Europe/London,eng,576i
 STVNoticias.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 STVPirma.lv,SD,SD,,TRUE,c/LV,Europe/Riga,lav,576i
 STVS81.sr,SD,SD,,TRUE,c/SR,America/Paramaribo,nld;eng;srn,480i
@@ -37515,7 +37527,7 @@ TADAA.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,eng,576i
 TaevasTV7.ee,HD,HD,,TRUE,c/EE,Europe/Tallinn,est;eng,1080p
 TaevasTV7.fi,SD,SD,,TRUE,c/EE,Europe/Helsinki,est,576i
 TafingTV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra,576i
-TafoukTV.ml,SD,SD,,TRUE,c/ML;c/NE;c/BF,Africa/Bamako,fra,576i
+TafoukTV.ml,SD,SD,,TRUE,c/ML;c/NE;c/BF,Africa/Bamako,fra;eng;bam;hau;mos;ful,576i
 TAFTV.mz,HD,HD,,TRUE,c/MZ,Africa/Maputo,por,720p
 TAFUTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 TagalizedMovieChannel.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl,480i
@@ -37542,13 +37554,13 @@ TalentTV.lk,HD,HD,,TRUE,c/LK,Asia/Colombo,eng,1080p
 Talentvision.ca,SD,SD,,TRUE,c/CA,America/Toronto,cmn,480i
 TaliinMongolTV.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
 TalimTV.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz,576i
-TalkBirmingham.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-TalkBristol.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-TalkCardiff.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+TalkBirmingham.uk,SD,SD,,TRUE,ct/GBBHM,Europe/London,eng,576i
+TalkBristol.uk,SD,SD,,TRUE,ct/GBBRS,Europe/London,eng,576i
+TalkCardiff.uk,SD,SD,,TRUE,ct/GBCDF,Europe/London,eng,576i
 TalkingPicturesTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 TalkinLiveClassicsTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-TalkLeeds.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-TalkLiverpool.uk,SD,SD,,TRUE,c/UK,America/Halifax,eng,576i
+TalkLeeds.uk,SD,SD,,TRUE,s/GB-LDS,Europe/London,eng,576i
+TalkLiverpool.uk,SD,SD,,TRUE,ct/GBLIV,America/Halifax,eng,576i
 TalkNorthWales.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 talkSPORT.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 TalkTeesside.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -38913,31 +38925,31 @@ ThatsEntertainment.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 ThatsMelody.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 ThatsOldies.uk,MCRFreeview,MCRFreeview,,FALSE,c/UK,Europe/London,eng,576i
 ThatsOldies.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Aberdeen,Aberdeen,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Ayrshire,Ayrshire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Belfast,Belfast,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Cambridgeshire,Cambridgeshire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Cumbria,Cumbria,,FALSE,c/UK,Europe/London,eng,576i
+ThatsTV.uk,Aberdeen,Aberdeen,,FALSE,ct/GBABD,Europe/London,eng,576i
+ThatsTV.uk,Ayrshire,Ayrshire,,FALSE,ct/GBAYR,Europe/London,eng,576i
+ThatsTV.uk,Belfast,Belfast,,FALSE,ct/GBBEL,Europe/London,eng,576i
+ThatsTV.uk,Cambridgeshire,Cambridgeshire,,FALSE,ct/GBCMG,Europe/London,eng,576i
+ThatsTV.uk,Cumbria,Cumbria,,FALSE,ct/GBCAX,Europe/London,eng,576i
 ThatsTV.uk,Freeview,Freeview,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Glasgow,Glasgow,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Hampshire,Hampshire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Humber,Humber,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Lancashire,Lancashire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Lothian,Lothian,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Manchester,Manchester,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Norfolk,Norfolk,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,NorthYorkshire,NorthYorkshire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Oxfordshire,Oxfordshire,,FALSE,c/UK,Europe/London,eng,576i
+ThatsTV.uk,Glasgow,Glasgow,,FALSE,ct/GBGLW,Europe/London,eng,576i
+ThatsTV.uk,Hampshire,Hampshire,,FALSE,ct/GBBGK,Europe/London,eng,576i
+ThatsTV.uk,Humber,Humber,,FALSE,ct/GBGSY;s/GB-KHL,Europe/London,eng,576i
+ThatsTV.uk,Lancashire,Lancashire,,FALSE,ct/GBPRE,Europe/London,eng,576i
+ThatsTV.uk,Lothian,Lothian,,FALSE,ct/GBEDI,Europe/London,eng,576i
+ThatsTV.uk,Manchester,Manchester,,FALSE,ct/GBMNC,Europe/London,eng,576i
+ThatsTV.uk,Norfolk,Norfolk,,FALSE,ct/GBNRW,Europe/London,eng,576i
+ThatsTV.uk,NorthYorkshire,NorthYorkshire,,FALSE,ct/GBSCA,Europe/London,eng,576i
+ThatsTV.uk,Oxfordshire,Oxfordshire,,FALSE,ct/GBOXF,Europe/London,eng,576i
 ThatsTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Solent,Solent,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,SouthYorkshire,SouthYorkshire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Surrey,Surrey,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,SwanseaBay,SwanseaBay,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,Tayside,Tayside,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,ThamesValley,ThamesValley,,FALSE,c/UK,Europe/London,eng,576i
+ThatsTV.uk,Solent,Solent,,FALSE,ct/GBPME;ct/GBSOU,Europe/London,eng,576i
+ThatsTV.uk,SouthYorkshire,SouthYorkshire,,FALSE,ct/GBSHE,Europe/London,eng,576i
+ThatsTV.uk,Surrey,Surrey,,FALSE,ct/GBGDD,Europe/London,eng,576i
+ThatsTV.uk,SwanseaBay,SwanseaBay,,FALSE,ct/GBSWA,Europe/London,eng,576i
+ThatsTV.uk,Tayside,Tayside,,FALSE,ct/GBDUN,Europe/London,eng,576i
+ThatsTV.uk,ThamesValley,ThamesValley,,FALSE,ct/GBRDN,Europe/London,eng,576i
 ThatsTV.uk,UKManchester,UKManchester,,FALSE,c/UK,Europe/London,eng,576i
 ThatsTV.uk,Wiltshire,Wiltshire,,FALSE,c/UK,Europe/London,eng,576i
-ThatsTV.uk,York,York,,FALSE,c/UK,Europe/London,eng,576i
+ThatsTV.uk,York,York,,FALSE,ct/GBYRK,Europe/London,eng,576i
 ThatsTV2.uk,MCRFreeview,MCRFreeview,,FALSE,c/UK,Europe/London,eng,576i
 ThatsTV2.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 TheAddamsFamily.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -39762,7 +39774,7 @@ TLTMolise.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 TLUM.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus;kaz,576i
 TLUM.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus;kaz,576i
 TLVA.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
-TM1TV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra,576i
+TM1TV.ml,SD,SD,,TRUE,c/ML,Africa/Bamako,fra;bam,576i
 TMA.gp,SD,SD,,TRUE,c/GP,America/Guadeloupe,fra,480i
 TMB.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,rus;tur,576i
 TMC.fr,HD,HD,,FALSE,c/FR;c/MC,Europe/Paris,fra,1080i
@@ -40620,6 +40632,7 @@ Turbo.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 TurboMixRadioTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 TurboTelevision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 TurboTV.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
+Turcorama.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 TurfMovil.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 TurismoHD.do,HD,HD,,TRUE,c/US;c/DO,America/New_York,eng;spa,720p
 TurismoRDTV.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
@@ -43159,9 +43172,9 @@ UTV.mt,SD,SD,,TRUE,c/MT,Europe/Malta,mlt,576i
 UTV.ro,HD,HD,,FALSE,c/RO,Europe/Bucharest,ron,1080i
 UTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 UTV.tz,SD,SD,,TRUE,c/TZ,Africa/Dar_es_Salaam,swa;eng,576i
-UTV.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
-UTV.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
-UTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+UTV.uk,HD,HD,,FALSE,s/GB-NIR,Europe/London,eng,1080i
+UTV.uk,Plus1,+1,,FALSE,s/GB-NIR,Europe/London,eng,576i
+UTV.uk,SD,SD,,TRUE,s/GB-NIR,Europe/London,eng,576i
 UTVAction.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 UTVAfrica.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 UTVHD.in,HD,HD,,TRUE,c/IN,Asia/Kolkata,hin;eng,1080i
@@ -43454,7 +43467,7 @@ VGNTV.us,SD,SD,,TRUE,c/US,America/New_York,vie,480i
 Vgostyakhuskazki.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 Vgostyakhuskazki.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 VGTV.no,SD,SD,,TRUE,c/NO,Europe/Oslo,nor,576i
-VH010.us,HD,HD,,TRUE,c/US,America/Los_Angeles,eng,1080p
+VH010RobotMusicTelevision.us,HD,HD,,TRUE,c/US,America/Los_Angeles,eng,1080p
 VH1.br,HD,HD,,FALSE,c/BR,America/Sao_Paulo,por,1080i
 VH1.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 VH1.dk,SD,SD,,TRUE,c/DK,Europe/Copenhagen,eng,576i

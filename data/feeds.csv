@@ -5378,6 +5378,7 @@ BrattySis.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BravesVision.us,HD,HD,,TRUE,s/US-GA;s/US-AL;s/US-MS;s/US-SC;s/US-TN;s/US-NC,America/New_York;America/Chicago,eng,1080p
 BRAVETV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng,576i
 Bravo.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+Bravo.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 Bravo.nz,Plus1,+1,,FALSE,c/NZ,Pacific/Auckland,eng,576i
 Bravo.nz,SD,SD,,TRUE,c/NZ,Pacific/Auckland,eng,576i
 Bravo.us,East,East,,TRUE,c/CA;c/US,America/New_York,eng,480i
@@ -6890,7 +6891,8 @@ CanalPlusLive7.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra,1080i
 CanalPlusLive8.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra,1080i
 CanalPlusLive9.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra,1080i
 CanalPlusMaeMadi.mm,SD,SD,,TRUE,c/FR,Asia/Yangon,mya,480i
-CanalPlusMagic.fr,SD,SD,,TRUE,r/AFR,Europe/Paris,fra,576i
+CanalPlusMagic.fr,Afrique,Afrique,,FALSE,r/AFR,Europe/Paris,fra,576i
+CanalPlusMagic.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 CanalPlusMix.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 CanalPlusMotoGP.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 CanalPlusNovela1.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
@@ -12446,10 +12448,10 @@ EchtJetztTV.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 EclatDivinTV.bj,SD,SD,,TRUE,c/BJ,Africa/Porto-Novo,fra,576i
 EclipseTV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 EclipsTV.be,SD,SD,,TRUE,c/BE,Europe/Brussels,nld,576i
-eCLUTCHAcesss.fr,HD,HD,,TRUE,r/MENA,Asia/Dubai,eng,576i
-eCLUTCHArabic.fr,HD,HD,,TRUE,r/MENA,Asia/Dubai,ara,576i
-eCLUTCHLive1.fr,HD,HD,,TRUE,r/MENA,Asia/Dubai,eng,576i
-eClutchLive2.ae,SD,SD,,TRUE,r/MENA,Asia/Dubai,eng,576i
+eCLUTCHAcesss.fr,HD,HD,,TRUE,r/WW,Europe/Paris,eng,576i
+eCLUTCHArabic.fr,HD,HD,,TRUE,r/MENA,Europe/Paris,ara,576i
+eCLUTCHLive1.fr,HD,HD,,TRUE,r/WW,Europe/Paris,eng,576i
+eCLUTCHLive2.fr,SD,SD,,TRUE,r/MENA,Asia/Dubai,eng,576i
 ECN12.us,SD,SD,,TRUE,ct/USEDQ,America/Chicago,eng,480i
 EcoConscienceTV.tg,SD,SD,,TRUE,c/TG,Africa/Lome,fra,576i
 ECOFINTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
@@ -19688,7 +19690,7 @@ KairiTV.dm,SD,SD,,TRUE,c/DM,America/Dominica,eng,480i
 KairosTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 KairosTV.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,576i
 KajouTV.us,SD,SD,,TRUE,c/US;c/HT,America/New_York,fra,480i
-KalacTV.gn,SD,SD,,TRUE,c/GN,Africa/Conakry,fra,576i
+KalacTV.gn,SD,SD,,TRUE,c/GN,Africa/Conakry,fra;sus;ful;mnk;jad,576i
 KalaignarMurasu.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 KalaignarSeithigal.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 KalaignarTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
@@ -34247,8 +34249,8 @@ SETInternational.tw,SD,SD,,TRUE,c/MY;c/US,Asia/Taipei,zho,480i
 SETMetro.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 SETNews.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 SETTaiwan.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
-SETTV.us,SD,SD,,TRUE,c/US;c/VN,America/New_York,eng;vie,480i
-SETTV2.us,SD,SD,,TRUE,c/US;c/VN,America/New_York,eng;vie,480i
+SETTV.us,SD,SD,,TRUE,c/US,America/New_York,eng;vie,480i
+SETTV2.us,SD,SD,,TRUE,c/US,America/New_York,eng;vie,480i
 setv.us,SD,SD,,TRUE,s/US-PA,America/New_York,eng,480i
 SevdahTV.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,bos,576i
 Seven.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
@@ -36309,6 +36311,7 @@ StarPlusTelevizija.mk,SD,SD,,TRUE,c/MK,Europe/Skopje,mkd,576i
 StarPravah.in,Digital,Digital,,FALSE,c/IN,Asia/Kolkata,mar,576i
 StarPravah.in,HD,HD,,FALSE,c/IN,Asia/Kolkata,mar,1080i
 StarPravah.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mar,576i
+STARRADIOSHOWTV.us,HD,HD,,TRUE,c/US,America/New_York,spa,1080p
 StarReligion.tz,SD,SD,,TRUE,c/TZ,Africa/Dar_es_Salaam,swa,576i
 StarrTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 StarSeries.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -41900,6 +41903,7 @@ TVNovaOnda.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVNovaPlay.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVNoviBecej.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 TVNovoTempo.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
+TVNPERU.pe,HD,HD,,TRUE,c/PE,America/Lima,spa,576i
 TVNRSR.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
 tvNShow.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 tvNSports.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
@@ -43325,7 +43329,7 @@ VBSTV.us,KAAPLD,KAAP-LD,,FALSE,ct/USSRU,America/La_Paz,vie,480i
 VBSTV.us,KFULLD,KFUL-LD,,FALSE,s/US-CA,America/New_York,eng,480i
 VBSTV.us,KJLA,KJLA,,FALSE,ct/USVNT,America/New_York,vie;eng,480i
 VBSTV.us,KXLA,KXLA,,FALSE,ct/USRAZ,America/New_York,eng,480i
-VBSTV.us,SD,SD,,TRUE,c/US;c/VN,America/New_York,vie,480i
+VBSTV.us,SD,SD,,TRUE,c/US,America/New_York,vie,480i
 VBTC.vu,SD,SD,,TRUE,c/VU,Pacific/Efate,eng;fra;bis,576i
 VC3TV.vc,SD,SD,,TRUE,c/VC,America/St_Vincent,eng;svc,480i
 VCALTV.us,KJLA,KJLA,,FALSE,ct/USVNT,America/New_York,vie;eng,480i

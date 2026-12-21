@@ -4,7 +4,7 @@ import { parseCSV } from '../../core'
 
 const DEFAULT_LOCALE = 'en'
 const TRANSLATABLE_TABLES: Record<string, { primaryKey: string; fields: string[] }> = {
-  channels: { primaryKey: 'id', fields: ['name'] },
+  channels: { primaryKey: 'id', fields: ['name', 'alt_names'] },
   feeds: { primaryKey: 'id', fields: ['name'] },
   categories: { primaryKey: 'id', fields: ['name', 'description'] },
   cities: { primaryKey: 'code', fields: ['name'] },
@@ -12,7 +12,7 @@ const TRANSLATABLE_TABLES: Record<string, { primaryKey: string; fields: string[]
   languages: { primaryKey: 'code', fields: ['name'] },
   locales: { primaryKey: 'code', fields: ['name'] },
   regions: { primaryKey: 'code', fields: ['name'] },
-  subdivisions: { primaryKey: 'code', fields: ['name'] },
+  subdivisions: { primaryKey: 'code', fields: ['name'] }
 }
 
 async function main() {

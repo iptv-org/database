@@ -2439,6 +2439,7 @@ AnidasoTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 AniKristyTV.mg,SD,SD,,TRUE,c/MG,Indian/Antananarivo,mlg,576i
 ANIM45.sr,SD,SD,,TRUE,c/SR,America/Paramaribo,nld,576i
 ANIMALKINGDOM.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu;eng,576i
+AnimalPlanet.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,480i
 AnimalPlanet.au,SD,SD,,TRUE,c/AU;c/NZ,Australia/Sydney,eng,576i
 AnimalPlanet.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 AnimalPlanet.br,HD,HD,,FALSE,c/BR,America/New_York,por,1080i
@@ -2454,6 +2455,7 @@ AnimalPlanet.in,HD,HD,,FALSE,c/IN,Asia/Kolkata,eng;hin;tam,1080i
 AnimalPlanet.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng;hin;tam,576i
 AnimalPlanet.jp,HD,HD,,FALSE,c/JP,Asia/Tokyo,jpn,1080i
 AnimalPlanet.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
+AnimalPlanet.mx,SD,SD,,TRUE,c/MX;r/CENAMER,America/Mexico_City,spa,480i
 AnimalPlanet.nl,HD,HD,,FALSE,c/NL;c/BE,Europe/Amsterdam,nld;eng,1080i
 AnimalPlanet.nl,SD,SD,,TRUE,c/NL;c/BE,Europe/Amsterdam,nld;eng,576i
 AnimalPlanet.pl,HD,HD,,FALSE,c/PL,Europe/Warsaw,eng;pol,1080i
@@ -2473,8 +2475,8 @@ AnimalPlanetEurope.uk,HD,HD,,FALSE,r/MENA,Europe/Amsterdam,eng,1080i
 AnimalPlanetEurope.uk,Romania,Romania,,FALSE,c/RO,Europe/Bucharest,ron,576i
 AnimalPlanetEurope.uk,RomaniaHD,Romania HD,,FALSE,c/RO,Europe/Amsterdam,ron,1080i
 AnimalPlanetEurope.uk,SD,SD,,TRUE,r/MENA,Europe/Amsterdam,eng,576i
-AnimalPlanetLatinAmerica.us,HD,HD,,FALSE,r/LATAM,America/New_York,spa,480i
-AnimalPlanetLatinAmerica.us,SD,SD,,TRUE,r/LATAM,America/New_York,spa,480i
+AnimalPlanetLatinAmerica.us,HD,HD,,FALSE,c/PE;c/EC;c/VE;c/BO;c/CL;c/PY;c/UY,America/New_York,spa,480i
+AnimalPlanetLatinAmerica.us,SD,SD,,TRUE,c/PE;c/EC;c/VE;c/BO;c/CL;c/PY;c/UY,America/New_York,spa,480i
 AnimalPlanetNordic.uk,HD,HD,,FALSE,r/NORD,Europe/London,eng,1080i
 AnimalPlanetNordic.uk,SD,SD,,TRUE,r/NORD,Europe/London,eng,576i
 AnimalPlanetSoutheastAsia.sg,HD,HD,,FALSE,r/SEA,Asia/Singapore,eng,1080i
@@ -22642,7 +22644,7 @@ MBCNews.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 MBCOn.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 MBCPersia.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,fas,576i
 MBCPlusDrama.sa,SD,SD,,TRUE,r/ARAB;r/MAGHREB,Asia/Riyadh,ara,576i
-MBCPluse.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
+MBCPlusEtisalat.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 MBCPlusPower.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
 MBCPlusVariety.ae,SD,SD,,TRUE,r/ARAB;r/MAGHREB,Asia/Dubai,eng;ara,576i
 MBCSat.mu,SD,SD,,TRUE,c/MU,Indian/Mauritius,fra;eng;hin,576i
@@ -32082,6 +32084,7 @@ RedeNGT.br,SD,SD,,TRUE,s/BR-SP,America/Sao_Paulo,por,480i
 RedePremiumTV.br,SD,SD,,TRUE,ct/BROSA,America/Sao_Paulo,por,480i
 RedeQDM.br,SD,SD,,TRUE,s/BR-SP,America/Sao_Paulo,por,480i
 RedeRC.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
+REDESBC.br,HD,HD,,TRUE,c/BR,America/Sao_Paulo,por,1080p
 RedeSeculo21.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 RedeSeculo21Educa.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 RedeSPTV.br,SD,SD,,TRUE,s/BR-SP,America/Sao_Paulo,por,480i
@@ -35638,6 +35641,7 @@ SonyCanalEscapePerfecto.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 SonyCanalNovelas.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 SonyChannel.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 SonyChannel.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
+SonyChannel.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 SonyChannel.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 SonyChannel.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 SonyChannel.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i

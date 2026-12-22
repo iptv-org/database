@@ -4367,6 +4367,8 @@
   "ANIM45.sr/alt_names": [],
   "ANIMALKINGDOM.de/name": "ANIMAL KINGDOM",
   "ANIMALKINGDOM.de/alt_names": [],
+  "AnimalPlanet.ar/name": "Animal Planet",
+  "AnimalPlanet.ar/alt_names": [],
   "AnimalPlanet.au/name": "Animal Planet",
   "AnimalPlanet.au/alt_names": [],
   "AnimalPlanet.bg/name": "Animal Planet",
@@ -4392,6 +4394,8 @@
     "アニマルプラネット",
     "動物チャンネル/アニマルプラネット"
   ],
+  "AnimalPlanet.mx/name": "Animal Planet",
+  "AnimalPlanet.mx/alt_names": [],
   "AnimalPlanet.nl/name": "Animal Planet",
   "AnimalPlanet.nl/alt_names": [],
   "AnimalPlanet.pl/name": "Animal Planet",
@@ -16867,7 +16871,9 @@
   "CMT.ca/name": "CMT",
   "CMT.ca/alt_names": [],
   "CMT.us/name": "CMT",
-  "CMT.us/alt_names": [],
+  "CMT.us/alt_names": [
+    "Country Music Television"
+  ],
   "CMTEqualPlay.us/name": "CMT Equal Play",
   "CMTEqualPlay.us/alt_names": [],
   "CMTMusic.us/name": "CMT Music",
@@ -30494,7 +30500,9 @@
     "釜山文化放送"
   ],
   "HLN.us/name": "HLN",
-  "HLN.us/alt_names": [],
+  "HLN.us/alt_names": [
+    "Headline News"
+  ],
   "HLNLive.be/name": "HLN Live",
   "HLNLive.be/alt_names": [],
   "Hlohovskatelevizia.sk/name": "Hlohovska televizia",
@@ -31989,7 +31997,9 @@
     "Inspirational Exciting Television"
   ],
   "IFC.us/name": "IFC",
-  "IFC.us/alt_names": [],
+  "IFC.us/alt_names": [
+    "Independent Film Channel"
+  ],
   "IFCFilmsPicks.us/name": "IFC Films Picks",
   "IFCFilmsPicks.us/alt_names": [],
   "iFilm2.ir/name": "iFilm 2",
@@ -41532,8 +41542,8 @@
   "MBCPersia.ae/alt_names": [],
   "MBCPlusDrama.sa/name": "MBC+ Drama",
   "MBCPlusDrama.sa/alt_names": [],
-  "MBCPluse.ae/name": "MBC+ e&",
-  "MBCPluse.ae/alt_names": [],
+  "MBCPlusEtisalat.ae/name": "MBC+ Etisalat",
+  "MBCPlusEtisalat.ae/alt_names": [],
   "MBCPlusPower.ae/name": "MBC+ Power",
   "MBCPlusPower.ae/alt_names": [],
   "MBCPlusVariety.ae/name": "MBC+ Variety",
@@ -44068,7 +44078,9 @@
   "MTV.uk/name": "MTV",
   "MTV.uk/alt_names": [],
   "MTV.us/name": "MTV",
-  "MTV.us/alt_names": [],
+  "MTV.us/alt_names": [
+    "Music Television"
+  ],
   "MTV.vn/name": "MTV",
   "MTV.vn/alt_names": [],
   "MTV00s.uk/name": "MTV 00s",
@@ -44225,7 +44237,9 @@
     "MTV Live HD"
   ],
   "MTVLive.us/name": "MTV Live",
-  "MTVLive.us/alt_names": [],
+  "MTVLive.us/alt_names": [
+    "Music Television LIve"
+  ],
   "MTVLoveMusic.us/name": "MTV Love Music",
   "MTVLoveMusic.us/alt_names": [],
   "MTVMasAncash.pe/name": "MTV Mas Ancash",
@@ -57348,6 +57362,10 @@
   "RedeQDM.br/alt_names": [],
   "RedeRC.br/name": "Rede RC",
   "RedeRC.br/alt_names": [],
+  "REDESBC.br/name": "REDE SBC",
+  "REDESBC.br/alt_names": [
+    "SBC"
+  ],
   "RedeSeculo21.br/name": "Rede Seculo 21",
   "RedeSeculo21.br/alt_names": [
     "Rede Século 21"
@@ -64067,6 +64085,8 @@
   "SonyChannel.ar/alt_names": [],
   "SonyChannel.br/name": "Sony Channel",
   "SonyChannel.br/alt_names": [],
+  "SonyChannel.co/name": "Sony Channel",
+  "SonyChannel.co/alt_names": [],
   "SonyChannel.de/name": "Sony Channel",
   "SonyChannel.de/alt_names": [],
   "SonyChannel.mx/name": "Sony Channel",

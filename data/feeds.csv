@@ -3029,14 +3029,13 @@ AricaTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 ARICOShopping.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 ArigUs.ru,SD,SD,,TRUE,s/RU-BU,Europe/Moscow,rus,576i
 ArihantTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
-ArirangRadio.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
-ArirangTV.kr,HD,HD,,FALSE,c/KR,Asia/Seoul,eng,1080i
+ArirangRadio.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,eng;kor,480i
 ArirangTV.kr,KBFDDT,KBFD-DT,,FALSE,ct/USHNL,Pacific/Honolulu,eng,720p
-ArirangTV.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,eng,480i
+ArirangTV.kr,World,World,,TRUE,r/AMER;r/EMEA;r/APAC,Asia/Seoul,eng;kor;spa;rus;zho;ara;ind,480i
+ArirangTV.kr,Korea,Korea,,FALSE,c/KR,Asia/Seoul,eng;kor,480i
+ArirangTV.kr,UN,UN,,FALSE,r/UN,Asia/Seoul,eng;kor,480i
 ArirangTV.kr,WMDE,WMDE,,FALSE,ct/USXEZ,America/New_York,eng;kor,480i
 ArirangTV.kr,WOCKCD,WOCK-CD,,FALSE,ct/USCHI,America/Chicago,eng,1080i
-ArirangUN.kr,SD,SD,,TRUE,r/UN,Asia/Seoul,eng,480i
-ArirangWorld.kr,SD,SD,,TRUE,r/AMER;r/EMEA;r/APAC,Asia/Seoul,eng;kor;spa;rus;zho;ara;ind,480i
 Aris24.ru,SD,SD,,TRUE,s/RU-BA,Asia/Yekaterinburg,rus,576i
 AriseNews.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 ARISEPlay.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
@@ -15638,12 +15637,10 @@ GlowTV.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng;hin,576i
 GluckAufTV.de,HD,HD,,TRUE,c/DE,Europe/Berlin,deu,1080i
 GM24.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 GM7Digital.ec,HD,HD,,TRUE,c/EC,America/Guayaquil,spa,720p
-GMALifeTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl,480i
-GMANewsTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
-GMAPinoyTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
-GMAPinoyTVAsiaPacific.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
-GMAPinoyTVMiddleEast.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
-GMAPinoyTVUSACanada.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
+GMALifeTV.ph,SD,SD,,TRUE,r/APAC;r/EMEA;r/NORAM,Asia/Manila,tgl;eng,480i
+GMANewsTV.ph,SD,SD,,TRUE,r/APAC;r/EMEA;r/NORAM,Asia/Manila,tgl;eng,480i
+GMAPinoyTV.ph,APACEMEA,APAC & EMEA,,TRUE,r/APAC;r/EMEA,Asia/Manila,tgl;eng,480i
+GMAPinoyTV.ph,NorthAmerica,North America,,FALSE,r/NORAM,Asia/Manila,tgl;eng,480i
 GMATV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
 GMATWebTV.tg,SD,SD,,TRUE,c/TG,Africa/Lome,spa,576i
 GMDTV.gn,SD,SD,,TRUE,c/GN,Africa/Conakry,fra,576i
@@ -15720,13 +15717,14 @@ GodStandsTV.pk,Main,Main,,TRUE,c/PK,Asia/Karachi,urd;eng,480i
 GodStandsTV.pk,Punjabi,Punjabi,,FALSE,c/PK,Asia/Karachi,pan,480i
 GodStandsTV.pk,Tagalog,Tagalog,,FALSE,c/PK,Asia/Karachi,tgl,480i
 GodStandsTV.pk,Urdu,Urdu,,FALSE,c/PK,Asia/Karachi,urd,480i
-GODTV.au,SD,SD,,TRUE,c/AU,Australia/Melbourne,eng,576i
 GODTV.uk,K11VZD,K11VZ-D,,FALSE,ct/USCIC,America/Los_Angeles,eng,480i
 GODTV.uk,KAIL,KAIL,,FALSE,ct/USFAT,America/Los_Angeles,eng,480i
-GODTV.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
+GODTV.uk,UKEurope,UK & Europe,,TRUE,c/UK;r/EUR,Europe/London,eng,576i
+GODTV.uk,USA,USA,,FALSE,c/US,America/New_York,eng,480i
 GODTV.uk,WWJX,WWJX,,FALSE,ct/USJAN,America/Chicago,eng,480i
-GODTVAfrica.za,SD,SD,,TRUE,r/AFR,Africa/Johannesburg,eng,576i
-GODTVAsia.uk,SD,SD,,TRUE,r/APAC,Europe/London,eng,576i
+GODTV.uk,Africa,Africa,,FALSE,r/AFR,Africa/Johannesburg,eng,576i
+GODTV.uk,Asia,Asia,,FALSE,r/ASIA,Asia/Kolkata,eng,576i
+GODTV.au,Australia,Australia,,FALSE,c/AU,Australia/Melbourne,eng,576i
 GoGoPlayTV.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,480i
 GoheTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
 GoienaEus.es,SD,SD,,TRUE,s/ES-SS,Europe/Madrid,spa,576i
@@ -39303,12 +39301,9 @@ TheFamilyChannel.us,WRTDCD,WRTD-CD,,FALSE,ct/USBHM,America/Chicago,eng,480i
 TheFamilyChannel.us,WSCFLD,WSCF-LD,,FALSE,ct/USMLB,America/New_York,eng,480i
 TheFamilyChannel.us,WSSFLD,WSSF-LD,,FALSE,ct/USFYT,America/Chicago,eng,480i
 TheFamilyChannel.us,WYYWCD,WYYW-CD,,FALSE,ct/USEVV,America/Chicago,eng,480i
-TheFilipinoChannelAsia.us,SD,SD,,TRUE,r/SEA,America/New_York,tgl;eng,480i
-TheFilipinoChannelEurope.us,SD,SD,,TRUE,r/EUR,America/New_York,tgl;eng,480i
-TheFilipinoChannelGuam.us,SD,SD,,TRUE,c/GU;c/AU,America/New_York,tgl;eng,480i
-TheFilipinoChannelJapan.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,tgl;eng,480i
-TheFilipinoChannelMiddleEast.us,SD,SD,,TRUE,r/MIDEAST,America/New_York,tgl;eng,480i
-TheFilipinoChannelNorthAmerica.us,SD,SD,,TRUE,r/NORAM,America/New_York,tgl;eng,480i
+TheFilipinoChannel.ph,APACEMEA,APAC & EMEA,,TRUE,r/ASIA;r/EMEA,Asia/Manila,tgl;eng,480i
+TheFilipinoChannel.ph,Canada,Canada,,FALSE,c/CA,Asia/Manila,tgl;eng,480i
+TheFilipinoChannel.ph,USA,USA,,FALSE,c/US,Asia/Manila,tgl;eng,480i
 TheFilmDetective.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 TheFirstTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 TheFishingHuntingChannel.hu,HD,HD,,FALSE,c/HU;c/RO,Europe/Budapest,ces;ron;hun;bul,1080i

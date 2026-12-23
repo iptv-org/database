@@ -110,7 +110,7 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 1Plus1Marafon.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 1Plus1Ukraina.ua,HD,HD,,FALSE,c/UA,Europe/Kyiv,ukr,1080i
 1Plus1Ukraina.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
-1Plus2.lv,SD,SD,,TRUE,c/LV,Europe/Riga,lav,576i
+1Plus2.ee,SD,SD,,TRUE,c/LV,Europe/Riga,lav,576i
 1Severnyy.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz;rus,576i
 1SNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576p
 1Sports.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng,576i
@@ -517,9 +517,11 @@ channel,id,name,alt_names,is_main,broadcast_area,timezones,languages,format
 5Gold.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
 5GPs.us,UK,UK,,TRUE,c/UK,Pacific/Auckland,eng,576i
 5Kanal.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz;rus,576i
+5Kids.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 5Live.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
 5Max.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
 5minuttishiny.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
+5Movies.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 5onPlutoTV.de,GB,GB,,TRUE,c/UK;c/IE,Europe/London,eng,720p
 5Plus.ch,SD,SD,,TRUE,c/CH,Europe/Zurich,deu,576i
 5Plus.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
@@ -3855,6 +3857,7 @@ Babestation24.ch,SD,SD,,TRUE,c/DE;c/CH,Europe/Zurich,deu,576i
 BabesTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 Baby.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,1080p
 BabyFirst.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
+BabyFirst.us,LatinAmerica,Latin America,,FALSE,r/LATAM,America/New_York,spa,576i
 BabyFirst.us,Spanish,Spanish,,FALSE,c/US;r/HISPAM,America/New_York,spa,576i
 BabyFirst.us,US,US,,TRUE,c/US,America/Santiago,eng;zho;spa;fra;tur;deu;kor;jpn;por;pol;rus;ara;heb;hun;ron,480i
 BabylonTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
@@ -4760,6 +4763,7 @@ BigBrotherBrazil.br,SD,SD,,TRUE,ct/BRRIO,America/Sao_Paulo,por,480i
 BIGBROTHERCLASSIC.de,DACH,DACH,,TRUE,c/DE;c/AT;c/CH,Europe/Berlin,deu,720p
 BigBrotherIsrael.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
 BigBrotherMzansi.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
+BigBrotherVIP1LIVE.al,HD,HD,,TRUE,c/AL,Europe/Tirane,shq,1080p
 BigCityTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BIGCivicChannel.us,SD,SD,,TRUE,ct/USBMA,America/New_York,eng,480i
 BIGCommunityChannel.us,SD,SD,,TRUE,ct/USBMA,America/New_York,eng,480i
@@ -8251,6 +8255,7 @@ CharapaTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 ChardiklaGurbaaniTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,pan,576i
 ChardiklaTimeTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,pan,576i
 ChardiklaTimeTVNorthAmerica.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,pan,576i
+Charge.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 Charge.us,K27HPD,K27HP-D,,FALSE,ct/USALM,America/Denver,eng,480i
 Charge.us,KABCTV,KABC-TV,,FALSE,ct/USLAX,America/Los_Angeles,eng,480i
 Charge.us,KASATV,KASA-TV,,FALSE,ct/USABQ,America/Denver,eng,480i
@@ -8409,7 +8414,9 @@ Che.ru,Plus7,+7,,FALSE,c/RU,Europe/Moscow,rus,576i
 Che.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 CheapThrills.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 ChebabTV.dz,SD,SD,,TRUE,c/DZ,Africa/Algiers,ara,576i
+CheddarBusiness.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 CheddarBusiness.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+CheddarNews.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 CheddarNews.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 CheddarNews.us,W15EBD,W15EB-D,,FALSE,ct/USCLT,America/New_York,eng,480i
 CheddarU.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -8563,6 +8570,7 @@ Cine34.it,HD,HD,,FALSE,c/IT,Europe/Rome,ita,1080i
 Cine34.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Cine35mm.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 Cine5.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
+Cine5TV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 Cine666byPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 CineActionbyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 CineAdrenalina.us,SD,SD,,TRUE,c/US;r/HISPAM,America/New_York,spa,480i
@@ -9360,6 +9368,7 @@ ComedyTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 ComedyTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 ComedyTV.us,SD,SD,,TRUE,c/US,America/Santiago,eng,480i
 ComercioTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,576i
+Comet.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 Comet.us,K11LCD,K11LC-D,,FALSE,ct/USPRC,America/Phoenix,eng,480i
 Comet.us,KAASLP,KAAS-LP,,FALSE,ct/USGCK,America/Chicago,eng,480i
 Comet.us,KAEFTV,KAEF-TV,,FALSE,ct/USACV,America/Los_Angeles,eng,480i
@@ -11688,6 +11697,7 @@ DiscoveryJeet.in,HD,HD,,FALSE,c/IN,Asia/Kolkata,hin,1080i
 DiscoveryJeet.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 DiscoveryKids.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
 DiscoveryKids.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
+DiscoveryKids.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 DiscoveryKids.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng;mal;hin;tam;tel,576i
 DiscoveryKids.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 DiscoveryKidsLatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
@@ -11695,6 +11705,7 @@ DiscoveryKidsLatinAmerica.us,Chile,Chile,,FALSE,c/CL,America/Santiago,spa,480i
 DiscoveryKidsLatinAmerica.us,Colombia,Colombia,,FALSE,c/CO,America/Bogota,spa,480i
 DiscoveryKidsLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 DiscoveryKidsLatinAmerica.us,Panregional,Panregional,,TRUE,r/HISPAM;r/CARIB,America/Bogota;America/Argentina/Buenos_Aires,spa,480i
+DiscoveryKidsLatinAmerica.us,Peru,Peru,,FALSE,c/PE,America/Lima,spa,480i
 DiscoveryKidsLatinAmerica.us,South,South,,FALSE,c/AR;c/UY;c/PY,America/Argentina/Buenos_Aires,spa,480i
 DiscoveryKidsLive.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 DiscoveryKidsLiveLatinAmerica.br,SD,SD,,TRUE,r/HISPAM,America/Sao_Paulo,spa,480i
@@ -14725,11 +14736,12 @@ FoxArabia.ae,SD,SD,,TRUE,r/ARAB;r/MAGHREB,Asia/Dubai,ara;eng,576i
 FoxBoxWeb.br,SD,SD,,TRUE,c/BR,America/Campo_Grande,por,576i
 FoxBusinessNetwork.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 FoxBusinessNetwork.us,SD,SD,,TRUE,c/CA;c/US,America/New_York,eng,480i
-FOXCentral.mx,CostaRica,CostaRica,,TRUE,c/CR,America/Mexico_City,spa,576i
-FOXCentral.mx,ElSalvador,ElSalvador,,FALSE,c/SV,America/Mexico_City,spa,576i
+FOXCentral.mx,Costa,Costa,,TRUE,c/CR,America/Mexico_City,spa,576i
 FOXCentral.mx,Guatemala,Guatemala,,FALSE,c/GT,America/Mexico_City,spa,576i
+FOXCentral.mx,Honduras,Honduras,,FALSE,c/HN,America/Mexico_City,spa,576i
 FOXCentral.mx,Nicaragua,Nicaragua,,FALSE,c/NI,America/Mexico_City,spa,576i
 FOXCentral.mx,Pamana,Pamana,,FALSE,c/PA,America/Mexico_City,spa,576i
+FOXCentral.mx,Salvador,Salvador,,FALSE,c/SV,America/Mexico_City,spa,576i
 FoxComedy.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,eng,576i
 FoxComedy.pt,SD,SD,,TRUE,c/PT,Europe/Lisbon,por,576i
 FoxCricket.au,SD,SD,,TRUE,c/AU,Australia/Sydney,eng,576i
@@ -21580,6 +21592,7 @@ LibyaPanoramaChannel.ly,SD,SD,,TRUE,c/LY,Europe/Athens,ara,576i
 LibyasChannel.us,SD,SD,,TRUE,c/US;c/LY,America/New_York,ara,480i
 LibyaSportTV1.ly,SD,SD,,TRUE,c/LY,Africa/Tripoli,ara,576i
 LibyaSportTV2.ly,SD,SD,,TRUE,c/LY,Africa/Tripoli,ara,576i
+LibyaTripoly.ly,SD,SD,,TRUE,c/LY,Asia/Dubai,ara,576i
 LiceumTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 LidaTV.by,SD,SD,,TRUE,c/BY,Europe/Minsk,rus,576i
 LiderHaber.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
@@ -21885,6 +21898,7 @@ LookMedia.bi,SD,SD,,TRUE,c/BI,Africa/Bujumbura,fra;run,576i
 LookThoongTV.la,SD,SD,,TRUE,c/LA,Asia/Vientiane,lao,576i
 LookTV.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 LookUpTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
+LooLooKidsTV.ro,SD,SD,,TRUE,c/RO;c/DE,Europe/Bucharest,ron;deu,576i
 Loop80s.us,East,East,,TRUE,c/US,America/New_York,eng,480i
 Loop80s.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 Loop90s.us,East,East,,TRUE,c/US,America/New_York,eng,480i
@@ -22453,6 +22467,7 @@ MarmitonTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,1080p
 MarneuliTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 MaronasEntertainment.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 MaroussiotikaTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
+MarqueeSportsNetwork.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 MarqueeSportsNetwork.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
 MarriedwithChildren.us,UK,UK,,TRUE,c/UK,Europe/London,eng,576i
 MarsellaTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
@@ -22775,6 +22790,7 @@ MediaVisionLiveTV.in,SD,SD,,TRUE,s/IN-KL,Asia/Kolkata,und,576p
 MediavisionTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
 MediBizTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng,576i
 MediCOOLTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
+MedikaTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576p
 MedinaBayeTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 MedinaLive.bd,SD,SD,,TRUE,c/BD,Asia/Dhaka,ben,576i
 MediterraniaTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -32640,6 +32656,7 @@ RNN.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 RNTelevision.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 RNZ.nz,SD,SD,,TRUE,c/NZ,Pacific/Auckland,eng,576i
 RoanokeValleyTelevision.us,SD,SD,,TRUE,ct/USROA,America/New_York,eng,480i
+Roar.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 Roar.us,KAJB,KAJB,,FALSE,ct/USCLR,America/Phoenix,eng,480i
 Roar.us,KATU,KATU,,FALSE,ct/USPDX,America/Los_Angeles,eng,480i
 Roar.us,KATV,KATV,,FALSE,ct/USLIT,America/Chicago,eng,480i
@@ -38848,9 +38865,11 @@ TennesseeValleySportsEntertainmentNetwork.us,HD,HD,,TRUE,c/US,America/Chicago,en
 TennesseeValleySportsEntertainmentNetwork.us,WAFF,WAFF,,FALSE,ct/USHSV,America/New_York,eng,720p
 TennesseeValleySportsEntertainmentNetwork.us,WSMVTV,WSMV-TV,,FALSE,ct/USBNA,America/Chicago,eng,720p
 TenNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
+TennisChannel.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 TennisChannel.us,Plus1,+1,,FALSE,c/US,America/New_York,eng,480i
 TennisChannel.us,Plus2,+2,,FALSE,c/US,America/New_York,eng,480i
 TennisChannel.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+TennisChannel2.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 TennisChannel2.us,SD,SD,,TRUE,c/US,America/New_York,eng,576i
 TenSportsPakistan.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,eng,576i
 TenTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -39417,6 +39436,7 @@ TheMovieClub.in,Plus2,+2,,FALSE,c/IN,Asia/Kolkata,hin,1080p
 TheNanny.us,UK,UK,,TRUE,c/UK,Europe/London,eng,576i
 ThendralTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 TheNeedhamChannel.us,SD,SD,,TRUE,ct/USNEE,America/New_York,eng,480i
+TheNest.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 TheNest.us,K21LCD,K21LC-D,,FALSE,ct/USCEZ,America/New_York,eng,480i
 TheNest.us,KABB,KABB,,FALSE,ct/USSAT,America/Chicago,eng,480i
 TheNest.us,KBTVTV,KBTV-TV,,FALSE,ct/USPOA,America/Chicago,eng,480i
@@ -43715,6 +43735,7 @@ ViboralTelevision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 VibraTV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 Viceland.us,SD,SD,,TRUE,c/RU,America/New_York,eng,480i
 ViceNews.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+VICETV.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 VICETV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 Victorious.us,France,France,,FALSE,c/FR,Europe/Paris,fra,720p
 Victorious.us,Germany,Germany,,TRUE,c/DE,Europe/Berlin,deu,576i

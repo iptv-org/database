@@ -414,6 +414,32 @@ describe('issue:validate', () => {
       )
     }
   })
+
+  it('rejects feeds:add request when city broadcast area country mismatches timezone', () => {
+    const body =
+      '### Channel ID\n\n24HorasCanarias.es\n\n### Feed Name\n\nAndorra\n\n### Main Feed\n\nFALSE\n\n### Broadcast Area\n\nct/ADCAN\n\n### Timezones\n\nAfrica/Abidjan\n\n### Languages\n\neng\n\n### Format\n\n1080i'
+    const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,feeds:add"`
+
+    try {
+      const stdout = execSync(cmd, { encoding: 'utf8' })
+      if (process.env.DEBUG === 'true') console.log(stdout)
+      expect.unreachable('expected issue:validate to reject mismatched city timezone')
+    } catch (error) {
+      if (process.env.DEBUG === 'true') console.log(error)
+      expect(content('tests/__data__/output/logs/errors.txt')).toContain(
+        'The timezone "Africa/Abidjan" does not match the country of broadcast area "ct/ADCAN"'
+      )
+    }
+  })
+
+  it('accepts feeds:add request when city broadcast area country matches timezone', () => {
+    const body =
+      '### Channel ID\n\n24HorasCanarias.es\n\n### Feed Name\n\nAndorra\n\n### Main Feed\n\nFALSE\n\n### Broadcast Area\n\nct/ADCAN\n\n### Timezones\n\nEurope/Andorra\n\n### Languages\n\neng\n\n### Format\n\n1080i'
+    const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,feeds:add"`
+
+    const stdout = execSync(cmd, { encoding: 'utf8' })
+    if (process.env.DEBUG === 'true') console.log(stdout)
+  })
 })
 
 function content(filepath: string) {

@@ -4780,7 +4780,7 @@ BigMagicGanga.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,bho,576i
 BigMagicPunjab.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,pan,576i
 BigPlanet.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 BigPlanet.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-BigTenNetwork.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+BigTenNetwork.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 BigTenNetwork.us,SD,SD,,TRUE,c/CA;c/US,America/New_York,eng,480i
 BigTenNetworkAlternate.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BigTenNetworkOverflow1.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -11867,7 +11867,7 @@ DisneyXD.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng;hin;tam;tel,576i
 DisneyXD.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 DisneyXD.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,pol,576i
 DisneyXD.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
-DisneyXD.us,HDEast,HD East,,FALSE,c/US,America/Los_Angeles,eng;spa,720p
+DisneyXD.us,HDEast,HD East,,FALSE,c/US,America/New_York,eng;spa,720p
 DisneyXD.us,HDWest,HD West,,FALSE,c/US,America/Los_Angeles,eng;spa,720p
 DisneyXD.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
 DisneyXDLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
@@ -14734,7 +14734,7 @@ FoxActionMoviesMENA.hk,SD,SD,,TRUE,r/MIDEAST,Asia/Hong_Kong,eng,576i
 FoxActionMoviesSoutheastAsia.hk,SD,SD,,TRUE,r/SEA,Asia/Hong_Kong,eng,576i
 FoxArabia.ae,SD,SD,,TRUE,r/ARAB;r/MAGHREB,Asia/Dubai,ara;eng,576i
 FoxBoxWeb.br,SD,SD,,TRUE,c/BR,America/Campo_Grande,por,576i
-FoxBusinessNetwork.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+FoxBusinessNetwork.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 FoxBusinessNetwork.us,SD,SD,,TRUE,c/CA;c/US,America/New_York,eng,480i
 FOXCentral.mx,Costa,Costa,,TRUE,c/CR,America/Mexico_City,spa,576i
 FOXCentral.mx,Guatemala,Guatemala,,FALSE,c/GT,America/Mexico_City,spa,576i
@@ -14779,7 +14779,7 @@ FoxMovies.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp;eng,576i
 FoxMovies.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
 FoxMoviesAsia.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 FoxMoviesMiddleEast.us,SD,SD,,TRUE,r/MIDEAST,America/New_York,eng,480i
-FoxNewsChannel.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+FoxNewsChannel.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 FoxNewsChannel.us,SD,SD,,TRUE,c/CA;c/US,America/New_York,eng,480i
 FoxNewsInternational.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 FoxNewsRadio.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -15798,7 +15798,7 @@ GolfChannel.cz,SD,SD,,TRUE,c/CZ,Europe/Prague,ces,576i
 GolfChannel.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 GolfChannel.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,eng,576i
 GolfChannel.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
-GolfChannel.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+GolfChannel.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 GolfChannel.us,SD,SD,,TRUE,c/US;c/CA,America/New_York,eng,480i
 GolfChannelAlternate.us,SD,SD,,TRUE,c/US;c/CA,America/New_York,eng,480i
 GolfChannelAsia.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -22467,7 +22467,7 @@ MarmitonTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,1080p
 MarneuliTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 MaronasEntertainment.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
 MaroussiotikaTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
-MarqueeSportsNetwork.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+MarqueeSportsNetwork.us,HD,HD,,FALSE,c/US,America/Chicago,eng,1080i
 MarqueeSportsNetwork.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
 MarriedwithChildren.us,UK,UK,,TRUE,c/UK,Europe/London,eng,576i
 MarsellaTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
@@ -24375,7 +24375,7 @@ MSJTV.kh,SD,SD,,TRUE,c/KH,Asia/Phnom_Penh,khm,576i
 MSMotorTV.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 MSNBC.us,HD,HD,,TRUE,c/US,America/New_York,eng,1080i
 MSNBCInternational.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-MSNOW.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+MSNOW.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 MSNOW.us,SD,SD,,TRUE,c/CA;c/US,America/New_York,eng,480i
 MSports.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
 MSSport.de,HD,HD,,TRUE,c/DE,Europe/Berlin,deu,1080i

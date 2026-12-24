@@ -6650,7 +6650,6 @@ CanaldelaCiudad.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 CanaldeLaCosta.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CanaldelaFe.us,KWHY,KWHY,,FALSE,ct/USGGR,America/Los_Angeles,spa,720p
 CanaldelaFe.us,SD,SD,,TRUE,c/US,America/Los_Angeles,spa,480i
-CanaldelAssemblee.ca,SD,SD,,TRUE,c/CA,America/Toronto,fra,480i
 CanaldelCongreso451.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 CanaldelCongreso452.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
 CanaldelCongreso453.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
@@ -25949,7 +25948,6 @@ NewEpsilonTV.gr,SD,SD,,TRUE,ct/GRPRI,Europe/Athens,ell,576i
 NewEpsilonTVThessaloniki.gr,SD,SD,,TRUE,ct/GRSKG,Europe/Athens,ell,576i
 NewExplorer.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 NewFlix.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,720p
-NewfoundlandTV.ca,SD,SD,,TRUE,c/CA,America/St_Johns,eng,480i
 NewFrontiersTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 NewGreekTV.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,480i
 NewJapanProWrestlingWorld.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,eng,480i
@@ -26667,8 +26665,6 @@ Noovo.ca,CFTFDT,CFTF-DT,,FALSE,ct/CARDL,America/Toronto,fra,480i
 Noovo.ca,CFVSDT,CFVS-DT,,FALSE,ct/CAYVO,America/Toronto,fra,480i
 Noovo.ca,CJPCDT,CJPC-DT,,FALSE,ct/CARIM,America/Toronto,fra,480i
 Noovo.ca,SD,SD,,TRUE,ct/CAMTR,America/Toronto,fra,480i
-NoovoEstrie.ca,SD,SD,,TRUE,ct/CAMTR,America/Toronto,fra,480i
-NoovoQuebec.ca,SD,SD,,TRUE,ct/CAMTR,America/Toronto,fra,480i
 NoParentsAllowed.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 NopolaNews.fi,SD,SD,,TRUE,ct/FIKYY,Europe/Helsinki,fin,576i
 NoraTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
@@ -27106,8 +27102,7 @@ ntv.at,HD,HD,,FALSE,c/AT,Europe/Vienna,deu,1080i
 ntv.at,SD,SD,,TRUE,c/AT,Europe/Vienna,deu,576i
 NTV.bd,SD,SD,,TRUE,c/BD,Asia/Dhaka,ben,576i
 NTV.br,SD,SD,,TRUE,ct/BRPMI,America/Sao_Paulo,por,480i
-NTV.ca,CJONDT,CJON-DT,,FALSE,ct/CASJF,America/St_Johns,eng,480i
-NTV.ca,SD,SD,,TRUE,c/CA,America/St_Johns,eng,480i
+NTV.ca,CJONDT,CJON-DT,,TRUE,c/CA,America/St_Johns,eng,480i
 NTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 NTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 ntv.de,SD,SD,,TRUE,c/DE;c/CH;c/AT,Europe/Berlin,deu,576i

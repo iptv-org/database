@@ -6179,7 +6179,7 @@ Canal2.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,480i
 Canal20.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
 Canal20.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
 Canal2000.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
-Canal20Ceres.ar,SD,SD,,TRUE,ct/ARCRR,America/Sao_Paulo,spa,576i
+Canal20Ceres.ar,SD,SD,,TRUE,ct/ARCRR,America/Argentina/Cordoba,spa,576i
 Canal20Chilapa.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 Canal20Corinto.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,576i
 Canal20MasterCableVision.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,576i
@@ -6233,7 +6233,7 @@ Canal28Tipitapa.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
 Canal29.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 Canal29Apopa.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,576i
 Canal29deAirecable.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
-Canal29Ensenada.ar,SD,SD,,TRUE,ct/AREEA,America/Tijuana,spa,576i
+Canal29Ensenada.ar,SD,SD,,TRUE,ct/AREEA,America/Argentina/Buenos_Aires,spa,576i
 Canal29Monclova.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 Canal29Omnivision.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,576i
 Canal29Popayan.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
@@ -6960,7 +6960,7 @@ CanalPlusZatLenn.mm,SD,SD,,TRUE,c/FR,Asia/Yangon,mya,480i
 CanalPortada.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 CanalPro.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 CanalProgramacao.ao,SD,SD,,TRUE,c/AO,Africa/Luanda,por,576i
-CanalProvincial.ar,SD,SD,,TRUE,ct/ARSMG,America/El_Salvador,spa,576i
+CanalProvincial.ar,SD,SD,,TRUE,ct/ARSMG,America/Argentina/Buenos_Aires,spa,576i
 CanalPuertoCable.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CanalPuertoTV.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,576i
 CanalPulpoTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
@@ -6980,7 +6980,7 @@ CanalRuralBolivia.bo,SD,SD,,TRUE,c/BO,America/La_Paz,spa,480i
 CanalSalud.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CanalSanLuisTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 CanalSanRoque.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
-CanalSantaMaria.ar,SD,SD,,TRUE,ct/ARSMG,America/El_Salvador,spa,576i
+CanalSantaMaria.ar,SD,SD,,TRUE,ct/ARSMG,America/Argentina/Buenos_Aires,spa,576i
 CanalSantaMartaTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 CanalSaude.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 CanalSchilick.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
@@ -8011,8 +8011,8 @@ CGNTVThai.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 CGOnlineTV.tz,SD,SD,,TRUE,c/TZ,Africa/Dar_es_Salaam,eng;swa,576i
 CGospel.cm,SD,SD,,TRUE,c/CM,Africa/Douala,eng,576i
 CGOV.us,SD,SD,,TRUE,s/US-KY,America/New_York,eng,480i
-CGTN.cn,KSBTLD,KSBT-LD,,FALSE,ct/USSBA,America/Santiago,eng,480i
-CGTN.cn,KVMD,KVMD,,FALSE,ct/USTNP,America/New_York,eng,480i
+CGTN.cn,KSBTLD,KSBT-LD,,FALSE,ct/USSBA,America/Los_Angeles,eng,480i
+CGTN.cn,KVMD,KVMD,,FALSE,ct/USTNP,America/Los_Angeles,eng,480i
 CGTN.cn,SD,SD,,TRUE,r/AMER;r/EMEA;r/APAC,Asia/Shanghai,eng;zho,576i
 CGTN.cn,WNYXLD,WNYX-LD,,FALSE,ct/USNYC,America/New_York,eng,480i
 CGTN.cn,WOCKCD,WOCK-CD,,FALSE,ct/USCHI,America/Chicago,eng,480i
@@ -12329,7 +12329,7 @@ DW.de,KSMQTV,KSMQ-TV,,FALSE,ct/USAUM,America/Chicago,eng,480i
 DW.de,Russian,Russian,,FALSE,c/DE,Europe/Berlin,rus,576i
 DW.de,WDSCTV,WDSC-TV,,FALSE,ct/USNSB,America/New_York,eng,480i
 DW.de,WORATV,WORA-TV,,FALSE,c/PR,America/Puerto_Rico,eng;spa,720p
-DW.de,WQPTTV,WQPT-TV,,FALSE,ct/USMLI,America/New_York,eng,480i
+DW.de,WQPTTV,WQPT-TV,,FALSE,ct/USMLI,America/Chicago,eng,480i
 DWAN1206.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,480i
 DWIZNewsTV.ph,SD,SD,,TRUE,c/PH,Asia/Manila,tgl;eng,576i
 DXBOne.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
@@ -14864,7 +14864,7 @@ France24.fr,English,English,,FALSE,r/AMER;r/EMEA;r/APAC,Europe/Paris,eng,576i
 France24.fr,EnglishHD,English HD,,FALSE,r/AMER;r/EMEA;r/APAC,Europe/Paris,eng,1080i
 France24.fr,French,French,Français,TRUE,c/FR;c/PF;r/AFR;r/ASIA;r/AMER;r/EUR;r/OCE,Europe/Paris,fra,576i
 France24.fr,FrenchHD,French HD,,FALSE,c/FR,Europe/Paris,fra,1080i
-France24.fr,K31CTD,K31CT-D,,FALSE,ct/USCEZ,America/New_York,eng,480i
+France24.fr,K31CTD,K31CT-D,,FALSE,ct/USCEZ,America/Denver,eng,480i
 France24.fr,KPJK,KPJK,,FALSE,ct/USSXF,America/Los_Angeles,eng,480i
 France24.fr,KPVTLD,KPVT-LD,,FALSE,ct/USLAS,America/Los_Angeles,eng,480i
 France24.fr,Spanish,Spanish,,FALSE,r/HISPAM;c/ES,America/Bogota,spa,576i
@@ -19598,7 +19598,7 @@ JuniorsTV.gr,SD,SD,,TRUE,c/GR;s/GR-I,Europe/Athens,ell,576i
 JuniorTechnologiaTV.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,1080p
 JuniorTV.al,SD,SD,,TRUE,c/AL,Europe/Tirane,sqi,576i
 JunobnaTV.ss,SD,SD,,TRUE,c/SS,Africa/Juba,ara;eng,576i
-JuntadeCastillayLeon.es,SD,SD,,TRUE,ct/ESVLL,America/Merida,spa,576i
+JuntadeCastillayLeon.es,SD,SD,,TRUE,ct/ESVLL,Europe/Madrid,spa,576i
 JuntosTV.cl,SD,SD,,TRUE,ct/CLYUM,America/Santiago,spa,480i
 JuntosTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 JuntosTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
@@ -20130,7 +20130,7 @@ KHL.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 KHL.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 KHLMLD127.us,SD,SD,,TRUE,ct/USHOU,America/Chicago,eng,480i
 KHLPrime.ru,HD,HD,,TRUE,c/RU,Europe/Moscow,rus,1080i
-KhmerTV.vn,KTAVLD,KTAV-LD,,FALSE,ct/USLAX,America/Santiago,khm;eng,480i
+KhmerTV.vn,KTAVLD,KTAV-LD,,FALSE,ct/USLAX,America/Los_Angeles,khm;eng,480i
 KhmerTV.vn,SD,SD,,TRUE,c/VN,Asia/Ho_Chi_Minh,khm;vie,576i
 KhokhMongolTV.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
 Khokkeynyy.ru,SD,SD,,TRUE,c/RU,Asia/Yekaterinburg,rus,576i
@@ -26227,7 +26227,7 @@ NHKGeneralTV.jp,JOPPDTV,JOPP-DTV,,FALSE,ct/JPUKB,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOQGDTV,JOQG-DTV,,FALSE,ct/JPMRW,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOQKDTV,JOQK-DTV,,FALSE,ct/JPKIJ,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOQPDTV,JOQP-DTV,,FALSE,s/JP-25,Asia/Tokyo,jpn,480i
-NHKGeneralTV.jp,JORKDTV,JORK-DTV,,FALSE,ct/JPKCZ,Asia/Kolkata,jpn,480i
+NHKGeneralTV.jp,JORKDTV,JORK-DTV,,FALSE,ct/JPKCZ,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JORPDTV,JORP-DTV,,FALSE,ct/JPWAK,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOSKDTV,JOSK-DTV,,FALSE,ct/JPKKJ,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOSPDTV,JOSP-DTV,,FALSE,ct/JPHSG,Asia/Tokyo,jpn,480i
@@ -26236,7 +26236,7 @@ NHKGeneralTV.jp,JOTKDTV,JOTK-DTV,,FALSE,ct/JPMTE,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOTPDTV,JOTP-DTV,,FALSE,ct/JPMAE,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOUGDTV,JOUG-DTV,,FALSE,ct/JPYMG,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOUKDTV,JOUK-DTV,,FALSE,ct/JPAXT,Asia/Tokyo,jpn,480i
-NHKGeneralTV.jp,JOUPDTV,JOUP-DTV,,FALSE,ct/JPQNZ,Africa/Bamako,jpn,480i
+NHKGeneralTV.jp,JOUPDTV,JOUP-DTV,,FALSE,ct/JPQNZ,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOXKDTV,JOXK-DTV,,FALSE,ct/JPTKS,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,JOZKDTV,JOZK-DTV,,FALSE,ct/JPMYJ,Asia/Tokyo,jpn,480i
 NHKGeneralTV.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
@@ -26246,19 +26246,19 @@ NHKWorldJapan.jp,HD,HD,,FALSE,r/AMER;r/EMEA;r/APAC,Asia/Tokyo,jpn;eng,1080i
 NHKWorldJapan.jp,K24ICD,K24IC-D,,FALSE,ct/USBLI,America/Los_Angeles,eng,480i
 NHKWorldJapan.jp,KBDITV,KBDI-TV,,FALSE,ct/USBJC,America/Denver,eng,480i
 NHKWorldJapan.jp,KBTCTV,KBTC-TV,,FALSE,ct/USTIW,America/Los_Angeles,eng,720p
-NHKWorldJapan.jp,KCET,KCET,,FALSE,ct/USLAX,America/Santiago,eng,480i
+NHKWorldJapan.jp,KCET,KCET,,FALSE,ct/USLAX,America/Los_Angeles,eng,480i
 NHKWorldJapan.jp,KCKA,KCKA,,FALSE,ct/USCRA,America/Los_Angeles,eng,720p
 NHKWorldJapan.jp,KHET,KHET,,FALSE,ct/USHNL,Pacific/Honolulu,eng,480i
 NHKWorldJapan.jp,KPJK,KPJK,,FALSE,ct/USSXF,America/Los_Angeles,eng,720p
-NHKWorldJapan.jp,KRCB,KRCB,,FALSE,ct/USIAO,America/New_York,eng,720p
+NHKWorldJapan.jp,KRCB,KRCB,,FALSE,ct/USIAO,America/Los_Angeles,eng,720p
 NHKWorldJapan.jp,KUEN,KUEN,,FALSE,ct/USOGD,America/Denver,eng,480i
 NHKWorldJapan.jp,KUHT,KUHT,,FALSE,ct/USHOU,America/Chicago,eng,480i
 NHKWorldJapan.jp,SD,SD,,TRUE,r/AMER;r/EMEA;r/APAC,Asia/Tokyo,jpn;eng,480i
 NHKWorldJapan.jp,WCFETV,WCFE-TV,,FALSE,ct/USPLB,America/New_York,eng,480i
 NHKWorldJapan.jp,WEDQ,WEDQ,,FALSE,ct/USTPA,America/New_York,eng,480i
 NHKWorldJapan.jp,WEDU,WEDU,,FALSE,ct/USTPA,America/New_York,eng,480i
-NHKWorldJapan.jp,WFPT,WFPT,,FALSE,ct/USFDK,America/Chicago,eng,480i
-NHKWorldJapan.jp,WGPT,WGPT,,FALSE,ct/USOBT,America/Los_Angeles,eng,480i
+NHKWorldJapan.jp,WFPT,WFPT,,FALSE,ct/USFDK,America/New_York,eng,480i
+NHKWorldJapan.jp,WGPT,WGPT,,FALSE,ct/USOBT,America/New_York,eng,480i
 NHKWorldJapan.jp,WMPB,WMPB,,FALSE,ct/USBAL,America/New_York,eng,480i
 NHKWorldJapan.jp,WMPT,WMPT,,FALSE,ct/USANP,America/New_York,eng,480i
 NHKWorldJapan.jp,WNJB,WNJB,,FALSE,ct/USNBJ,America/New_York,eng,1080i
@@ -28313,7 +28313,7 @@ Parkrazvlecheniy.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 ParkTV.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
 ParkTV.us,SD,SD,,TRUE,s/US-MN,America/New_York,eng,480i
 ParlamentodeAndalucia.es,SD,SD,,TRUE,s/ES-AN,Europe/Madrid,spa,576i
-ParlamentodeNavarra.es,SD,SD,,TRUE,ct/ESPNA,America/Bogota,spa;eus,576i
+ParlamentodeNavarra.es,SD,SD,,TRUE,ct/ESPNA,Europe/Madrid,spa;eus,576i
 ParlamentoTV.aw,SD,SD,,TRUE,c/AW,America/Aruba,nld;pap;eng,576i
 Parlamentsfernsehen1.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 Parlamentsfernsehen2.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
@@ -30435,7 +30435,7 @@ PortuguesaTelevision.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 PorucznikKaburaTV.pl,HD,HD,,TRUE,c/PL,Europe/Warsaw,pol,1080p
 PorvenirTV.hn,SD,SD,,TRUE,c/HN,America/Tegucigalpa,spa,576i
 PosavinaTV.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,bos,576i
-PosdataTV.bo,SD,SD,,TRUE,ct/BOLPB,America/Argentina/Mendoza,spa,480i
+PosdataTV.bo,SD,SD,,TRUE,ct/BOLPB,America/La_Paz,spa,480i
 PositiveTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 PositivTV.us,K26CID,K26CI-D,,FALSE,ct/USCEZ,America/Denver,eng,480i
 PositivTV.us,K28IFD,K28IF-D,,FALSE,ct/USILL,America/Chicago,eng,480i
@@ -30822,7 +30822,7 @@ PTS.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 PTS3.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 PTSNews24.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
 PTSTaigi.tw,SD,SD,,TRUE,c/TW,Asia/Taipei,zho,480i
-PTV.bo,SD,SD,,TRUE,ct/BOLPB,America/Argentina/Mendoza,spa,480i
+PTV.bo,SD,SD,,TRUE,ct/BOLPB,America/La_Paz,spa,480i
 PTV.fi,SD,SD,,TRUE,c/FI,Europe/Helsinki,fin,576i
 PTV.ph,HD,HD,,TRUE,r/ASEAN;c/PH;s/PH-QUE;ct/PHQZT,Asia/Manila,fil;eng,1080p
 PTV.ph,SD,SD,,FALSE,c/PH,Asia/Manila,eng,480i
@@ -38301,7 +38301,7 @@ TeleMoldovaPlus.ro,SD,SD,,TRUE,c/RO;c/MD,Europe/Bucharest,ron,576i
 Telemolise.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 Telemontecarlo.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 teleMonteneve.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
-Telemotril.es,SD,SD,,TRUE,ct/ESGRX,America/Managua,spa,576i
+Telemotril.es,SD,SD,,TRUE,ct/ESGRX,Europe/Madrid,spa,576i
 Telemundo.us,East,East,,TRUE,c/US,America/New_York,spa,480i
 Telemundo.us,EastHD,East HD,,FALSE,c/US,America/New_York,spa,1080p
 Telemundo.us,K09YZD,K09YZ-D,,FALSE,ct/USCRP,America/Chicago,spa,720p
@@ -41394,7 +41394,7 @@ TVCordeiro.br,SD,SD,,TRUE,s/BR-PR,America/Sao_Paulo,por,480i
 TVCorreio.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 TVCortos.us,SD,SD,,TRUE,r/LATAM,America/New_York,spa,480i
 TVCosmos.pe,SD,SD,,TRUE,c/PE,America/Tegucigalpa,spa,480i
-TVCosmos152.pe,SD,SD,,TRUE,ct/PETRU,America/Tegucigalpa,spa,480i
+TVCosmos152.pe,SD,SD,,TRUE,ct/PETRU,America/Lima,spa,480i
 TVCosta.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 TVCostaBrava.es,SD,SD,,TRUE,s/ES-CT,Europe/Madrid,cat,576i
 TVCotuiCanal31.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i

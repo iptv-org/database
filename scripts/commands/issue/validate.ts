@@ -1,4 +1,4 @@
-import { Category, City, Country, Language, Subdivision, Timezone } from '../../models'
+import { Category, City, Country, Feed, Language, Subdivision, Timezone } from '../../models'
 import { createChannelId, createFeedId, createStreamId, parseIssueBody } from '../../core/utils'
 import { Storage } from '@freearhey/storage-js'
 import { data, loadData } from '../../core/db'
@@ -408,11 +408,12 @@ function validateEditFeedRequest(dataSet: DataSet) {
     done()
   }
 
+  let existingFeed: Feed | undefined
   if (channelId && feedId) {
     const streamId = createStreamId(channelId, feedId)
     if (streamId) {
-      const found = data.feedsKeyByStreamId.get(streamId)
-      if (!found) {
+      existingFeed = data.feedsKeyByStreamId.get(streamId)
+      if (!existingFeed) {
         errors.push(
           `There is no feed with the ID "${feedId}" for the channel "${channelId}" in the database`
         )
@@ -448,7 +449,7 @@ function validateEditFeedRequest(dataSet: DataSet) {
     done()
   }
 
-  validateFeedData(dataSet)
+  validateFeedData(dataSet, existingFeed)
 }
 
 function validateAddFeedRequest(dataSet: DataSet) {
@@ -618,7 +619,7 @@ function validateLogoData(dataSet: DataSet) {
   }
 }
 
-function validateFeedData(dataSet: DataSet) {
+function validateFeedData(dataSet: DataSet, existingFeed?: Feed) {
   const channelName = dataSet.getString('channel_name')
   const feedName = dataSet.getString('feed_name')
 
@@ -653,32 +654,49 @@ function validateFeedData(dataSet: DataSet) {
   }
 
   const broadcastAreaCodes = dataSet.getArray('broadcast_area') || []
+  const normalizedBroadcastArea = broadcastAreaCodes.map(code => code.trim()).filter(Boolean)
   if (broadcastAreaCodes.length) {
     errors = errors.concat(dataSet.validate('broadcast_area', ['noCommas', 'noDoubleQuotes']))
-    broadcastAreaCodes
-      .map(code => code.trim())
-      .filter(Boolean)
-      .forEach(rawCode => {
-        const found: Location | undefined = data.locationsKeyByCode.get(rawCode)
-        if (!found) {
-          errors.push(`There is no location with the code "${rawCode}" in the database`)
-        }
-      })
+    normalizedBroadcastArea.forEach(rawCode => {
+      const found: Location | undefined = data.locationsKeyByCode.get(rawCode)
+      if (!found) {
+        errors.push(`There is no location with the code "${rawCode}" in the database`)
+      }
+    })
   }
 
   const timezones = dataSet.getArray('timezones') || []
+  const normalizedTimezones = timezones.map(id => id.trim()).filter(Boolean)
   if (timezones.length) {
     errors = errors.concat(dataSet.validate('timezones', ['noCommas', 'noDoubleQuotes']))
-    timezones
-      .map(id => id.trim())
-      .filter(Boolean)
-      .forEach(id => {
-        const found: Timezone | undefined = data.timezonesKeyById.get(id)
-        if (!found) {
-          errors.push(`There is no timezone with the ID "${id}" in the database`)
-        }
-      })
+    normalizedTimezones.forEach(id => {
+      const found: Timezone | undefined = data.timezonesKeyById.get(id)
+      if (!found) {
+        errors.push(`There is no timezone with the ID "${id}" in the database`)
+      }
+    })
   }
+
+  const effectiveBroadcastArea = dataSet.isDeleted('broadcast_area')
+    ? []
+    : normalizedBroadcastArea.length
+      ? normalizedBroadcastArea
+      : existingFeed?.broadcast_area || []
+  const effectiveTimezones = dataSet.isDeleted('timezones')
+    ? []
+    : normalizedTimezones.length
+      ? normalizedTimezones
+      : existingFeed?.timezones || []
+  Feed.findMismatchedCityTimezones(
+    effectiveBroadcastArea,
+    effectiveTimezones,
+    data.citiesKeyByCode,
+    data.timezonesKeyById
+  ).forEach(id => {
+    errors.push(
+      `The timezone "${id}" does not match the country of broadcast area "${effectiveBroadcastArea.join(';')}"`
+    )
+  })
 
   const languages = dataSet.getArray('languages') || []
   if (languages.length) {

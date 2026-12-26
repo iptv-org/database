@@ -11150,7 +11150,6 @@ DCCouncilHearingRoom120.us,SD,SD,,TRUE,ct/USWAS,America/New_York,eng,480i
 DCCouncilHearingRoom123.us,SD,SD,,TRUE,ct/USWAS,America/New_York,eng,480i
 DCCouncilHearingRoom412.us,SD,SD,,TRUE,ct/USWAS,America/New_York,eng,480i
 DCHTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
-DCN.us,SD,SD,,TRUE,ct/USWAS,America/New_York,eng,480i
 dctptv.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 DCTV.lr,SD,SD,,TRUE,c/LR,Africa/Monrovia,eng,576i
 DCTVEducationalAccessChannel9.us,SD,SD,,TRUE,ct/USDQT,America/New_York,eng,480i
@@ -11900,7 +11899,7 @@ DisneyXDLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 DisneyXDLatinAmerica.us,MexicoHD,Mexico HD,,FALSE,c/MX,America/Mexico_City,spa,1080i
 DisneyXDLatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/VE;r/CENAMER;r/CARIB;c/DO;c/AR;c/CL;c/BO;c/PE;c/EC;c/PY;c/UY,America/New_York,spa,480i
 DisneyXDLatinAmerica.us,PanregionalHD,Panregional HD,,FALSE,c/CO;c/VE;r/CENAMER;r/CARIB;c/DO;c/AR;c/CL;c/BO;c/PE;c/EC;c/PY;c/UY,America/New_York,spa,1080i
-DistrictofColumbiaNetwork.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+DistrictofColumbiaNetwork.us,SD,SD,,TRUE,ct/USWAS,America/New_York,eng,480i
 DistritoComedia.mx,SD,SD,,TRUE,r/HISPAM,America/Mexico_City,spa;eng,480i
 DistritoTV.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 DitisHelmond.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
@@ -12763,7 +12762,6 @@ ElSegundoMedia.us,SD,SD,,TRUE,ct/USELS,America/Los_Angeles,eng,480i
 ElSeis6.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,576i
 ElSeisTV.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 ElSelloTVMadariaga.ar,SD,SD,,TRUE,ct/ARGMA,America/Argentina/Buenos_Aires,spa,576i
-ElSembradorNuevaEvangelizacionESNE.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 ElshaddaiTelevisionNetwork.uk,SD,SD,,TRUE,c/UK,Europe/London,amh,576i
 ElShaddaiTVKenya.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
 ElsharqTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,ara,576i
@@ -13722,8 +13720,6 @@ FamilienfraBryggen.se,DK,DK,,TRUE,c/DK,Europe/Copenhagen,eng;dan,720p
 Family7.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 FamilyChannel.ca,East,East,,TRUE,c/CA,America/Toronto,eng,480i
 FamilyChannel.ca,West,West,,FALSE,c/CA,America/Vancouver,eng,480i
-FamilyEntertainmentTV.us,KMJDLD,KMJD-LD,,FALSE,ct/USFCA,America/Denver,eng,480i
-FamilyEntertainmentTV.us,SD,SD,,TRUE,c/US,America/Indiana/Indianapolis,eng,480i
 FamilyGekijyo.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 FamilyJam.ru,HD,HD,,TRUE,c/RU,Europe/Moscow,rus,1080i
 FamilyJr.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
@@ -13971,6 +13967,7 @@ FeTV.ao,SD,SD,,TRUE,c/AO,Africa/Luanda,por,1080i
 FETV.pa,SD,SD,,TRUE,c/PA,America/Panama,spa,480i
 FeTV.py,SD,SD,,TRUE,c/PY,America/Asuncion,spa,576i
 FETV.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+FETV.us,KMJDLD,KMJD-LD,,FALSE,ct/USFCA,America/Denver,eng,480i
 FETV.us,SD,SD,,TRUE,c/US,America/Indiana/Indianapolis,eng,480i
 FEVATV.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 FeViviente.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
@@ -19401,7 +19398,6 @@ JewelryTV.us,WWJX,WWJX,,FALSE,ct/USJAN,America/Chicago,eng,480i
 JewelryTV2.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 JewelryTVExtra.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 JewishLifeTelevision.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-JewishLifeTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 JFVTV.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,480i
 JhanjarMusic.ca,SD,SD,,TRUE,c/CA;c/IN,America/Toronto,hin,480i
 JhankarTV.ca,SD,SD,,TRUE,c/CA;c/BD,America/Toronto,ben,480i
@@ -42810,8 +42806,6 @@ Ukraine2.ua,SD,SD,,TRUE,c/EE;c/LT;c/UA,Europe/Kyiv,por,576i
 UkraineWorldNews.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 UkrLive.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr,576i
 UlaffTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
-ULFN.us,WASALD,WASA-LD,,FALSE,ct/USPJV,America/New_York,eng,720p
-ULFN.us,WKOBLD,WKOB-LD,,TRUE,ct/USNYC,America/New_York,eng,720p
 UlibkaRebyonka.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 UlkeTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 ULosLagosTV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
@@ -43036,6 +43030,8 @@ UniversalCrime.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 UniversalKids.us,East,East,,TRUE,c/US,America/New_York,eng,480i
 UniversalKids.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 UniversalLivingFaithNetwork.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+UniversalLivingFaithNetwork.us,WASALD,WASA-LD,,FALSE,ct/USPJV,America/New_York,eng,720p
+UniversalLivingFaithNetwork.us,WKOBLD,WKOB-LD,,FALSE,ct/USNYC,America/New_York,eng,720p
 UniversalPremiere.us,East,East,,TRUE,c/US,America/New_York,eng,480i
 UniversalPremiere.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 UniversalReality.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i

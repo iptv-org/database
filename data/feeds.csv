@@ -2263,7 +2263,7 @@ AmericanClassics.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 AmericanCountryNetwork.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 AmericanCrimeChannel.pl,Poland,Poland,,TRUE,c/PL,Europe/Warsaw,eng,720p
 AmericanGladiators.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-AmericanHeroesChannel.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+AmericanHeroesChannel.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 AmericanHeroesChannel.us,SD,SD,,TRUE,c/CA;c/US,America/New_York,eng,480i
 AmericanHorrors.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 AmericanHorrorsClassic.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -8735,8 +8735,8 @@ CineRomancebyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 CineRomantico.us,SD,SD,,TRUE,c/US,America/Santiago,eng,480i
 CineSciFibyPlutoTV.de,FR,FR,,TRUE,c/FR,Europe/Paris,fra,720p
 CineSeries.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-CineSony.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
-CineSony.us,SD,SD,,TRUE,c/US,America/Santiago,spa;eng,480i
+CineSony.us,HD,HD,,FALSE,c/US,America/New_York,spa;eng,1080i
+CineSony.us,SD,SD,,TRUE,c/US,America/New_York,spa;eng,480i
 CineStar1Bulgaria.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 CineStarActionBulgaria.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
 CineStarTV1.hr,SD,SD,,TRUE,c/HR,Europe/Berlin,hrv,576i
@@ -9187,7 +9187,7 @@ CNLSiberia.ru,SD,SD,,TRUE,s/RU-ALT;s/RU-IRK;s/RU-KEM;s/RU-KYA;s/RU-NVS;s/RU-OMS;
 CNMNoticias.ar,HD,HD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,720p
 CNMTV.mv,SD,SD,,TRUE,c/MV,Indian/Maldives,div,576i
 CNMTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
-CNN.us,HD,HD,,FALSE,c/US,America/New_York,eng,576i
+CNN.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,576i
 CNN.us,SD,SD,,TRUE,c/US;c/CA,America/New_York,eng,480i
 CNN2.us,SD,SD,,TRUE,r/AMER,America/New_York,eng;spa,576i
 CNNAirport.us,SD,SD,,TRUE,r/NORAM,America/New_York,eng;spa;por,480i
@@ -11701,9 +11701,9 @@ DiscoveryChannelSoutheastAsia.sg,SouthKorea,South Korea,,FALSE,c/KR,Asia/Singapo
 DiscoveryChannelSoutheastAsia.sg,Taiwan,Taiwan,,FALSE,c/TW,Asia/Singapore,eng;cmn,480i
 DiscoveryCivilization.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 DiscoveryCivilizationLatinAmerica.us,SD,SD,,TRUE,r/HISPAM,America/New_York,spa,480i
-DiscoveryenEspanol.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+DiscoveryenEspanol.us,HD,HD,,FALSE,c/US,America/New_York,spa,1080i
 DiscoveryenEspanol.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
-DiscoveryFamilia.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+DiscoveryFamilia.us,HD,HD,,FALSE,c/US,America/New_York,spa,1080i
 DiscoveryFamilia.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 DiscoveryFamily.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 DiscoveryFamily.us,SD,SD,,TRUE,c/US,America/New_York,eng,480p
@@ -11748,7 +11748,6 @@ DiscoveryPlusExtra7.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 DiscoveryPlusExtra8.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 DiscoveryScience.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 DiscoveryScience.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng;hin,576i
-DiscoveryScience.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 DiscoveryScience.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 DiscoveryScienceEurope.uk,Bulgary,Bulgary,,FALSE,c/BG,Europe/Sofia,bul,576i
 DiscoveryScienceEurope.uk,CzechRepublic,Czech Republic,,FALSE,c/CZ;c/SK,Europe/Amsterdam,ces,576i
@@ -17399,7 +17398,7 @@ HLKQDTV.kr,SD,SD,,TRUE,s/KR-43,Asia/Seoul,kor,480i
 HLKRDTV.kr,SD,SD,,TRUE,s/KR-42,Asia/Seoul,kor,480i
 HLKSDTV.kr,SD,SD,,TRUE,s/KR-49,Asia/Seoul,kor,480i
 HLKUDTV.kr,SD,SD,,TRUE,ct/KRPUS,Asia/Seoul,kor,480i
-HLN.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+HLN.us,HD,HD,,FALSE,c/CA;c/US,America/New_York,eng,1080i
 HLN.us,SD,SD,,TRUE,c/US;c/CA,America/New_York,eng;spa,480i
 HLNLive.be,SD,SD,,TRUE,c/BE,Europe/Brussels,nld,576i
 Hlohovskatelevizia.sk,SD,SD,,TRUE,c/SK,Europe/Bratislava,slk,576i
@@ -17441,7 +17440,7 @@ HodHodArabicTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,ara,576i
 HodHodFarsiTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,576i
 HofstreekTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 HogansHeroes.us,SD,SD,,TRUE,c/US,America/Los_Angeles,eng,720p
-HogarHGTV.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
+HogarHGTV.us,HD,HD,,FALSE,c/US,America/New_York,spa,1080i
 HogarHGTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,480i
 HogarShoppingClub.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 HogarTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i

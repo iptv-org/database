@@ -1,5 +1,11 @@
 import { Category, City, Country, Feed, Language, Subdivision, Timezone } from '../../models'
-import { createChannelId, createFeedId, createStreamId, parseIssueBody } from '../../core/utils'
+import {
+  createChannelId,
+  createFeedId,
+  createStreamId,
+  parseIssueBody,
+  parseLocaleString
+} from '../../core/utils'
 import { Storage } from '@freearhey/storage-js'
 import { data, loadData } from '../../core/db'
 import { DataSet } from '../../core/dataSet'
@@ -560,6 +566,7 @@ function validateAddChannelRequest(dataSet: DataSet) {
   validateChannelData(dataSet)
   validateFeedData(dataSet)
   validateLogoData(dataSet)
+  validateLocalizedNames(dataSet)
 }
 
 function validateEditChannelRequest(dataSet: DataSet) {
@@ -804,6 +811,30 @@ function validateChannelData(dataSet: DataSet) {
   const website = dataSet.getString('website')
   if (website) {
     errors = errors.concat(dataSet.validate('website', ['validUrl']))
+  }
+}
+
+function validateLocalizedNames(dataSet: DataSet) {
+  if (dataSet.has('localized_names')) {
+    errors = errors.concat(dataSet.validate('localized_names', ['noCommas', 'noDoubleQuotes']))
+
+    const localizedNames = dataSet.getArray('localized_names') || []
+
+    localizedNames
+      .map(item => item.trim())
+      .filter(Boolean)
+      .forEach(item => {
+        const parsed = parseLocaleString(item)
+        if (!parsed) {
+          errors.push(`Localized name "${item}" must be in the format "locale[name]"`)
+          return
+        }
+
+        const locale = data.localesKeyByCode.get(parsed.locale)
+        if (!locale) {
+          errors.push(`There is no locale with the code "${parsed.locale}" in the database`)
+        }
+      })
   }
 }
 

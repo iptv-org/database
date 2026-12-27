@@ -185,7 +185,7 @@ export async function probeImage(url: string): Promise<ImageProbeResult> {
       format: 'JPEG'
     }
   } else {
-    const imageInfo = await probe(url).catch(() => { })
+    const imageInfo = await probe(url).catch(() => {})
 
     if (imageInfo) {
       width = Math.round(imageInfo.width)
@@ -298,4 +298,20 @@ export function findDuplicatesBy<Type>(
   })
 
   return duplicates
+}
+
+export function parseLocaleString(value: string) {
+  const regex = /^([a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*)\[([^,"]+)\]$/
+
+  const match = value.trim().match(regex)
+  if (!match) return null
+
+  const [, locale, rawName] = match
+  const name = rawName.trim()
+  if (!name) return null
+
+  return {
+    locale,
+    name
+  }
 }

@@ -138,19 +138,16 @@ export class Channel extends sdk.Models.Channel implements Validator {
   }
 
   getSchema() {
+    const ENGLISH_ONLY = /^(?!.*[,"\r\n])[a-z0-9 \p{P}\p{S}\p{No}]+$/iu
+    const NO_DOUBLE_SPACES = /^(?!.* {2})/
+
     return (schema ??= Joi.object({
       id: Joi.string()
         .regex(/^[A-Za-z0-9]+\.[a-z]{2}$/)
         .required(),
-      name: Joi.string()
-        .regex(/^[a-z0-9-!:&.+'/»#%°$@?|¡–\s_—]+$/i)
-        .regex(/^((?!\s-\s).)*$/)
-        .regex(/^(?!.* {2})/)
-        .required(),
+      name: Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).required(),
       alt_names: Joi.array().items(
-        Joi.string()
-          .regex(/^[^",]+$/)
-          .invalid(Joi.ref('name'))
+        Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).invalid(Joi.ref('name'))
       ),
       network: Joi.string()
         .regex(/^[^",]+$/)

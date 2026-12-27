@@ -4,7 +4,11 @@ import { describe, it, expect, afterAll, beforeAll, vi } from 'vitest'
 import { createServer } from 'node:http'
 import { checkAll } from '../../../scripts/commands/db/check_logos.ts'
 
-const REMOTE_IMAGE = 'https://i.imgur.com/7oNe8xj.png'
+// Minimal valid 1x1 transparent PNG (67 bytes)
+const VALID_PNG = Buffer.from(
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACklEQVR4nGMAAQAABQABDQottAAAAABJRU5ErkJggg==',
+  'base64'
+)
 
 let server: ReturnType<typeof createServer>
 let baseUrl: string
@@ -15,7 +19,13 @@ beforeAll(async () => {
   server = createServer((req, res) => {
     const path = req.url
 
-    if (path === '/not-found') {
+    if (path === '/valid.png') {
+      res.writeHead(200, {
+        'Content-Type': 'image/png',
+        'Content-Length': VALID_PNG.length
+      })
+      res.end(VALID_PNG)
+    } else if (path === '/not-found') {
       res.writeHead(404)
       res.end('Not Found')
     } else if (path === '/forbidden') {
@@ -50,9 +60,9 @@ function makeRows(paths: string[]) {
 }
 
 describe('check_logos', () => {
-  it('marks a valid remote image URL as alive', async () => {
-    const rows = [{ channel: 'test', url: REMOTE_IMAGE }]
-    const dead = await checkAll(rows, 2, 10000, 0, '')
+  it('marks a valid image URL as alive', async () => {
+    const rows = makeRows(['/valid.png'])
+    const dead = await checkAll(rows, 2, 5000, 0, '')
     expect(dead).toHaveLength(0)
   })
 
@@ -85,11 +95,8 @@ describe('check_logos', () => {
   })
 
   it('handles a mix of alive and dead URLs', async () => {
-    const rows = [
-      { channel: 'alive', url: REMOTE_IMAGE },
-      ...makeRows(['/not-found', '/forbidden', '/server-error'])
-    ]
-    const dead = await checkAll(rows, 3, 10000, 0, '')
+    const rows = makeRows(['/valid.png', '/not-found', '/forbidden', '/server-error'])
+    const dead = await checkAll(rows, 3, 5000, 0, '')
     expect(dead).toHaveLength(3)
     const reasons = dead.map(d => d._reason).sort()
     expect(reasons).toEqual(['HTTP 403', 'HTTP 404', 'HTTP 500'])

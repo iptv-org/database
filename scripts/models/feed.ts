@@ -90,32 +90,41 @@ export class Feed extends sdk.Models.Feed implements Validator {
     citiesKeyByCode: Dictionary<City>,
     subdivisionsKeyByCode: Dictionary<Subdivision>,
     timezonesKeyById: Dictionary<Timezone>,
-    channelCountry?: string
+    channelCountry?: string,
+    countriesKeyByCode?: Dictionary<Country>
   ): string[] {
     if (!broadcastArea.length || !timezones.length) return []
     if (
       !broadcastArea.every(
-        (areaCode: string) => areaCode.startsWith('ct/') || areaCode.startsWith('s/')
+        (areaCode: string) =>
+          areaCode.startsWith('ct/') ||
+          areaCode.startsWith('s/') ||
+          (Boolean(countriesKeyByCode) && areaCode.startsWith('c/'))
       )
     )
       return []
 
     const allowedCountries = new Set<string>()
-    let hasSubdivision = false
+    let allowChannelCountry = false
     for (const areaCode of broadcastArea) {
       if (areaCode.startsWith('ct/')) {
         const city = citiesKeyByCode.get(areaCode.slice(3))
         if (!city) return []
         allowedCountries.add(city.country)
       } else if (areaCode.startsWith('s/')) {
-        hasSubdivision = true
+        allowChannelCountry = true
         const subdivision = subdivisionsKeyByCode.get(areaCode.slice(2))
         if (!subdivision) return []
         allowedCountries.add(subdivision.country)
+      } else if (countriesKeyByCode && areaCode.startsWith('c/')) {
+        allowChannelCountry = true
+        const countryCode = areaCode.slice(2)
+        if (!countriesKeyByCode.has(countryCode)) return []
+        allowedCountries.add(countryCode)
       }
     }
 
-    if (hasSubdivision && channelCountry) {
+    if (allowChannelCountry && channelCountry) {
       allowedCountries.add(channelCountry)
     }
 

@@ -687,11 +687,17 @@ function validateFeedData(dataSet: DataSet, existingFeed?: Feed) {
     : normalizedTimezones.length
       ? normalizedTimezones
       : existingFeed?.timezones || []
-  Feed.findMismatchedCityTimezones(
+  const channelId = dataSet.getString('channel_id')?.trim() || existingFeed?.channel
+  const channelCountry =
+    dataSet.getString('country')?.trim() ||
+    (channelId ? data.channelsKeyById.get(channelId)?.country : undefined)
+  Feed.findMismatchedAreaTimezones(
     effectiveBroadcastArea,
     effectiveTimezones,
     data.citiesKeyByCode,
-    data.timezonesKeyById
+    data.subdivisionsKeyByCode,
+    data.timezonesKeyById,
+    channelCountry
   ).forEach(id => {
     errors.push(
       `The timezone "${id}" does not match the country of broadcast area "${effectiveBroadcastArea.join(';')}"`

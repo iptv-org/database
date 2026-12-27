@@ -440,6 +440,41 @@ describe('issue:validate', () => {
     const stdout = execSync(cmd, { encoding: 'utf8' })
     if (process.env.DEBUG === 'true') console.log(stdout)
   })
+
+  it('rejects feeds:add request when subdivision broadcast area country mismatches timezone', () => {
+    const body =
+      '### Channel ID\n\n24HorasCanarias.es\n\n### Feed Name\n\nCanillo\n\n### Main Feed\n\nFALSE\n\n### Broadcast Area\n\ns/AD-02\n\n### Timezones\n\nAfrica/Abidjan\n\n### Languages\n\neng\n\n### Format\n\n1080i'
+    const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,feeds:add"`
+
+    try {
+      const stdout = execSync(cmd, { encoding: 'utf8' })
+      if (process.env.DEBUG === 'true') console.log(stdout)
+      expect.unreachable('expected issue:validate to reject mismatched subdivision timezone')
+    } catch (error) {
+      if (process.env.DEBUG === 'true') console.log(error)
+      expect(content('tests/__data__/output/logs/errors.txt')).toContain(
+        'The timezone "Africa/Abidjan" does not match the country of broadcast area "s/AD-02"'
+      )
+    }
+  })
+
+  it('accepts feeds:add request when subdivision broadcast area country matches timezone', () => {
+    const body =
+      '### Channel ID\n\n24HorasCanarias.es\n\n### Feed Name\n\nCanillo\n\n### Main Feed\n\nFALSE\n\n### Broadcast Area\n\ns/AD-02\n\n### Timezones\n\nEurope/Andorra\n\n### Languages\n\neng\n\n### Format\n\n1080i'
+    const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,feeds:add"`
+
+    const stdout = execSync(cmd, { encoding: 'utf8' })
+    if (process.env.DEBUG === 'true') console.log(stdout)
+  })
+
+  it('accepts feeds:add request when subdivision broadcast area timezone matches channel country', () => {
+    const body =
+      '### Channel ID\n\nTochkaRF.ru\n\n### Feed Name\n\nAbkhazia\n\n### Main Feed\n\nFALSE\n\n### Broadcast Area\n\ns/GE-AB\n\n### Timezones\n\nEurope/Moscow\n\n### Languages\n\neng\n\n### Format\n\n1080i'
+    const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,feeds:add"`
+
+    const stdout = execSync(cmd, { encoding: 'utf8' })
+    if (process.env.DEBUG === 'true') console.log(stdout)
+  })
 })
 
 function content(filepath: string) {

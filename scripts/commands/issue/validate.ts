@@ -759,7 +759,9 @@ function validateChannelData(dataSet: DataSet) {
   }
 
   if (dataSet.has('alt_names')) {
-    errors = errors.concat(dataSet.validate('alt_names', ['noCommas', 'noDoubleQuotes']))
+    errors = errors.concat(
+      dataSet.validate('alt_names', ['noCommas', 'noDoubleQuotes', 'onlyLatinLetters'])
+    )
 
     const altNames = dataSet.getArray('alt_names') || []
     altNames.forEach(altName => {
@@ -770,11 +772,15 @@ function validateChannelData(dataSet: DataSet) {
   }
 
   if (dataSet.has('network')) {
-    errors = errors.concat(dataSet.validate('network', ['noCommas', 'noDoubleQuotes']))
+    errors = errors.concat(
+      dataSet.validate('network', ['noCommas', 'noDoubleQuotes', 'onlyLatinLetters'])
+    )
   }
 
   if (dataSet.has('owners')) {
-    errors = errors.concat(dataSet.validate('owners', ['noCommas', 'noDoubleQuotes']))
+    errors = errors.concat(
+      dataSet.validate('owners', ['noCommas', 'noDoubleQuotes', 'onlyLatinLetters'])
+    )
   }
 
   const countryCode = dataSet.getString('country') || ''

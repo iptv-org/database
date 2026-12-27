@@ -149,10 +149,8 @@ export class Channel extends sdk.Models.Channel implements Validator {
       alt_names: Joi.array().items(
         Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).invalid(Joi.ref('...name'))
       ),
-      network: Joi.string()
-        .regex(/^[^",]+$/)
-        .allow(null),
-      owners: Joi.array().items(Joi.string().regex(/^[^",]+$/)),
+      network: Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).allow(null),
+      owners: Joi.array().items(Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES)),
       country: Joi.string()
         .regex(/^[A-Z]{2}$/)
         .required(),

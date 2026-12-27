@@ -38,14 +38,14 @@ body:
     id: network
     attributes:
       label: Network (optional)
-      description: Network of which this channel is a part. May contain any characters except `,` and `"`
+      description: Network in English of which this channel is a part. May contain any characters except `,` and `"`
       placeholder: 'Anhui'
 
   - type: input
     id: owners
     attributes:
       label: Owners (optional)
-      description: List of channel owners separated by `;`. May contain any characters except `,` and `"`
+      description: List of channel owners in English separated by `;`. May contain any characters except `,` and `"`
       placeholder: 'China Central Television'
 
   - type: input

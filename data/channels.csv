@@ -11795,7 +11795,7 @@ HowToUsePlutoTV.de,How To Use Pluto TV,,Pluto TV,Pluto TV Europe GmbH;Paramount 
 HOY76.hk,HOY 76,,,i-CABLE HOY Limited,HK,business,FALSE,2026-05-11,,,https://hoy.tv/live?channel_no=76
 HOY77.hk,HOY 77,,,i-Cable Communications,HK,general,FALSE,2026-05-11,,,https://hoy.tv/
 HOY78.hk,HOY 78,,,i-Cable Communications,HK,news,FALSE,2026-05-11,,,https://hoy.tv/live?channel_no=78
-HOYInfotainment.hk,HOY Infotainment,HOY 資訊台,HOY TV,i-Cable Communications,HK,,FALSE,2022-11-21,2026-05-11,HOY78.hk,https://hoy.tv/live?channel_no=78
+HOYInfotainment.hk,HOY Infotainment,HOY 資訊台,HOY TV,i-Cable Communications,HK,news,FALSE,2022-11-21,2026-05-11,HOY78.hk,https://hoy.tv/live?channel_no=78
 HOYInternationalBusinessChannel.hk,HOY International Business Channel,HOY IBC;HOY 國際財經台,,i-CABLE HOY Limited,HK,business,FALSE,2023-11-01,2026-05-11,HOY76.hk,
 Hoynet.pe,Hoynet,,,,PE,,FALSE,,,,
 HOYPERUTV.pe,HOYPERU TV,HOYPERÚ TV,,,PE,general,FALSE,,,,
@@ -12046,7 +12046,7 @@ iCABLEHD603.hk,i-CABLE HD 603,有线高清603台,,Hong Kong Cable Television Ltd
 iCABLEHorseRacing1.hk,i-CABLE Horse Racing 1,有线赛马1台,,Hong Kong Cable Television Ltd,HK,sports,FALSE,,,,http://epg.i-cable.com/ci/channel/epg/668/
 iCABLEHorseRacing2.hk,i-CABLE Horse Racing 2,有线赛马2台,,Hong Kong Cable Television Ltd,HK,sports,FALSE,,,,http://epg.i-cable.com/ci/channel/epg/669/
 iCABLELiveNewsChannel.hk,i-CABLE Live News Channel,有线直播新闻台,,Hong Kong Cable Television Ltd,HK,news,FALSE,2005-04-07,,,http://cablenews.i-cable.com/
-iCABLENewsChannel.hk,i-CABLE News Channel,有線新聞台,,Hong Kong Cable Television Ltd,HK,news,FALSE,1993-10-31,2023-06-01,,http://cablenews.i-cable.com/
+iCABLENewsChannel.hk,i-CABLE News Channel,有線新聞台,,Hong Kong Cable Television Ltd,HK,news,FALSE,1993-10-31,2023-06-01,HOYInfotainment.hk,http://cablenews.i-cable.com/
 iCABLENo1Channel.hk,i-CABLE No.1 Channel,有線第1台,,Hong Kong Cable Television Ltd,HK,,FALSE,2007-06-13,2019-12-03,,
 iCABLESportsChannel.hk,i-CABLE Sports Channel,有線體育台,,Hong Kong Cable Television Ltd,HK,sports,FALSE,1993-10-31,,,http://sports.i-cable.com/
 iCABLESportsPlus1.hk,i-CABLE Sports Plus 1,,,Hong Kong Cable Television Ltd,HK,sports,FALSE,2019-12-03,,,http://epg.i-cable.com/ci/channel/epg/662/

@@ -84,7 +84,8 @@ describe('db:validate', () => {
  2     "0TV.dk@SD" has the wrong broadcast_area "c/BE"
  2     "0TV.dk@SD" has the wrong timezones "Europe/Copenhagen"
  5     24B.do@MiddleEast: "name" with value "Middle  East" fails to match the required pattern: /^(?!.* {2})/
- 7     "10Channel.do@HD" has timezones "Africa/Accra" that do not match its broadcast_area "ct/ADCAN"`)
+ 7     "10Channel.do@HD" has timezones "Africa/Accra" that do not match its broadcast_area "ct/ADCAN"
+ 8     "10Channel.do@Subdivision" has timezones "Africa/Accra" that do not match its broadcast_area "s/AD-07"`)
       expect((error as ExecError).stdout).toContain(`logos.csv
  2     i.imgur.com/rNffU8H.jpeg: "format" must be one of [SVG, PNG, JPEG, GIF, WebP, AVIF, APNG, null]
  2     i.imgur.com/rNffU8H.jpeg: "url" must be a valid uri with a scheme matching the https pattern
@@ -101,7 +102,7 @@ describe('db:validate', () => {
  3     "AD-02" has an invalid parent "AD-05"`)
       expect((error as ExecError).stdout).toContain(`timezones.csv
  2     "Africa/Accra" has the wrong countries "GH"`)
-      expect((error as ExecError).stdout).toContain('23 error(s)')
+      expect((error as ExecError).stdout).toContain('24 error(s)')
     }
   })
 

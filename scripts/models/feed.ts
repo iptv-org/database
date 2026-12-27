@@ -84,20 +84,48 @@ export class Feed extends sdk.Models.Feed implements Validator {
     return channelsKeyById.has(this.channel)
   }
 
-  static findMismatchedCityTimezones(
+  static findMismatchedAreaTimezones(
     broadcastArea: string[],
     timezones: string[],
     citiesKeyByCode: Dictionary<City>,
-    timezonesKeyById: Dictionary<Timezone>
+    subdivisionsKeyByCode: Dictionary<Subdivision>,
+    timezonesKeyById: Dictionary<Timezone>,
+    channelCountry?: string,
+    countriesKeyByCode?: Dictionary<Country>
   ): string[] {
     if (!broadcastArea.length || !timezones.length) return []
-    if (!broadcastArea.every((areaCode: string) => areaCode.startsWith('ct/'))) return []
+    if (
+      !broadcastArea.every(
+        (areaCode: string) =>
+          areaCode.startsWith('ct/') ||
+          areaCode.startsWith('s/') ||
+          (Boolean(countriesKeyByCode) && areaCode.startsWith('c/'))
+      )
+    )
+      return []
 
     const allowedCountries = new Set<string>()
+    let allowChannelCountry = false
     for (const areaCode of broadcastArea) {
-      const city = citiesKeyByCode.get(areaCode.slice(3))
-      if (!city) return []
-      allowedCountries.add(city.country)
+      if (areaCode.startsWith('ct/')) {
+        const city = citiesKeyByCode.get(areaCode.slice(3))
+        if (!city) return []
+        allowedCountries.add(city.country)
+      } else if (areaCode.startsWith('s/')) {
+        allowChannelCountry = true
+        const subdivision = subdivisionsKeyByCode.get(areaCode.slice(2))
+        if (!subdivision) return []
+        allowedCountries.add(subdivision.country)
+      } else if (countriesKeyByCode && areaCode.startsWith('c/')) {
+        allowChannelCountry = true
+        const countryCode = areaCode.slice(2)
+        if (!countriesKeyByCode.has(countryCode)) return []
+        allowedCountries.add(countryCode)
+      }
+    }
+
+    if (allowChannelCountry && channelCountry) {
+      allowedCountries.add(channelCountry)
     }
 
     return timezones.filter((id: string) => {
@@ -150,7 +178,7 @@ export class Feed extends sdk.Models.Feed implements Validator {
         .required(),
       name: Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).required(),
       alt_names: Joi.array().items(
-        Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).invalid(Joi.ref('name'))
+        Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).invalid(Joi.ref('...name'))
       ),
       is_main: Joi.boolean().strict().required(),
       broadcast_area: Joi.array().items(
@@ -246,16 +274,19 @@ export class Feed extends sdk.Models.Feed implements Validator {
       })
     }
 
-    const mismatchedCityTimezones = Feed.findMismatchedCityTimezones(
+    const channel = channelsKeyById.get(this.channel)
+    const mismatchedAreaTimezones = Feed.findMismatchedAreaTimezones(
       this.broadcast_area,
       this.timezones,
       citiesKeyByCode,
-      timezonesKeyById
+      subdivisionsKeyByCode,
+      timezonesKeyById,
+      channel?.country
     )
-    if (mismatchedCityTimezones.length) {
+    if (mismatchedAreaTimezones.length) {
       errors.add({
         line: this.line,
-        message: `"${this.getStreamId()}" has timezones "${mismatchedCityTimezones.join(
+        message: `"${this.getStreamId()}" has timezones "${mismatchedAreaTimezones.join(
           ';'
         )}" that do not match its broadcast_area "${this.broadcast_area.join(';')}"`
       })

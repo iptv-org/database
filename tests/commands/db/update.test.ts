@@ -18,6 +18,10 @@ describe('db:update', () => {
     const stdout = execSync(cmd, { encoding: 'utf8' })
     if (process.env.DEBUG === 'true') console.log(cmd, stdout)
 
+    expect(content('tests/__data__/output/logs/update.log')).toBe(
+      content('tests/__data__/expected/db/update/update.log')
+    )
+
     const dataFiles = glob.sync('tests/__data__/expected/db/update/data/*.csv').map(filepath => {
       const fileUrl = pathToFileURL(filepath).toString()
       const pathToRemove = pathToFileURL('tests/__data__/expected/db/update/data/').toString()
@@ -45,10 +49,6 @@ describe('db:update', () => {
         content(`tests/__data__/expected/db/update/locales/${filepath}`)
       )
     })
-
-    expect(content('tests/__data__/output/logs/update.log')).toBe(
-      content('tests/__data__/expected/db/update/update.log')
-    )
   })
 })
 

@@ -181,7 +181,7 @@ export class Feed extends sdk.Models.Feed implements Validator {
       alt_names: Joi.array().items(
         Joi.string()
           .regex(/^[^",]+$/)
-          .invalid(Joi.ref('name'))
+          .invalid(Joi.ref('...name'))
       ),
       is_main: Joi.boolean().strict().required(),
       broadcast_area: Joi.array().items(

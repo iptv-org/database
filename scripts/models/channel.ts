@@ -150,7 +150,7 @@ export class Channel extends sdk.Models.Channel implements Validator {
       alt_names: Joi.array().items(
         Joi.string()
           .regex(/^[^",]+$/)
-          .invalid(Joi.ref('name'))
+          .invalid(Joi.ref('...name'))
       ),
       network: Joi.string()
         .regex(/^[^",]+$/)

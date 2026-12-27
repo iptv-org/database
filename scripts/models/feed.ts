@@ -166,6 +166,9 @@ export class Feed extends sdk.Models.Feed implements Validator {
   }
 
   getSchema() {
+    const ENGLISH_ONLY = /^(?!.*[,"\r\n])[a-z0-9 \p{P}\p{S}\p{No}]+$/iu
+    const NO_DOUBLE_SPACES = /^(?!.* {2})/
+
     return (schema ??= Joi.object({
       channel: Joi.string()
         .regex(/^[A-Za-z0-9]+\.[a-z]{2}$/)
@@ -173,15 +176,9 @@ export class Feed extends sdk.Models.Feed implements Validator {
       id: Joi.string()
         .regex(/^[A-Za-z0-9]+$/)
         .required(),
-      name: Joi.string()
-        .regex(/^[a-z0-9-!:&.+'/»#%°$@?|¡–\s_—]+$/i)
-        .regex(/^((?!\s-\s).)*$/)
-        .regex(/^(?!.* {2})/)
-        .required(),
+      name: Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).required(),
       alt_names: Joi.array().items(
-        Joi.string()
-          .regex(/^[^",]+$/)
-          .invalid(Joi.ref('...name'))
+        Joi.string().regex(ENGLISH_ONLY).regex(NO_DOUBLE_SPACES).invalid(Joi.ref('...name'))
       ),
       is_main: Joi.boolean().strict().required(),
       broadcast_area: Joi.array().items(

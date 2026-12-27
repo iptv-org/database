@@ -13,7 +13,7 @@ body:
     id: name
     attributes:
       label: Channel Name
-      description: "Official channel name in English or call sign. May include: `a-z`, `0-9`, `space`, `-`, `!`, `:`, `&`, `.`, `+`, `'`, `/`, `»`, `#`, `%`, `°`, `$`, `@`, `?`, `|`, `¡`"
+      description: 'Official channel name in English. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
       placeholder: 'Anhui TV'
     validations:
       required: true
@@ -22,8 +22,17 @@ body:
     id: alt_names
     attributes:
       label: Alternative Names (optional)
-      description: List of alternative channel names separated by `;`. May contain any characters except `,` and `"`
-      placeholder: '安徽卫视'
+      description: 'List of alternative channel names in English separated by `;`. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
+      placeholder: 'AHTV;ATV'
+
+  - type: input
+    id: localized_names
+    attributes:
+      label: Localized Names (optional)
+      description: 'List of translated channel names separated by `;` in the format `locale[name]`. Full list of supported locales could be found in [data/locales.csv](https://github.com/iptv-org/database/blob/master/data/locales.csv)'
+      placeholder: 'zh-Hans[安徽卫视];ko[안후이 위성 텔레비전]'
+    validations:
+      required: false
 
   - type: input
     id: network
@@ -43,7 +52,7 @@ body:
     id: country
     attributes:
       label: Country
-      description: Country code from which the channel is transmitted. A list of all supported countries and their codes can be found in [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv) 
+      description: Country code from which the channel is transmitted. A list of all supported countries and their codes can be found in [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv)
       placeholder: 'CN'
     validations:
       required: true
@@ -70,14 +79,14 @@ body:
     id: launched
     attributes:
       label: Launched (optional)
-      description: Launch date of the channel (`YYYY-MM-DD`)   
+      description: Launch date of the channel (`YYYY-MM-DD`)
       placeholder: '2016-07-28'
 
   - type: input
     id: closed
     attributes:
       label: Closed (optional)
-      description: Date on which the channel closed (`YYYY-MM-DD`)   
+      description: Date on which the channel closed (`YYYY-MM-DD`)
       placeholder: '2020-05-31'
 
   - type: input
@@ -104,7 +113,7 @@ body:
     id: feed_name
     attributes:
       label: Feed Name
-      description: "Unique for this channel feed name in English. For example: `HD`, `East`, `French`, `+1`, etc. May include: `a-z`, `0-9`, `space`, `-`, `!`, `:`, `&`, `.`, `+`, `'`, `/`, `»`, `#`, `%`, `°`, `$`, `@`, `?`, `|`, `¡`"
+      description: 'Unique for this channel feed name in English. For example: `HD`, `East`, `French`, `+1`, etc. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
       placeholder: 'SD'
       value: 'SD'
     validations:
@@ -114,14 +123,14 @@ body:
     id: feed_alt_names
     attributes:
       label: Feed Alternative Names (optional)
-      description: List of alternative feed names separated by `;`. May contain any characters except `,` and `"`
-      placeholder: 'Este'
+      description: 'List of alternative feed names in English separated by `;`. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
+      placeholder: 'East'
 
   - type: input
     id: broadcast_area
     attributes:
       label: Broadcast Area
-      description: "List of codes describing the broadcasting area of the feed separated by `;`. Any combination of `r/<region_code>`, `c/<country_code>`, `s/<subdivision_code>`, `ct/<city_code>`. A full list of supported codes can be found here: [data/regions.csv](https://github.com/iptv-org/database/blob/master/data/regions.csv), [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv), [data/subdivisions.csv](https://github.com/iptv-org/database/blob/master/data/subdivisions.csv), [data/cities.csv](https://github.com/iptv-org/database/blob/master/data/cities.csv)"
+      description: 'List of codes describing the broadcasting area of the feed separated by `;`. Any combination of `r/<region_code>`, `c/<country_code>`, `s/<subdivision_code>`, `ct/<city_code>`. A full list of supported codes can be found here: [data/regions.csv](https://github.com/iptv-org/database/blob/master/data/regions.csv), [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv), [data/subdivisions.csv](https://github.com/iptv-org/database/blob/master/data/subdivisions.csv), [data/cities.csv](https://github.com/iptv-org/database/blob/master/data/cities.csv)'
       placeholder: 'c/CN'
     validations:
       required: true
@@ -175,7 +184,7 @@ body:
     id: logo_url
     attributes:
       label: Logo URL
-      description: "Logo URL. Supported formats: `PNG`, `JPEG`, `SVG`, `GIF`, `WebP`, `AVIF`, `APNG`. Only URLs with [HTTPS](https://ru.wikipedia.org/wiki/HTTPS) protocol are supported. The link should not be [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking)"
+      description: 'Logo URL. Supported formats: `PNG`, `JPEG`, `SVG`, `GIF`, `WebP`, `AVIF`, `APNG`. Only URLs with [HTTPS](https://ru.wikipedia.org/wiki/HTTPS) protocol are supported. The link should not be [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking)'
       placeholder: 'https://example.com/logo.png'
     validations:
       required: true
@@ -195,7 +204,7 @@ body:
     id: tags
     attributes:
       label: Logo Tags (optional)
-      description: "List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`"
+      description: 'List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`'
       placeholder: 'horizontal;white'
 
   - type: textarea

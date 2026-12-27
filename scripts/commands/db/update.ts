@@ -2,7 +2,7 @@ import { Channel, Feed, BlocklistRecord, Logo, City, Issue } from '../../models'
 import { Collection, Logger } from '@freearhey/core'
 import { ValidatorError } from '../../types/validator'
 import { Storage } from '@freearhey/storage-js'
-import { LOGS_DIR } from '../../constants'
+import { LOCALES_DIR, LOGS_DIR } from '../../constants'
 import {
   createChannelId,
   createFeedId,
@@ -12,13 +12,15 @@ import {
   saveData,
   data,
   cacheData,
-  resetData
+  resetData,
+  parseLocaleString
 } from '../../core'
 import { DataSet } from '../../core/dataSet'
 
 const processedIssues = new Collection<Issue>()
 const skippedIssues = new Collection<Issue>()
 const logger = new Logger({ level: 5 })
+const locales = new Map()
 
 class LogThread {
   issue: Issue
@@ -63,6 +65,9 @@ async function main() {
   logger.info('saving data...')
   await saveData()
 
+  logger.info('updating locales...')
+  await updateLocales()
+
   logger.info('saving logs...')
   saveLogs()
 
@@ -84,6 +89,20 @@ function saveLogs() {
   const logStorage = new Storage(LOGS_DIR)
   const output = processedIssues.map((issue: Issue) => `closes #${issue.number}`).join(', ')
   logStorage.save('update.log', output)
+}
+
+async function updateLocales() {
+  const localesStorage = new Storage(LOCALES_DIR)
+
+  for (const [filepath, newEntries] of locales) {
+    const existing = (await localesStorage.exists(filepath))
+      ? JSON.parse(await localesStorage.load(filepath))
+      : {}
+
+    const merged = { ...existing, ...newEntries }
+
+    await localesStorage.save(filepath, JSON.stringify(merged, null, 2) + '\n')
+  }
 }
 
 async function processIssues(issues: Collection<Issue>) {
@@ -250,6 +269,30 @@ async function addChannel(issue: Issue) {
   log.info(
     `Logo with channel "${newChannel.id}", feed "${newFeed.id}" and url "${newLogo.url}" added`
   )
+
+  const localizedNames = dataSet.getArray('localized_names') || []
+  for (const name of localizedNames) {
+    const parsed = parseLocaleString(name)
+    if (!parsed) {
+      log.error(`Invalid localized name format: "${name}"`)
+      return
+    }
+
+    const filepath = `${parsed.locale}/channels.json`
+    const fileData = locales.get(filepath) || {}
+    const nameKey = `${newChannel.id}/name`
+    const altNamesKey = `${newChannel.id}/alt_names`
+
+    if (!fileData[nameKey]) {
+      fileData[nameKey] = parsed.name
+    } else {
+      const altNames = (fileData[altNamesKey] as string[]) || []
+      altNames.push(parsed.name)
+      fileData[altNamesKey] = altNames
+    }
+
+    locales.set(filepath, fileData)
+  }
 
   processedIssues.add(issue)
 }

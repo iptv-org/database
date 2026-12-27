@@ -43,7 +43,8 @@ const fields: Field[] = [
   { key: 'city_name', label: 'City Name', type: 'string' },
   { key: 'city_code', label: 'City Code', type: 'string' },
   { key: 'wikidata_id', label: 'Wikidata ID', type: 'string' },
-  { key: 'in_use', label: 'In Use', type: 'boolean' }
+  { key: 'in_use', label: 'In Use', type: 'boolean' },
+  { key: 'localized_names', label: 'Localized Names', type: 'string[]' }
 ]
 
 export type DataType = string | string[] | number | boolean

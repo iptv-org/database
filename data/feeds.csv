@@ -3088,9 +3088,9 @@ Arroyo.us,SD,SD,,TRUE,ct/USPSD,America/Los_Angeles,eng,480i
 ArroyoGrandeChannel20.us,SD,SD,,TRUE,ct/USAG2,America/Los_Angeles,eng,480i
 ARROZTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 Arryadia.ma,HD,HD,,FALSE,c/MA,Africa/Casablanca,ara,720p
-Arryadia.ma,HDTNT,HD TNT,الأرظية,FALSE,c/MA,Africa/Casablanca,ara,1080p
+Arryadia.ma,HDTNT,HD TNT,,FALSE,c/MA,Africa/Casablanca,ara,1080p
 Arryadia.ma,SD,SD,,TRUE,c/MA,Africa/Casablanca,ara,576i
-Arryadia.ma,TNT,TNT,الأرظية,FALSE,c/MA,Africa/Casablanca,ara,576i
+Arryadia.ma,TNT,TNT,,FALSE,c/MA,Africa/Casablanca,ara,576i
 ArryadiaHD1.ma,HD,HD,,TRUE,c/MA,Africa/Casablanca,ara,1080p
 ArryadiaHD2.ma,HD,HD,,TRUE,c/MA,Africa/Casablanca,ara,1080p
 ArryadiaHD3.ma,HD,HD,,TRUE,c/MA,Africa/Casablanca,ara,1080p
@@ -5416,7 +5416,7 @@ Breinholts.se,DK,DK,,TRUE,c/DK,Europe/Copenhagen,eng;dan,720p
 BremertonKitsapAccessTelevision.us,SD,SD,,TRUE,ct/USPWT,America/Los_Angeles,eng,480i
 BrevardGovernmentAccessTV.us,SD,SD,,TRUE,s/US-FL,America/New_York,eng,480i
 BRFernsehen.de,Nord,Nord,,TRUE,s/DE-BY,Europe/Berlin,deu,1080p
-BRFernsehen.de,Sud,Sud,Süd,FALSE,s/DE-BY,Europe/Berlin,deu,1080p
+BRFernsehen.de,Sud,Sud,,FALSE,s/DE-BY,Europe/Berlin,deu,1080p
 BRFTV.be,SD,SD,,TRUE,c/BE,Europe/Brussels,deu,576i
 BrhanTV.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,amh,576i
 BrianTV.la,SD,SD,,TRUE,c/LA,Asia/Vientiane,vie,576i
@@ -8229,7 +8229,7 @@ ChannelOne.ru,Plus7,+7,,FALSE,c/RU,Europe/Moscow,rus,576i
 ChannelOne.ru,Plus8,+8,,FALSE,c/RU,Europe/Moscow,rus,576i
 ChannelOne.ru,Plus9,+9,,FALSE,c/RU,Europe/Moscow,rus,576i
 ChannelOne.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-ChannelOne.ru,Web,Web,Европа,FALSE,c/RU,Europe/Moscow,rus,1080p
+ChannelOne.ru,Web,Web,,FALSE,c/RU,Europe/Moscow,rus,1080p
 ChannelOne.us,SD,SD,,TRUE,c/US,America/New_York,fas,480i
 ChannelOneCIS.ru,SD,SD,,TRUE,r/CIS,Europe/Moscow,rus,576i
 ChannelOneEurasia.kz,SD,SD,,TRUE,c/KZ,Asia/Almaty,kaz;rus,576i
@@ -11728,7 +11728,7 @@ DiscoveryKids.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 DiscoveryKids.ec,SD,SD,,TRUE,c/EC,America/Guayaquil,spa,480i
 DiscoveryKids.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng;mal;hin;tam;tel,576i
 DiscoveryKids.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
-DiscoveryKidsLatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+DiscoveryKidsLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 DiscoveryKidsLatinAmerica.us,Chile,Chile,,FALSE,c/CL,America/Santiago,spa,480i
 DiscoveryKidsLatinAmerica.us,Colombia,Colombia,,FALSE,c/CO,America/Bogota,spa,480i
 DiscoveryKidsLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
@@ -11785,7 +11785,7 @@ DiscoveryTurbo.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
 DiscoveryTurbo.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 DiscoveryTurbo.us,HD,HD,,FALSE,c/US,America/New_York,eng,1080i
 DiscoveryTurbo.us,SD,SD,,TRUE,c/US,America/New_York,eng,576i
-DiscoveryTurboLatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+DiscoveryTurboLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 DiscoveryTurboLatinAmerica.us,Panregional,Panregional,,TRUE,r/HISPAM,America/New_York,spa,480i
 DiscoveryUltra.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 DiscoveryVelocity.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
@@ -13573,7 +13573,7 @@ EWTN.us,English,English,,TRUE,c/US,America/New_York,eng,480i
 EWTN.us,Europe,Europe,,FALSE,r/EUR,America/New_York,eng,480i
 EWTN.us,K14JSD,K14JS-D,,FALSE,ct/USCEZ,America/Denver,eng,480i
 EWTN.us,K16HYD,K16HY-D,,FALSE,ct/USMES,America/Chicago,eng,480i
-EWTN.us,LatinAmerica,Latin America,EWTN El Canal Católico,FALSE,r/LATAM,America/New_York,spa,480i
+EWTN.us,LatinAmerica,Latin America,,FALSE,r/LATAM,America/New_York,spa,480i
 EWTN.us,Spanish,Spanish,,FALSE,c/US,America/New_York,spa,480i
 EWTN.us,W08EMD,W08EM-D,,FALSE,ct/USWBE,America/New_York,eng,480i
 EWTN.us,WORODT,WORO-DT,,FALSE,c/PR,America/Puerto_Rico,spa,480i
@@ -14000,11 +14000,11 @@ FierroaFondoTV.us,SD,SD,,TRUE,c/US,America/New_York,spa,576i
 FiestaMax.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 FiestaTV.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,576i
 FIFAPlus.uk,English,English,Global,TRUE,c/UK;r/EUR;r/ASIA;r/OCE;r/AFR,Europe/London,eng,720p
-FIFAPlus.uk,French,French,Français,FALSE,c/FR;c/BE;c/CH,Europe/Paris,fra,576i
+FIFAPlus.uk,French,French,,FALSE,c/FR;c/BE;c/CH,Europe/Paris,fra,576i
 FIFAPlus.uk,German,German,,FALSE,c/AT;c/DE;c/CH,Europe/Berlin,deu,576i
-FIFAPlus.uk,HispanicAmerica,Hispanic America,Hispanoamérica,FALSE,c/AR;r/HISPAM,America/Argentina/Buenos_Aires,spa,720p
+FIFAPlus.uk,HispanicAmerica,Hispanic America,,FALSE,c/AR;r/HISPAM,America/Argentina/Buenos_Aires,spa,720p
 FIFAPlus.uk,Italy,Italy,,FALSE,c/IT;c/VA;c/SM,Europe/Rome,ita,576i
-FIFAPlus.uk,Portuguese,Portuguese,Brasil,FALSE,c/BR;c/PT,America/Sao_Paulo;Europe/Lisbon,por,720p
+FIFAPlus.uk,Portuguese,Portuguese,,FALSE,c/BR;c/PT,America/Sao_Paulo;Europe/Lisbon,por,720p
 FIFAPlus.uk,Spain,Spain,,FALSE,c/ES;r/EUR,Europe/Madrid,spa,576i
 FIFAPlus.uk,UnitedStates,United States,USA,FALSE,c/US;c/CA,America/New_York,eng,576i
 FIFAPlusWomen.uk,English,English,,TRUE,c/UK;r/EUR,Europe/London,eng,720p
@@ -14043,7 +14043,7 @@ Film4.uk,HD,HD,,FALSE,c/UK,Europe/London,eng,1080i
 Film4.uk,Plus1,+1,,FALSE,c/UK,Europe/London,eng,576i
 Film4.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 FilmAksion.al,SD,SD,,TRUE,c/AL,Europe/Tirane,sqi,576i
-FilmArts.ar,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+FilmArts.ar,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 FilmArts.ar,Panregional,Panregional,,TRUE,r/HISPAM,America/Argentina/Buenos_Aires,spa,480i
 FilmAutor.al,SD,SD,,TRUE,c/AL,Europe/Tirane,sqi,576i
 Filmax.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
@@ -14230,7 +14230,7 @@ FitiniTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 FITV.fk,SD,SD,,TRUE,c/FK,Atlantic/Stanley,eng,480i
 FiveSomaliTV.uk,SD,SD,,TRUE,c/UK,Europe/London,som,576i
 FixFoxi.de,LatinAmerica,Latin America,,FALSE,c/US,America/New_York,spa,576i
-FixFoxi.de,Poland,Poland,Polska;PL,FALSE,c/PL,Europe/Warsaw,pol,1080p
+FixFoxi.de,Poland,Poland,PL,FALSE,c/PL,Europe/Warsaw,pol,1080p
 FixFoxi.de,SD,SD,,TRUE,c/DE,Europe/Berlin,eng;ara;deu;bul,576i
 FIXTV.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 FIXTV.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
@@ -14892,7 +14892,7 @@ France2.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 France24.fr,Arabic,Arabic,,FALSE,r/ARAB;r/MAGHREB,Europe/Paris,ara,576i
 France24.fr,English,English,,FALSE,r/AMER;r/EMEA;r/APAC,Europe/Paris,eng,576i
 France24.fr,EnglishHD,English HD,,FALSE,r/AMER;r/EMEA;r/APAC,Europe/Paris,eng,1080i
-France24.fr,French,French,Français,TRUE,c/FR;c/PF;r/AFR;r/ASIA;r/AMER;r/EUR;r/OCE,Europe/Paris,fra,576i
+France24.fr,French,French,,TRUE,c/FR;c/PF;r/AFR;r/ASIA;r/AMER;r/EUR;r/OCE,Europe/Paris,fra,576i
 France24.fr,FrenchHD,French HD,,FALSE,c/FR,Europe/Paris,fra,1080i
 France24.fr,K31CTD,K31CT-D,,FALSE,ct/USCEZ,America/Denver,eng,480i
 France24.fr,KPJK,KPJK,,FALSE,ct/USSXF,America/Los_Angeles,eng,480i
@@ -14910,22 +14910,22 @@ France3.fr,Bretagne,Bretagne,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,CentreValdeLoire,Centre-Val de Loire,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,ChampagneArdenne,Champagne-Ardenne,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,CorseViaStella,Corse Via Stella,,FALSE,c/FR,Europe/Paris,fra,576i
-France3.fr,CotedAzur,Cote d'Azur,Côte d'Azur,FALSE,c/FR,Europe/Paris,fra,576i
-France3.fr,FrancheComte,Franche-Comte,Franche-Comté,FALSE,c/FR,Europe/Paris,fra,576i
+France3.fr,CotedAzur,Cote d'Azur,,FALSE,c/FR,Europe/Paris,fra,576i
+France3.fr,FrancheComte,Franche-Comte,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,HauteNormandie,Haute-Normandie,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,LanguedocRoussillon,Languedoc-Roussillon,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,Limousin,Limousin,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,Lorraine,Lorraine,,FALSE,c/FR,Europe/Paris,fra,576i
-France3.fr,MidiPyrenees,Midi-Pyrenees,Midi-Pyrénées,FALSE,c/FR,Europe/Paris,fra,576i
+France3.fr,MidiPyrenees,Midi-Pyrenees,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,National,National,,TRUE,c/FR,Europe/Paris,fra,576i
 France3.fr,NordPasdeCalais,Nord Pas-de-Calais,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,NouvelleAquitaineetNoA,Nouvelle-Aquitaine et NoA,,FALSE,c/FR,Europe/Paris,fra,576i
-France3.fr,ParisIledeFrance,Paris Ile-de-France,Paris Île-de-France,FALSE,c/FR,Europe/Paris,fra,1080i
+France3.fr,ParisIledeFrance,Paris Ile-de-France,,FALSE,c/FR,Europe/Paris,fra,1080i
 France3.fr,PaysdelaLoire,Pays de la Loire,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,Picardie,Picardie,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,PoitouCharentes,Poitou-Charentes,,FALSE,c/FR,Europe/Paris,fra,576i
 France3.fr,ProvenceAlpes,Provence-Alpes,,FALSE,c/FR,Europe/Paris,fra,576i
-France3.fr,RhoneAlpes,Rhone-Alpes,Rhône-Alpes,FALSE,c/FR,Europe/Paris,fra,576i
+France3.fr,RhoneAlpes,Rhone-Alpes,,FALSE,c/FR,Europe/Paris,fra,576i
 France4.fr,HD,HD,,FALSE,c/FR,Europe/Paris,fra,1080i
 France4.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,576i
 France5.fr,HD,HD,,FALSE,c/FR,Europe/Paris,fra,1080i
@@ -17298,7 +17298,7 @@ History2.pl,SD,SD,,TRUE,c/PL,Europe/Warsaw,eng,576i
 History2.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 History2.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 History2Asia.us,SD,SD,,TRUE,r/SEA,America/New_York,eng;tha;jpn,480i
-History2LatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+History2LatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 History2LatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 History2LatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/PE;c/BO;c/EC;c/DO;r/CENAMER,America/New_York,spa,480i
 History2LatinAmerica.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/Argentina/Buenos_Aires,spa,480i
@@ -19016,7 +19016,7 @@ IrvingSchoolsTelevision.us,SD,SD,,TRUE,ct/USIRT,America/New_York,eng,480i
 IsaacTV.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,eng,576i
 IsaiAruvi.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tam,576i
 IsangoTV.rw,SD,SD,,TRUE,c/RW,Africa/Kigali,kin,576i
-ISat.ar,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+ISat.ar,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 ISat.ar,Panregional,Panregional,,TRUE,c/MX;r/LATAM;r/CARIB,America/Argentina/Buenos_Aires,spa,480i
 ISat.ar,South,South,,FALSE,c/AR;c/PY;c/UY,America/Argentina/Buenos_Aires,spa,480i
 ISATV.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
@@ -20947,7 +20947,7 @@ L1.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 L1Max.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
 L1TV.nl,HD,HD,,FALSE,c/NL,Europe/Amsterdam,nld,1080i
 L1TV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
-La1.es,ComunitatValenciana,Comunitat Valenciana,Comunidad Valenciana,FALSE,s/ES-A;s/ES-CS;s/ES-V,Europe/Madrid,spa;cat,576i
+La1.es,ComunitatValenciana,Comunitat Valenciana,,FALSE,s/ES-A;s/ES-CS;s/ES-V,Europe/Madrid,spa;cat,576i
 La1.es,HEVC,HEVC,,FALSE,c/ES,Europe/Madrid,spa,1080p
 La1.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 La1.es,UHD,UHD,4K,FALSE,c/ES,Europe/Madrid,spa,2160p
@@ -22010,11 +22010,11 @@ LovePets.ca,US,US,,TRUE,c/US,America/New_York,eng,1080p
 LoveRevolutionTV.gh,SD,SD,,TRUE,c/GH,Africa/Accra,eng,576i
 Loversenykozvetites.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
 LoveTelevision.bz,SD,SD,,TRUE,c/BZ,America/Belize,eng,480i
-LoveThePlanet.es,DE,DE,DACH;German;Deutsch,FALSE,c/AT;c/CH;c/DE,Europe/Berlin,deu,1080p
+LoveThePlanet.es,DE,DE,DACH;German,FALSE,c/AT;c/CH;c/DE,Europe/Berlin,deu,1080p
 LoveThePlanet.es,EN,EN,English,TRUE,r/EUR;c/US,Europe/Madrid,eng,1080p
-LoveThePlanet.es,ES,ES,español;spanish,FALSE,c/ES,Europe/Madrid,spa,1080p
-LoveThePlanet.es,IT,IT,Italiano;Italy,FALSE,c/IT,Europe/Rome,ita,1080p
-LoveThePlanet.es,NeutralSpanish,Neutral Spanish,en Espanol;en Español,FALSE,c/US;r/HISPAM,America/Los_Angeles,spa,1080p
+LoveThePlanet.es,ES,ES,spanish,FALSE,c/ES,Europe/Madrid,spa,1080p
+LoveThePlanet.es,IT,IT,Italy,FALSE,c/IT,Europe/Rome,ita,1080p
+LoveThePlanet.es,NeutralSpanish,Neutral Spanish,,FALSE,c/US;r/HISPAM,America/Los_Angeles,spa,1080p
 LoveThyNeighbor.us,SD,SD,,TRUE,c/US,America/New_York,eng,1080p
 LovetoonsTV.ng,SD,SD,,TRUE,c/NG,Africa/Lagos,eng,576i
 LoveTV.jm,SD,SD,,TRUE,c/JM,America/Jamaica,eng,576i
@@ -24265,10 +24265,10 @@ MoviesonVerizon.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 MovieSphere.us,AU,AU,NZ,FALSE,c/AU;c/NZ,Australia/Sydney,eng,1080p
 MovieSphere.us,BR,BR,PT,FALSE,c/BR,America/Sao_Paulo,por,1080p
 MovieSphere.us,CA,CA,,FALSE,c/CA,America/Toronto,eng,1080p
-MovieSphere.us,DE,DE,Deutsch,FALSE,c/DE,Europe/Berlin,deu,1080p
-MovieSphere.us,ES,ES,español,FALSE,c/ES,Europe/Madrid,spa,1080p
-MovieSphere.us,FR,FR,Français,FALSE,c/FR,Europe/Paris,fra,1080p
-MovieSphere.us,MX,MX,español,FALSE,c/MX,America/Mexico_City,spa,1080p
+MovieSphere.us,DE,DE,,FALSE,c/DE,Europe/Berlin,deu,1080p
+MovieSphere.us,ES,ES,,FALSE,c/ES,Europe/Madrid,spa,1080p
+MovieSphere.us,FR,FR,,FALSE,c/FR,Europe/Paris,fra,1080p
+MovieSphere.us,MX,MX,,FALSE,c/MX,America/Mexico_City,spa,1080p
 MovieSphere.us,UK,UK,,FALSE,c/UK,Europe/London,eng,1080p
 MovieSphere.us,US,US,,TRUE,c/US,America/New_York,eng,1080p
 MovieSphereGold.us,K21DOD,K21DO-D,,FALSE,ct/USPSP,America/Los_Angeles,eng,480i
@@ -24378,8 +24378,8 @@ MpumalangaBroadcastingTVStation.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,576i
 MQTV.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 MQTV.id,SD,SD,,TRUE,s/ID-JB,Asia/Jakarta,ind,576i
 MrBeanAnimated.uk,English,English,,TRUE,c/UK;c/US;c/IN;c/AU;c/NZ;c/CA,Europe/London,eng,1080p
-MrBeanAnimated.uk,ES,ES,espanol;español,FALSE,c/ES,Europe/London,spa,1080p
-MrBeanAnimated.uk,FR,FR,Français,FALSE,c/FR,Europe/London,fra,1080p
+MrBeanAnimated.uk,ES,ES,,FALSE,c/ES,Europe/London,spa,1080p
+MrBeanAnimated.uk,FR,FR,,FALSE,c/FR,Europe/London,fra,1080p
 MrBeanAnimated.uk,IT,IT,Italian,FALSE,c/IT,Europe/London,ita,1080p
 MrBeanLiveAction.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,1080p
 MRCTV.cd,SD,SD,,TRUE,c/CD,Africa/Lubumbashi,fra,576i
@@ -25333,9 +25333,9 @@ NaturalTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,eng;fra,576i
 NaturaTVInternacional.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,480i
 NatureTime.ca,AU,AU,,FALSE,c/AU;c/NZ,America/Toronto,eng,1080p
 NatureTime.ca,BR,BR,,FALSE,c/BR,America/Toronto,por,1080p
-NatureTime.ca,ES,ES,espanol;español,FALSE,c/ES,Europe/London,spa,1080p
+NatureTime.ca,ES,ES,,FALSE,c/ES,Europe/London,spa,1080p
 NatureTime.ca,France,France,,FALSE,c/FR,Europe/Paris,fra,720p
-NatureTime.ca,LATAM,LATAM,espanol,FALSE,r/HISPAM,America/Toronto,spa,1080p
+NatureTime.ca,LATAM,LATAM,,FALSE,r/HISPAM,America/Toronto,spa,1080p
 NatureTime.ca,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 NatureTime.ca,UK,UK,,FALSE,c/UK,Europe/London,eng,1080p
 NatureTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
@@ -26139,10 +26139,10 @@ NewsNet.us,WBXZLD,WBXZ-LD,,FALSE,ct/USBUF,America/New_York,eng,480i
 NewsNet.us,WSWFLD,WSWF-LD,,FALSE,ct/USORL,America/New_York,eng,480i
 NewsNet.us,WYBNLD,WYBN-LD,,FALSE,ct/USS2K,America/New_York,eng,480i
 NewsNow.pt,SD,SD,,TRUE,c/PT,Europe/Lisbon,por,576i
-NewsoftheWorld.us,Arabic,Arabic,NOW العربية,FALSE,c/US;r/ARAB,America/New_York,ara,1080p
+NewsoftheWorld.us,Arabic,Arabic,,FALSE,c/US;r/ARAB,America/New_York,ara,1080p
 NewsoftheWorld.us,Global,Global,NOW Global,TRUE,r/WW,America/New_York,eng,1080p
 NewsoftheWorld.us,KGBYLD,KGBY-LD,,FALSE,ct/USPSP,America/Los_Angeles,eng,480i
-NewsoftheWorld.us,Spanish,Spanish,NOW Español,FALSE,c/US;r/HISPAM,America/New_York,spa,1080p
+NewsoftheWorld.us,Spanish,Spanish,,FALSE,c/US;r/HISPAM,America/New_York,spa,1080p
 NewsoftheWorld.us,USA,USA,NOW USA,FALSE,c/US,America/New_York,eng,1080p
 NewsOne.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
 newsONETV.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
@@ -26955,7 +26955,7 @@ nowGolf3.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,zho,576i
 nowInternational.hk,SD,SD,,TRUE,c/CN;c/TW;c/SG,Asia/Hong_Kong,zho,576i
 nowJelli.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,zho,576i
 NowMediaTelevision.us,HD,HD,,TRUE,r/WW,America/Chicago,eng,1080p
-NowMediaTelevision.us,Spanish,Spanish,En Español,FALSE,r/WW,America/Chicago,spa,1080p
+NowMediaTelevision.us,Spanish,Spanish,,FALSE,r/WW,America/Chicago,spa,1080p
 nowNews.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,zho,576i
 NOWRock.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 nowSports.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,zho,576i
@@ -27639,7 +27639,7 @@ OnePaschima.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ory,576i
 OnePH.ph,SD,SD,,TRUE,c/PH,Asia/Manila,fil,480i
 OnePiece.us,BR,BR,,FALSE,c/BR,America/Sao_Paulo,jap,720p
 OnePiece.us,CA,CA,,FALSE,c/CA,America/Toronto,jap,720p
-OnePiece.us,FR,FR,Français,FALSE,c/FR,Europe/Paris,fra,720p
+OnePiece.us,FR,FR,,FALSE,c/FR,Europe/Paris,fra,720p
 OnePiece.us,LatAm,LatAm,,FALSE,r/LATAM,America/Los_Angeles,jap;spa,720p
 OnePiece.us,SD,SD,,FALSE,c/US,America/New_York,eng,480i
 OnePiece.us,Spain,Spain,ES,FALSE,c/ES,Europe/Madrid,spa,720p
@@ -32118,9 +32118,9 @@ RedboxSpotlight.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 RedboxUnsolvedMysteries.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 RedBullBatalladelosGallos.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
 RedBullTV.at,AU,AU,,FALSE,r/OCE,Australia/Sydney,eng,1080p
-RedBullTV.at,BR,BR,Brazil;Portuguese;português,FALSE,c/BR,America/Sao_Paulo,por,1080p
-RedBullTV.at,DE,DE,DACH;German;Deutsch,FALSE,c/DE;c/AT;c/CH,Europe/Amsterdam,deu,1080p
-RedBullTV.at,ES,ES,LATAM;Spanish;espanol;español,FALSE,c/ES;r/LATAM,Europe/Madrid,spa,1080p
+RedBullTV.at,BR,BR,Brazil;Portuguese,FALSE,c/BR,America/Sao_Paulo,por,1080p
+RedBullTV.at,DE,DE,DACH;German,FALSE,c/DE;c/AT;c/CH,Europe/Amsterdam,deu,1080p
+RedBullTV.at,ES,ES,LATAM;Spanish,FALSE,c/ES;r/LATAM,Europe/Madrid,spa,1080p
 RedBullTV.at,EUMENA,EU/MENA,EMEA,TRUE,r/EU;r/MENA,Europe/Vienna,eng,1080p
 RedBullTV.at,SD,SD,,FALSE,r/AMER;r/EMEA;r/APAC,Europe/Vienna,eng;deu,576i
 RedBullTV.at,UK,UK,,FALSE,c/UK,Europe/London,eng,1080p
@@ -32549,7 +32549,7 @@ RewindTV.us,WXTVDT,WXTV-DT,,FALSE,ct/USPAT,America/New_York,eng,480i
 RewmiTV.sn,SD,SD,,TRUE,c/SN,Africa/Dakar,fra,576i
 Reyali.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
 ReydeSalem.us,SD,SD,,TRUE,c/US,America/New_York,eng;spa;por;ita,480i
-REYTVCanal39.ec,HD,HD,Rey TV Canal 39; Rey Television; SOMOS TU IMAGEN,TRUE,c/EC,America/Guayaquil,spa,720p
+REYTVCanal39.ec,HD,HD,,TRUE,c/EC,America/Guayaquil,spa,720p
 RFDTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 RFDTVCanada.ca,SD,SD,,TRUE,c/CA,America/Toronto,eng,480i
 RFH.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
@@ -32578,7 +32578,7 @@ RiauRayaTV.id,SD,SD,,TRUE,s/ID-RI,Asia/Jakarta,ind,576i
 RiauTV.id,SD,SD,,TRUE,s/ID-RI,Asia/Jakarta,ind,576i
 RiberaTV.es,SD,SD,,TRUE,s/ES-V,Europe/Madrid,spa;cat,576i
 RiberenaTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,480i
-RiC.de,Poland,Poland,Polska;PL,FALSE,c/PL,Europe/Warsaw,pol,1080p
+RiC.de,Poland,Poland,PL,FALSE,c/PL,Europe/Warsaw,pol,1080p
 RiC.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 RICH.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
 RiCInternational.de,SD,SD,,TRUE,c/DE,Europe/Berlin,eng;deu,576i
@@ -34773,7 +34773,7 @@ SiamChannel.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
 SIAR.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,eng,576i
 SiauliuTV.lt,SD,SD,,TRUE,c/LT,Europe/Vilnius,lit,576i
 SIBCTV.sb,SD,SD,,TRUE,c/SB,Pacific/Guadalcanal,eng,576i
-Sibir24.ru,KYA,KYA,Сибирь 24 (Красноярск),FALSE,s/RU-KYA,Asia/Krasnoyarsk,rus,576i
+Sibir24.ru,KYA,KYA,,FALSE,s/RU-KYA,Asia/Krasnoyarsk,rus,576i
 Sibir24.ru,NVS,NVS,,TRUE,s/RU-NVS,Asia/Novosibirsk,rus,576i
 SibukaMaisha.tz,SD,SD,,TRUE,c/TZ,Africa/Dar_es_Salaam,eng,576i
 SIC.pt,SD,SD,,TRUE,c/PT,Europe/Lisbon,por,576i
@@ -35793,7 +35793,7 @@ SonySportsTen2.in,HD,HD,,FALSE,c/IN,Asia/Kolkata,eng,1080i
 SonySportsTen2.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng,576i
 SonySportsTen3Hindi.in,HD,HD,,FALSE,c/IN,Asia/Kolkata,hin,1080i
 SonySportsTen3Hindi.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
-SonySportsTen4.in,Kannada,Kannada,ಕನ್ನಡ,FALSE,c/IN,Asia/Kolkata,kan,576i
+SonySportsTen4.in,Kannada,Kannada,,FALSE,c/IN,Asia/Kolkata,kan,576i
 SonySportsTen4.in,Tamil,Tamil,,TRUE,c/IN,Asia/Kolkata,tam,576i
 SonySportsTen4.in,Telugu,Telugu,,FALSE,c/IN,Asia/Kolkata,tel,576i
 SonySportsTen5.in,HD,HD,,FALSE,c/IN,Asia/Kolkata,eng;mal;ben,1080i
@@ -36378,7 +36378,7 @@ StarLife.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 StarLife.si,HD,HD,,FALSE,c/SI,Europe/Ljubljana,slv,576i
 StarLife.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
 StarLifeAfrica.in,SD,SD,,TRUE,r/AFR,Asia/Kolkata,hin,576i
-StarLifeLatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+StarLifeLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 StarLifeLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 StarLifeLatinAmerica.us,Panregional,Panregional,,TRUE,c/AR;c/CL;c/CO;c/EC;c/BO;c/PY;c/PE;c/UY;c/VE;r/CENAMER;r/CARIB,America/New_York,spa,480i
 StarliteTV.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,eng,576i
@@ -37065,7 +37065,7 @@ StudioPascoTV.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 StudioPlusTV.ec,HD,HD,,TRUE,c/EC,America/Guayaquil,spa,720p
 StudioRheden.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 StudioUniversalAfrica.us,SD,SD,,TRUE,r/AFR,America/New_York,eng,480i
-StudioUniversalLatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+StudioUniversalLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 StudioUniversalLatinAmerica.us,Chile,Chile,,FALSE,c/CL,America/Santiago,spa,480i
 StudioUniversalLatinAmerica.us,Colombia,Colombia,,FALSE,c/CO,America/Bogota,spa,480i
 StudioUniversalLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa;eng,480i
@@ -37480,20 +37480,20 @@ Svoboda.ru,SD,SD,,TRUE,r/WW,Europe/Moscow,rus,576i
 SvoyoTV.ru,SD,SD,,TRUE,s/RU-STA,Europe/Moscow,rus,576i
 SVPlus.sv,SD,SD,,TRUE,c/SV,America/El_Salvador,spa,576i
 SVT1.se,Dalarna,Dalarna,,FALSE,s/SE-W,Europe/Stockholm,swe,576i
-SVT1.se,Gavleborg,Gavleborg,Gävleborg,FALSE,s/SE-X,Europe/Stockholm,swe,576i
+SVT1.se,Gavleborg,Gavleborg,,FALSE,s/SE-X,Europe/Stockholm,swe,576i
 SVT1.se,HD,HD,,FALSE,c/SE,Europe/Stockholm,swe,1080i
-SVT1.se,Jamtland,Jamtland,Jönköping,FALSE,s/SE-Z,Europe/Stockholm,swe,576i
-SVT1.se,Jonkoping,Jonkoping,Jönköping,FALSE,s/SE-F,Europe/Stockholm,swe,576i
+SVT1.se,Jamtland,Jamtland,,FALSE,s/SE-Z,Europe/Stockholm,swe,576i
+SVT1.se,Jonkoping,Jonkoping,,FALSE,s/SE-F,Europe/Stockholm,swe,576i
 SVT1.se,Norrbotten,Norrbotten,,FALSE,s/SE-BD,Europe/Stockholm,swe,576i
-SVT1.se,Orebro,Orebro,Örebro,FALSE,s/SE-T,Europe/Stockholm,swe,576i
-SVT1.se,Ost,Ost,Öst,FALSE,s/SE-E,Europe/Stockholm,swe,576i
+SVT1.se,Orebro,Orebro,,FALSE,s/SE-T,Europe/Stockholm,swe,576i
+SVT1.se,Ost,Ost,,FALSE,s/SE-E,Europe/Stockholm,swe,576i
 SVT1.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
-SVT1.se,Skane,Skane,Skåne,FALSE,s/SE-M,Europe/Stockholm,swe,576i
-SVT1.se,Smaland,Smaland,Småland,FALSE,c/SE,Europe/Stockholm,swe,576i
-SVT1.se,Varmland,Varmland,Värmland,FALSE,s/SE-S,Europe/Stockholm,swe,576i
-SVT1.se,Vast,Vast,Väst,FALSE,c/SE,Europe/Stockholm,swe,576i
-SVT1.se,Vasterbotten,Vasterbotten,Västerbotten,FALSE,s/SE-AC,Europe/Stockholm,swe,576i
-SVT1.se,Vasternorrland,Vasternorrland,Västernorrland,FALSE,s/SE-Y,Europe/Stockholm,swe,576i
+SVT1.se,Skane,Skane,,FALSE,s/SE-M,Europe/Stockholm,swe,576i
+SVT1.se,Smaland,Smaland,,FALSE,c/SE,Europe/Stockholm,swe,576i
+SVT1.se,Varmland,Varmland,,FALSE,s/SE-S,Europe/Stockholm,swe,576i
+SVT1.se,Vast,Vast,,FALSE,c/SE,Europe/Stockholm,swe,576i
+SVT1.se,Vasterbotten,Vasterbotten,,FALSE,s/SE-AC,Europe/Stockholm,swe,576i
+SVT1.se,Vasternorrland,Vasternorrland,,FALSE,s/SE-Y,Europe/Stockholm,swe,576i
 SVT2.se,HD,HD,,FALSE,c/SE,Europe/Stockholm,swe,1080i
 SVT2.se,SD,SD,,TRUE,c/SE,Europe/Stockholm,swe,576i
 SVT24.se,HD,HD,,FALSE,c/SE,Europe/Stockholm,swe,1080i
@@ -39866,7 +39866,7 @@ TLC.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
 TLCAfrica.us,SD,SD,,TRUE,r/AFR,America/New_York,eng,480i
 TLCArabia.us,SD,SD,,TRUE,r/ARAB,America/New_York,eng,480i
 TLCBalkan.us,SD,SD,,TRUE,c/US,America/New_York,ces;bul;eng;hun;rus,480i
-TLCLatinAmerica.us,Brazil,Brazil,Brasil,FALSE,c/BR,America/Sao_Paulo,por,480i
+TLCLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 TLCLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 TLCLatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/CL;c/EC;c/BO;c/PE;r/CENAMER;c/VE,America/New_York,spa,480i
 TLCLatinAmerica.us,PanregionalHD,PanregionalHD,,FALSE,c/CO;c/CL;c/EC;c/PE,America/New_York,spa,1080i
@@ -40262,10 +40262,10 @@ TraceXmas.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 TradeTV.mn,SD,SD,,TRUE,c/MN,Asia/Ulaanbaatar,mon,576i
 TraditionalTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 TrailerParkBoysTheSwearNetShow.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-Trailers.es,DE,DE,Deutsch,FALSE,c/AT;c/DE;c/CH,Europe/Berlin,eng,1080p
+Trailers.es,DE,DE,,FALSE,c/AT;c/DE;c/CH,Europe/Berlin,eng,1080p
 Trailers.es,ES,ES,,TRUE,c/ES,Europe/Madrid,spa,1080p
-Trailers.es,FR,FR,Français,FALSE,c/FR,Europe/Paris,fra,1080p
-Trailers.es,IT,IT,Italiano,FALSE,c/IT,Europe/Rome,ita,1080p
+Trailers.es,FR,FR,,FALSE,c/FR,Europe/Paris,fra,1080p
+Trailers.es,IT,IT,,FALSE,c/IT,Europe/Rome,ita,1080p
 Trailers.es,UK,UK,EN,FALSE,r/NORD;c/UK;c/IE;c/PT,Europe/London,eng,1080p
 TrailersFromHell.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 TrakyaTurk.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
@@ -43251,7 +43251,7 @@ USANetwork.us,EastHD,East HD,,FALSE,c/US,America/New_York,eng,480i
 USANetwork.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
 USANetwork.us,WestHD,West HD,,FALSE,c/US,America/New_York,eng,480i
 USANetworkLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
-USANetworkLatinAmerica.us,Mexico,Mexico,México,FALSE,c/MX,America/Mexico_City,spa,480i
+USANetworkLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 USANetworkLatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/VE;c/EC;c/PE;c/BO;c/CL;c/AR;c/UY;c/PY;r/CENAMER;r/CARIB,America/New_York,spa,480i
 USATODAY.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 USATODAYSPORTS.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -44571,9 +44571,9 @@ WDRFernsehen.de,Bielefeld,Bielefeld,,FALSE,ct/DEBFE,Europe/Berlin,deu,576i
 WDRFernsehen.de,Bonn,Bonn,,FALSE,ct/DEBON,Europe/Berlin,deu,576i
 WDRFernsehen.de,Dortmund,Dortmund,,FALSE,ct/DEDTM,Europe/Berlin,deu,576i
 WDRFernsehen.de,Duisburg,Duisburg,,FALSE,ct/DEDUI,Europe/Berlin,deu,576i
-WDRFernsehen.de,Dusseldorf,Dusseldorf,Düsseldorf,FALSE,ct/DEDUS,Europe/Berlin,deu,576i
+WDRFernsehen.de,Dusseldorf,Dusseldorf,,FALSE,ct/DEDUS,Europe/Berlin,deu,576i
 WDRFernsehen.de,Essen,Essen,,FALSE,ct/DEESS,Europe/Berlin,deu,576i
-WDRFernsehen.de,Koln,Koln,Köln,TRUE,ct/DECGN,Europe/Berlin,deu,576i
+WDRFernsehen.de,Koln,Koln,,TRUE,ct/DECGN,Europe/Berlin,deu,576i
 WDRFernsehen.de,Munster,Munster,,FALSE,ct/DEMUN,Europe/Berlin,deu,576i
 WDRFernsehen.de,Siegen,Siegen,,FALSE,ct/DESGE,Europe/Berlin,deu,576i
 WDRFernsehen.de,Wuppertal,Wuppertal,,FALSE,ct/DEWUP,Europe/Berlin,deu,576i
@@ -46016,13 +46016,13 @@ ZLiving.us,National,National,,TRUE,c/US,America/New_York,eng,480i
 ZLiving.us,WHNELD,WHNE-LD,,FALSE,ct/USDET,America/Detroit,eng,480p
 ZMZ.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,eng,576i
 ZnanieTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
-ZNation.us,BR,BR,PT;Português,FALSE,c/BR,America/Sao_Paulo,por,1080p
-ZNation.us,DACH,DACH,DE;Deutsch,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,1080p
+ZNation.us,BR,BR,PT,FALSE,c/BR,America/Sao_Paulo,por,1080p
+ZNation.us,DACH,DACH,DE,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,1080p
 ZNation.us,EN,EN,,TRUE,r/WW,America/New_York,eng,1080p
-ZNation.us,enespanol,en espanol,español,FALSE,c/US,America/New_York,spa,1080p
-ZNation.us,ES,ES,espanol;español,FALSE,c/ES,Europe/Madrid,spa,1080p
-ZNation.us,FR,FR,Français,FALSE,c/FR,Europe/Paris,fra,1080p
-ZNation.us,LATAM,LATAM,espanol;español,FALSE,r/LATAM,America/Mexico_City,spa,1080p
+ZNation.us,enespanol,en espanol,,FALSE,c/US,America/New_York,spa,1080p
+ZNation.us,ES,ES,,FALSE,c/ES,Europe/Madrid,spa,1080p
+ZNation.us,FR,FR,,FALSE,c/FR,Europe/Paris,fra,1080p
+ZNation.us,LATAM,LATAM,,FALSE,r/LATAM,America/Mexico_City,spa,1080p
 ZNBCTV1.zm,SD,SD,,TRUE,c/ZM,Africa/Lusaka,eng,576i
 ZNBCTV2.zm,SD,SD,,TRUE,c/ZM,Africa/Lusaka,eng,576i
 ZNBCTV3.zm,SD,SD,,TRUE,c/ZM,Africa/Lusaka,eng,576i

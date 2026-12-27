@@ -11,23 +11,38 @@ beforeEach(() => {
 
 describe('db:update', () => {
   const ENV_VAR =
-    'cross-env DATA_DIR=tests/__data__/output/data LOGS_DIR=tests/__data__/output/logs'
+    'cross-env DATA_DIR=tests/__data__/output/data LOCALES_DIR=tests/__data__/output/locales LOGS_DIR=tests/__data__/output/logs'
 
   it('can update db with data from issues', () => {
     const cmd = `${ENV_VAR} npm run db:update`
     const stdout = execSync(cmd, { encoding: 'utf8' })
     if (process.env.DEBUG === 'true') console.log(cmd, stdout)
 
-    const files = glob.sync('tests/__data__/expected/db/update/data/*.csv').map(filepath => {
+    const dataFiles = glob.sync('tests/__data__/expected/db/update/data/*.csv').map(filepath => {
       const fileUrl = pathToFileURL(filepath).toString()
       const pathToRemove = pathToFileURL('tests/__data__/expected/db/update/data/').toString()
 
       return fileUrl.replace(pathToRemove, '')
     })
 
-    files.forEach(filepath => {
+    dataFiles.forEach(filepath => {
       expect(content(`tests/__data__/output/data/${filepath}`), filepath).toBe(
         content(`tests/__data__/expected/db/update/data/${filepath}`)
+      )
+    })
+
+    const localeFiles = glob
+      .sync('tests/__data__/expected/db/update/locales/**/*.json')
+      .map(filepath => {
+        const fileUrl = pathToFileURL(filepath).toString()
+        const pathToRemove = pathToFileURL('tests/__data__/expected/db/update/locales/').toString()
+
+        return fileUrl.replace(pathToRemove, '')
+      })
+
+    localeFiles.forEach(filepath => {
+      expect(content(`tests/__data__/output/locales/${filepath}`), filepath).toBe(
+        content(`tests/__data__/expected/db/update/locales/${filepath}`)
       )
     })
 

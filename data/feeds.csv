@@ -1710,6 +1710,7 @@ AKCTVPuppies.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 AKDCalcuttaNews.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben,576i
 AkhonKolkata.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben,576i
 AkhonKolkataPlus.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben,576i
+AKIBAANIME.de,HD,HD,,TRUE,c/DE;c/AT;c/CH,Europe/Berlin,deu;jpn,1080i
 AkiliKids.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng;swa,576i
 AkilliTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 AkitTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
@@ -2175,7 +2176,7 @@ AlyaumChannel.sy,SD,SD,,TRUE,c/SY,Asia/Damascus,ara,576i
 AlYaumTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 AlYawm.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 AlZahraTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,ara,576i
-AlZahraTVTurkic.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
+AlZahraTVTurkic.tr,SD,SD,,TRUE,c/TR;c/AZ;c/IR;c/DE;c/TM;c/UZ;c/KZ;c/KG,Europe/Istanbul,tur,576i
 AlzargaTV.sd,SD,SD,,TRUE,c/SD,Africa/Khartoum,ara,576i
 Am1020.ar,SD,SD,,TRUE,ct/ARUAQ,America/Argentina/San_Juan,spa,576i
 AmagaTelevision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
@@ -3946,6 +3947,7 @@ BaliTV.id,SD,SD,,TRUE,s/ID-BA,Asia/Makassar,ind,576i
 BaliUnitedTV.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 BalkanErotic.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,slv,576i
 BalkanikaTV.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
+BalkanMusicTV.bg,HD,HD,,TRUE,c/BG,Europe/Sofia,bul,720p
 BalkanMusicTV.mk,SD,SD,,TRUE,c/MK,Europe/Sofia,mkd,576i
 BalkanRadioSalzburg.at,SD,SD,,TRUE,c/AT;c/RS,Europe/Vienna,srp,576i
 BalkanTripTV.rs,HD,HD,,FALSE,c/SI,Europe/Belgrade,eng,1080i
@@ -9199,6 +9201,7 @@ CNNBusinessArabic.ae,HD,HD,,TRUE,c/AE,Asia/Dubai,ara,1080i
 CNNCheckoutChannel.us,SD,SD,,TRUE,ct/USATL,America/New_York,eng,480i
 CNNChile.cl,SD,SD,,TRUE,c/CL;c/US,America/Santiago,spa,480i
 CNNenEspanol.us,SD,SD,,TRUE,c/US;r/HISPAM,America/New_York,spa,480i
+CNNHeadlines.us,NewZealand,New Zealand,,FALSE,c/NZ,America/Toronto,eng,576i
 CNNHeadlines.us,SD,SD,,TRUE,c/US,America/New_York,eng,1080p
 CNNIndonesia.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 CNNInternational.us,AsiaPacific,Asia Pacific,,FALSE,r/APAC,Asia/Hong_Kong,eng;kor,576i
@@ -15917,6 +15920,7 @@ GospelMovieTV.br,SD,SD,,TRUE,c/BR,America/Sao_Paulo,por,480i
 GospelTruthTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 GospelTV.ao,SD,SD,,TRUE,c/AO,Africa/Luanda,por,576i
 GospelTV.et,SD,SD,,TRUE,c/ET,Africa/Addis_Ababa,amh,576i
+GospelTV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 GospelTVIndia.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,tel,576i
 GosreeVision.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
 GoTraveler.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -18226,11 +18230,10 @@ ImagineShowbiz.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 ImaiTV.lk,SD,SD,,TRUE,c/LK,Asia/Colombo,tam,576i
 ImamAliTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ImamAsrTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
-IMAMHUSSEINTV1.ir,HD,HD,,TRUE,c/IR,Asia/Tehran,fas,1080p
-ImamHusseinTV1.ir,SD,SD,,TRUE,c/IQ,Asia/Tehran,fas,576i
-ImamHusseinTV2.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
-ImamHusseinTV3.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,eng,576i
-ImamHusseinTV4.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,urd,576i
+IMAMHUSSEINTV1.ir,HD,HD,,TRUE,c/IR;c/AF;c/TJ;c/DE;c/NL;c/SE,Asia/Tehran,fas,1080p
+ImamHusseinTV2.iq,SD,SD,,TRUE,r/ARAB;c/DE;c/NL;c/SE,Asia/Baghdad,ara,576i
+ImamHusseinTV3.iq,SD,SD,,TRUE,c/UK;c/US;c/CA;c/DE;c/IT;c/AU;c/NZ,Asia/Baghdad,eng,576i
+ImamHusseinTV4.iq,SD,SD,,TRUE,c/PK;c/AF;c/IN,Asia/Baghdad,urd,576i
 ImamHusseinTV5.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,tur,576i
 ImamHusseinTV6.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,fas,576i
 ImaniTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
@@ -20550,7 +20553,8 @@ KotiTV.fi,SD,SD,,TRUE,c/FI,Europe/Helsinki,fin;swe,576i
 KOTV.ca,SD,SD,,TRUE,c/CA,America/Toronto,fra;eng,480i
 KoyebaTV.sr,SD,SD,,TRUE,c/SR,America/Paramaribo,nld;srn,576i
 KoyTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
-KozaTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
+KozaTV.tr,HD,HD,KOZA TV HD,TRUE,c/TR,Europe/Istanbul,tur,720p
+KozaTV.tr,SD,SD,,FALSE,c/TR,Europe/Istanbul,tur,576i
 KozoomTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra;eng,576i
 KPAS.us,SD,SD,,TRUE,ct/USPSD,America/Los_Angeles,eng,480i
 KPAXTV82.us,HD,HD,,TRUE,ct/USMSO,America/Denver,eng,720p
@@ -32218,6 +32222,7 @@ RedUno.bo,Sur,Sur,Sucre;Potosi;Tarija;Oruro,FALSE,c/BO,America/La_Paz,spa,576i
 RedVisionRadio.ar,SD,SD,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 RedVisionTelevision.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,576i
 REDxxx.si,SD,SD,,TRUE,c/SI,Europe/Ljubljana,eng,576i
+ReefAlyemen.ye,SD,SD,,TRUE,c/YE,Asia/Aden,ara,576i
 REEFTV.bz,SD,SD,,TRUE,c/BZ,America/Argentina/Jujuy,eng,480i
 ReefTV.vi,SD,SD,,TRUE,c/VI,America/St_Thomas,eng,480i
 ReelPXAction.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
@@ -39966,8 +39971,10 @@ TNTLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
 TNTLatinAmerica.us,Pacific,Pacific,,FALSE,c/CL;c/PE;c/EC;c/BO,America/New_York,spa,480i
 TNTLatinAmerica.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/New_York,spa,480i
 TNTMusic.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
+TNTNovelas.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
 TNTNovelas.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,576i
-TNTNovelas.us,Panregional,Panregional,,TRUE,c/AR,America/Argentina/Buenos_Aires,spa,576i
+TNTNovelas.us,Panregional,Panregional,,TRUE,r/HISPAM,America/Argentina/Buenos_Aires,spa,576i
+TNTNovelas.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/Argentina/Buenos_Aires,spa,576i
 TNTSeriesLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 TNTSeriesLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,eng;spa,480i
 TNTSeriesLatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/CL;c/PA;c/PE;c/EC;c/BO;c/VE;r/CENAMER;r/CARIB,America/New_York,spa,480i
@@ -45726,6 +45733,7 @@ ZagorodnayaZhizn.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 ZagorodnayaZhizn.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 Zagorodnyy.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 ZagorodnyyInt.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
+Zagros24.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,kur;ara;tur,576i
 ZagrosTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ZagrosTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,fas,576i
 ZAHRATV.dz,SD,SD,,TRUE,c/DZ,Africa/Algiers,ara,576i

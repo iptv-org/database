@@ -29,7 +29,7 @@ body:
     id: country
     attributes:
       label: Country
-      description: Country code where the city is located. A list of all supported countries and their codes can be found in [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv) 
+      description: Country code where the city is located. A list of all supported countries and their codes can be found in [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv)
       placeholder: 'CN'
 
   - type: input

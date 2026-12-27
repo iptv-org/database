@@ -29,7 +29,7 @@ body:
     id: logo_url
     attributes:
       label: Logo URL
-      description: "Logo URL. Supported formats: `PNG`, `JPEG`, `SVG`, `GIF`, `WebP`, `AVIF`, `APNG`. Only URLs with [HTTPS](https://ru.wikipedia.org/wiki/HTTPS) protocol are supported. The link should not be [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking)."
+      description: 'Logo URL. Supported formats: `PNG`, `JPEG`, `SVG`, `GIF`, `WebP`, `AVIF`, `APNG`. Only URLs with [HTTPS](https://ru.wikipedia.org/wiki/HTTPS) protocol are supported. The link should not be [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking).'
       placeholder: 'https://example.com/logo.png'
     validations:
       required: true
@@ -49,7 +49,7 @@ body:
     id: tags
     attributes:
       label: Tags (optional)
-      description: "List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`."
+      description: 'List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`.'
       placeholder: 'horizontal;white'
 
   - type: textarea

@@ -22,8 +22,8 @@ body:
     id: feed_name
     attributes:
       label: Feed Name
-      description: "Unique for this channel feed name in English. For example: `HD`, `East`, `French`, `+1`, etc. May include: `a-z`, `0-9`, `space`, `-`, `!`, `:`, `&`, `.`, `+`, `'`, `/`, `»`, `#`, `%`, `°`, `$`, `@`, `?`, `|`, `¡`"
-      placeholder: 'Mediterranee'
+      description: 'Name of the feed in English. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
+      placeholder: 'Mediterranean'
     validations:
       required: true
 
@@ -31,8 +31,8 @@ body:
     id: alt_name
     attributes:
       label: Alternative Names (optional)
-      description: List of alternative feed names separated by `;`. May contain any characters except `,` and `"`
-      placeholder: 'Méditerranée;Mediterranean'
+      description: 'List of alternative feed names in English separated by `;`. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
+      placeholder: 'South'
 
   - type: dropdown
     id: is_main
@@ -49,7 +49,7 @@ body:
     id: broadcast_area
     attributes:
       label: Broadcast Area
-      description: "List of codes describing the broadcasting area of the feed separated by `;`. Any combination of `r/<region_code>`, `c/<country_code>`, `s/<subdivision_code>`, `ct/<city_code>`. A full list of supported codes can be found here: [data/regions.csv](https://github.com/iptv-org/database/blob/master/data/regions.csv), [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv), [data/subdivisions.csv](https://github.com/iptv-org/database/blob/master/data/subdivisions.csv), [data/cities.csv](https://github.com/iptv-org/database/blob/master/data/cities.csv)"
+      description: 'List of codes describing the broadcasting area of the feed separated by `;`. Any combination of `r/<region_code>`, `c/<country_code>`, `s/<subdivision_code>`, `ct/<city_code>`. A full list of supported codes can be found here: [data/regions.csv](https://github.com/iptv-org/database/blob/master/data/regions.csv), [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv), [data/subdivisions.csv](https://github.com/iptv-org/database/blob/master/data/subdivisions.csv), [data/cities.csv](https://github.com/iptv-org/database/blob/master/data/cities.csv)'
       placeholder: 's/FR-IDF'
     validations:
       required: true
@@ -103,7 +103,7 @@ body:
     id: logo_url
     attributes:
       label: Logo URL (optional)
-      description: "Logo URL. Supported formats: `PNG`, `JPEG`, `SVG`, `GIF`, `WebP`, `AVIF`, `APNG`. Only URLs with [HTTPS](https://ru.wikipedia.org/wiki/HTTPS) protocol are supported. The link should not be [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking)"
+      description: 'Logo URL. Supported formats: `PNG`, `JPEG`, `SVG`, `GIF`, `WebP`, `AVIF`, `APNG`. Only URLs with [HTTPS](https://ru.wikipedia.org/wiki/HTTPS) protocol are supported. The link should not be [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking)'
       placeholder: 'https://example.com/logo.png'
 
   - type: dropdown
@@ -121,7 +121,7 @@ body:
     id: tags
     attributes:
       label: Logo Tags (optional)
-      description: "List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`."
+      description: 'List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`'
       placeholder: 'horizontal;white'
 
   - type: textarea

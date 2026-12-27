@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         Please specify exactly what should be changed. To delete an existing value without replacement use the `~` symbol. To edit `broadcast_area`, `languages`, `timezones` and `formats` use this [form](https://github.com/iptv-org/database/issues/new?assignees=&labels=feeds%3Aedit&projects=&template=05_feeds_edit.yml&title=Edit%3A+). To edit `logo` use this [form](https://github.com/iptv-org/database/issues/new?assignees=&labels=logos%3Aedit&projects=&template=08_logos_edit.yml&title=Edit%3A+).
-  
+
   - type: input
     id: id
     attributes:
@@ -22,15 +22,15 @@ body:
     id: name
     attributes:
       label: Channel Name
-      description: "Official channel name in English or call sign. May include: `a-z`, `0-9`, `space`, `-`, `!`, `:`, `&`, `.`, `+`, `'`, `/`, `»`, `#`, `%`, `°`, `$`, `@`, `?`, `|`, `¡`"
+      description: 'Official channel name in English. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
       placeholder: 'Anhui TV'
 
   - type: input
     id: alt_names
     attributes:
       label: Alternative Names
-      description: List of alternative channel names separated by `;`. May contain any characters except `,` and `"`
-      placeholder: '安徽卫视'
+      description: 'List of alternative channel names in English separated by `;`. May include: `a-z`, `A-Z`, `0-9`, `space`, and any symbols except `,` and `"`'
+      placeholder: 'AHTV;ATV'
 
   - type: input
     id: network
@@ -50,7 +50,7 @@ body:
     id: country
     attributes:
       label: Country
-      description: Country code from which the channel is transmitted. A list of all supported countries and their codes can be found in [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv) 
+      description: Country code from which the channel is transmitted. A list of all supported countries and their codes can be found in [data/countries.csv](https://github.com/iptv-org/database/blob/master/data/countries.csv)
       placeholder: 'CN'
 
   - type: input
@@ -73,14 +73,14 @@ body:
     id: launched
     attributes:
       label: Launched
-      description: Launch date of the channel (`YYYY-MM-DD`)   
+      description: Launch date of the channel (`YYYY-MM-DD`)
       placeholder: '2016-07-28'
 
   - type: input
     id: closed
     attributes:
       label: Closed
-      description: Date on which the channel closed (`YYYY-MM-DD`)   
+      description: Date on which the channel closed (`YYYY-MM-DD`)
       placeholder: '2020-05-31'
 
   - type: input

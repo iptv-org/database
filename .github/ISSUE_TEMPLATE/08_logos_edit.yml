@@ -59,7 +59,7 @@ body:
     id: tags
     attributes:
       label: Tags
-      description: "List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`"
+      description: 'List of keywords describing this version of the logo separated by `;`. May include: `a-z`, `0-9` and `-`'
       placeholder: 'horizontal;white'
 
   - type: input

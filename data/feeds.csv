@@ -2175,7 +2175,7 @@ AlyaumChannel.sy,SD,SD,,TRUE,c/SY,Asia/Damascus,ara,576i
 AlYaumTV.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 AlYawm.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 AlZahraTV.ir,SD,SD,,TRUE,c/IR,Asia/Tehran,ara,576i
-AlZahraTVTurkic.tr,SD,SD,,TRUE,c/TR;c/AZ;c/IR;c/DE;c/TM;c/UZ;c/KZ;c/KG,Europe/Istanbul,tur,576i
+AlZahraTVTurkish.tr,SD,SD,,TRUE,c/TR;c/AZ;c/IR;c/DE;c/TM;c/UZ;c/KZ;c/KG,Europe/Istanbul,tur,576i
 AlzargaTV.sd,SD,SD,,TRUE,c/SD,Africa/Khartoum,ara,576i
 Am1020.ar,SD,SD,,TRUE,ct/ARUAQ,America/Argentina/San_Juan,spa,576i
 AmagaTelevision.co,SD,SD,,TRUE,c/CO,America/Bogota,spa,480i
@@ -18217,10 +18217,10 @@ ImagineShowbiz.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 ImaiTV.lk,SD,SD,,TRUE,c/LK,Asia/Colombo,tam,576i
 ImamAliTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ImamAsrTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
-IMAMHUSSEINTV1.ir,HD,HD,,TRUE,c/IR;c/AF;c/TJ;c/DE;c/NL;c/SE,Asia/Tehran,fas,1080p
-ImamHusseinTV2.iq,SD,SD,,TRUE,r/ARAB;c/DE;c/NL;c/SE,Asia/Baghdad,ara,576i
-ImamHusseinTV3.iq,SD,SD,,TRUE,c/UK;c/US;c/CA;c/DE;c/IT;c/AU;c/NZ,Asia/Baghdad,eng,576i
-ImamHusseinTV4.iq,SD,SD,,TRUE,c/PK;c/AF;c/IN,Asia/Baghdad,urd,576i
+ImamHusseinTV1Farsi.ir,HD,HD,,TRUE,c/IR;c/AF;c/TJ;c/DE;c/NL;c/SE,Asia/Tehran,fas,1080p
+ImamHusseinTV2Arabic.iq,SD,SD,,TRUE,r/ARAB;c/DE;c/NL;c/SE,Asia/Baghdad,ara,576i
+ImamHusseinTV3English.iq,SD,SD,,TRUE,c/UK;c/US;c/CA;c/DE;c/IT;c/AU;c/NZ,Asia/Baghdad,eng,576i
+ImamHusseinTV4Urdu.iq,SD,SD,,TRUE,c/PK;c/AF;c/IN,Asia/Baghdad,urd,576i
 ImamHusseinTV5.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,tur,576i
 ImamHusseinTV6.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,fas,576i
 ImaniTV.ke,SD,SD,,TRUE,c/KE,Africa/Nairobi,eng,576i
@@ -19643,6 +19643,7 @@ JustforLaughs.us,UK,UK,,FALSE,c/UK,Europe/London,eng,576i
 JustforLaughsGags.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 JustForLaughsStandUp.ca,HD,HD,,TRUE,r/NORAM,America/Toronto,eng,1080p
 JustFun.th,SD,SD,,TRUE,c/TH,Asia/Bangkok,tha,576i
+JustGospelTV.za,SD,SD,,TRUE,c/ZA,Africa/Johannesburg,eng,720p
 JusticeCentralTV.us,SD,SD,,TRUE,c/US,America/Santiago,eng,480i
 JusticiaTV.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
 JusticiaTV.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,480i
@@ -24399,7 +24400,8 @@ MSGOLF1.de,HD,HD,,TRUE,c/DE,Europe/Berlin,deu,1080i
 MSGOLF2.de,HD,HD,,TRUE,c/DE,Europe/Berlin,deu,1080i
 MSGPlus.us,SD,SD,,TRUE,c/US,America/New_York,eng;spa,480i
 MSGPlus2.us,SD,SD,,TRUE,c/US,America/New_York,eng;spa,480i
-MSGWesternNewYork.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+MSGWesternNewYork.us,SabresHockey,Sabres Hockey,,TRUE,s/US-IA,America/New_York,eng,1080p
+MSGWesternNewYork.us,SD,SD,,FALSE,c/US,America/New_York,eng,480i
 MShopSignature.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 MShopSuperSale.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 MSignMedia.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,mal,576i
@@ -27214,6 +27216,7 @@ NuartTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 NUBARPlusPlus.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,kur,576i
 NUBARtv.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 Nublevision.cl,SD,SD,,TRUE,c/CL,America/Santiago,spa,480i
+NuceTV.sy,SD,SD,,TRUE,c/SY,Asia/Damascus,kmr,1080p
 NuChannel.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 NuclearBlast.de,SD,SD,,TRUE,c/DE,Europe/Berlin,eng;deu,576i
 NudgeSportsChannel.ph,HD,HD,,TRUE,c/PH,Asia/Manila,eng;tgl,1080p
@@ -28930,7 +28933,6 @@ PBS.us,WZME,WZME,,FALSE,ct/USBDR,America/New_York,eng,480i
 PBSAmerica.uk,Freeview,Freeview,,FALSE,c/UK,Europe/London,eng,576i
 PBSAmerica.uk,SD,SD,,TRUE,c/UK;c/IE;c/CH;c/AU;c/NZ,America/Toronto,eng,576i
 PBSAntiquesRoadshow.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
-PBSKID.us,SD,SD,,TRUE,ct/USDLH,America/Chicago,eng,480i
 PBSKids.us,K43DUD,K43DU-D,,FALSE,ct/USBTM,America/Denver,eng,480i
 PBSKids.us,K43LWD,K43LW-D,,FALSE,ct/USPRC,America/Phoenix,eng,480i
 PBSKids.us,K47KID,K47KI-D,,FALSE,ct/USDUC,America/Chicago,eng,480i

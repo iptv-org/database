@@ -3679,7 +3679,7 @@ AXN.jp,SD,SD,,TRUE,c/JP,Asia/Singapore,jpn,480i
 AXN.kr,SD,SD,,TRUE,c/KR,Asia/Singapore,kor,480i
 AXN.pt,SD,SD,,TRUE,c/PT,Europe/Lisbon,por,576i
 AXNAdria.us,SD,SD,,TRUE,c/BA;c/HR;c/MK;c/ME;c/RS;c/SI,America/New_York,eng,480i
-AXNAsia.sg,HongKong,Hong Kong,,FALSE,c/HK,Asia/Singapore,zho,576i
+AXNAsia.sg,HongKong,Hong Kong,,FALSE,c/HK,Asia/Hong_Kong,zho,576i
 AXNAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Jakarta,ind,576i
 AXNAsia.sg,Malaysia,Malaysia,,FALSE,c/MY,Asia/Singapore,mal,576i
 AXNAsia.sg,Mongolia,Mongolia,,FALSE,c/MN,Asia/Ulaanbaatar,mon;eng,576i
@@ -3687,8 +3687,8 @@ AXNAsia.sg,Pacific,Pacific,,FALSE,c/AU;c/NZ;c/TV,America/New_York,eng,480i
 AXNAsia.sg,Philippines,Philippines,,FALSE,c/PH,Asia/Singapore,fil,480i
 AXNAsia.sg,Singapore,Singapore,,TRUE,c/SG,Asia/Singapore,eng,576i
 AXNAsia.sg,Taiwan,Taiwan,,FALSE,c/TW,Asia/Singapore,cmn,480i
-AXNAsia.sg,Thailand,Thailand,,FALSE,c/TH,Asia/Singapore,tha,576i
-AXNAsia.sg,Vietnam,Vietnam,,FALSE,c/VN,Asia/Singapore,vie,576i
+AXNAsia.sg,Thailand,Thailand,,FALSE,c/TH,Asia/Bangkok,tha,576i
+AXNAsia.sg,Vietnam,Vietnam,,FALSE,c/VN,Asia/Ho_Chi_Minh,vie,576i
 AXNBeyond.sg,SD,SD,,TRUE,r/ASIA,Asia/Singapore,eng,576i
 AXNBlack.de,HD,HD,,FALSE,c/DE;c/AT;c/CH,Europe/Berlin,deu,1080i
 AXNBlack.de,SD,SD,,TRUE,c/DE;c/AT;c/CH,Europe/Berlin,deu,576i
@@ -7254,10 +7254,10 @@ CartoonNetworkAfrica.uk,SD,SD,,TRUE,r/AFR,Europe/London,eng,576i
 CartoonNetworkArabic.ae,HD,HD,,FALSE,r/MENA,Asia/Dubai,ara,1080i
 CartoonNetworkArabic.ae,SD,SD,,TRUE,r/MENA,Asia/Dubai,ara,576i
 CartoonNetworkAsia.sg,HD,HD,,FALSE,r/SEA,Asia/Singapore,eng,1080i
-CartoonNetworkAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Singapore,ind;eng,1080i
+CartoonNetworkAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Jakarta,ind;eng,1080i
 CartoonNetworkAsia.sg,SD,SD,,TRUE,r/SEA,Asia/Singapore,eng,576i
-CartoonNetworkAsia.sg,Thailand,Thailand,,FALSE,c/TH,Asia/Singapore,tha;eng,1080i
-CartoonNetworkAsia.sg,Vietnam,Vietnam,,FALSE,c/VN,Asia/Singapore,vie;eng,1080i
+CartoonNetworkAsia.sg,Thailand,Thailand,,FALSE,c/TH,Asia/Bangkok,tha;eng,1080i
+CartoonNetworkAsia.sg,Vietnam,Vietnam,,FALSE,c/VN,Asia/Ho_Chi_Minh,vie;eng,1080i
 CartoonNetworkCEE.uk,Bulgary,Bulgary,,FALSE,c/BG,America/Toronto,bul,576i
 CartoonNetworkCEE.uk,CzechRepublic,Czech Republic,,FALSE,c/CZ,America/Toronto,ces,576i
 CartoonNetworkCEE.uk,Denmark,Denmark,,FALSE,c/DK,America/Toronto,dan,576i
@@ -9191,6 +9191,7 @@ CNNChile.cl,SD,SD,,TRUE,c/CL;c/US,America/Santiago,spa,480i
 CNNenEspanol.us,SD,SD,,TRUE,c/US;r/HISPAM,America/New_York,spa,480i
 CNNHeadlines.us,NewZealand,New Zealand,,FALSE,c/NZ,America/Toronto,eng,576i
 CNNHeadlines.us,SD,SD,,TRUE,c/US,America/New_York,eng,1080p
+CNNHeadlinesInternational.us,SD,SD,,TRUE,c/US,America/New_York,eng,1080p
 CNNIndonesia.id,SD,SD,,TRUE,c/ID,Asia/Jakarta,ind,576i
 CNNInternational.us,AsiaPacific,Asia Pacific,,FALSE,r/APAC,Asia/Hong_Kong,eng;kor,576i
 CNNInternational.us,Europe,Europe,,TRUE,r/EU,Europe/London,eng,576i
@@ -16767,7 +16768,7 @@ HBOAsia.sg,HD,HD,,FALSE,r/SEA,Asia/Singapore,eng,1080i
 HBOAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Jakarta,ind;eng,576i
 HBOAsia.sg,SD,SD,,FALSE,r/SEA,Asia/Singapore,eng,576i
 HBOAsia.sg,Taiwan,Taiwan,,FALSE,c/TW,Asia/Taipei,eng;cmn,1080i
-HBOAsia.sg,Vietnam,Vietnam,,TRUE,c/VN,Asia/Jakarta,eng;vie,1080i
+HBOAsia.sg,Vietnam,Vietnam,,TRUE,c/VN,Asia/Ho_Chi_Minh,eng;vie,1080i
 HBOCentralEurope.hu,HD,HD,,FALSE,r/CEE,Europe/Budapest,eng,1080i
 HBOCentralEurope.hu,SD,SD,,TRUE,r/CEE,Europe/Budapest,eng,576i
 HBOComedy.us,East,East,,TRUE,c/US,America/New_York,eng,480i
@@ -18218,7 +18219,7 @@ ImaiTV.lk,SD,SD,,TRUE,c/LK,Asia/Colombo,tam,576i
 ImamAliTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ImamAsrTV.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,ara,576i
 ImamHusseinTV1Farsi.ir,HD,HD,,TRUE,c/IR;c/AF;c/TJ;c/DE;c/NL;c/SE,Asia/Tehran,fas,1080p
-ImamHusseinTV2Arabic.iq,SD,SD,,TRUE,r/ARAB;c/DE;c/NL;c/SE,Asia/Baghdad,ara,576i
+ImamHusseinTV2Arabic.iq,SD,SD,,TRUE,r/ARAB;c/AE;c/BH;c/DJ;c/DZ;c/EG;c/IQ;c/JO;c/KM;c/KW;c/LB;c/LY;c/MA;c/MR;c/OM;c/PS;c/QA;c/SA;c/SD;c/SO;c/SY;c/TN;c/YE;c/DE;c/NL;c/SE,Asia/Baghdad,ara,576i
 ImamHusseinTV3English.iq,SD,SD,,TRUE,c/UK;c/US;c/CA;c/DE;c/IT;c/AU;c/NZ,Asia/Baghdad,eng,576i
 ImamHusseinTV4Urdu.iq,SD,SD,,TRUE,c/PK;c/AF;c/IN,Asia/Baghdad,urd,576i
 ImamHusseinTV5.iq,SD,SD,,TRUE,c/IQ,Asia/Baghdad,tur,576i
@@ -20783,6 +20784,7 @@ KTVArabe.kw,SD,SD,,TRUE,c/KW,Asia/Kuwait,ara,576i
 KTVB72.us,HD,HD,,TRUE,ct/USBOI,America/Boise,eng,720p
 KTVBangla.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,ben;sat,576i
 KTVChannel8.gy,SD,SD,,TRUE,c/GY,America/Guyana,eng,576i
+KTVEnglish.de,SD,SD,,TRUE,c/DE,Europe/Berlin,eng,576i
 KTVEthraa.kw,SD,SD,,TRUE,c/KW,Asia/Kuwait,ara,576i
 KTVGlobal.uk,SD,SD,,TRUE,c/UK,Europe/London,eng,576i
 KTVGuyane.gf,SD,SD,,TRUE,c/GF,America/Cayenne,fra,480i
@@ -22497,6 +22499,7 @@ MarlaVision.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,576i
 MarmitonTV.fr,SD,SD,,TRUE,c/FR,Europe/Paris,fra,1080p
 MarneuliTV.ge,SD,SD,,TRUE,c/GE,Asia/Tbilisi,kat,576i
 MaronasEntertainment.uy,SD,SD,,TRUE,c/UY,America/Montevideo,spa,576i
+MarosvasarhelyiRadioRomania.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,hun;eng,576p
 MaroussiotikaTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
 MarqueeSportsNetwork.us,HD,HD,,FALSE,c/US,America/Chicago,eng,1080i
 MarqueeSportsNetwork.us,SD,SD,,TRUE,c/US,America/Chicago,eng,480i
@@ -26443,7 +26446,7 @@ Nickelodeon.us,WestHD,West HD,,FALSE,c/US,America/Los_Angeles,eng,1080p
 NickelodeonAfrica.za,SD,SD,,TRUE,r/SSA,Africa/Johannesburg,eng,576i
 NickelodeonArabia.ae,SD,SD,,TRUE,r/MENA,Europe/Madrid,ara;eng,576i
 NickelodeonAsia.sg,HD,HD,,FALSE,r/SEA,Asia/Singapore,eng,1080p
-NickelodeonAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Singapore,ind;eng,576i
+NickelodeonAsia.sg,Indonesia,Indonesia,,FALSE,c/ID,Asia/Jakarta,ind;eng,576i
 NickelodeonAsia.sg,SD,SD,,TRUE,r/SEA,Asia/Singapore,eng,576i
 NickelodeonAustria.at,HD,HD,,FALSE,c/AT,Europe/Berlin,deu;eng,1080i
 NickelodeonAustria.at,SD,SD,,TRUE,c/AT,Europe/Berlin,deu;eng,576i
@@ -39946,6 +39949,7 @@ TNT.ru,Plus7,+7,,FALSE,c/RU,Europe/Moscow,rus,576i
 TNT.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 TNT.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
 TNT.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa;por,480i
+TNT.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
 TNT4.ru,HD,HD,,FALSE,c/RU,Europe/Moscow,rus,1080i
 TNT4.ru,Plus2,+2,,FALSE,c/RU,Europe/Moscow,rus,576i
 TNT4.ru,Plus4,+4,,FALSE,c/RU,Europe/Moscow,rus,576i
@@ -39961,7 +39965,7 @@ TNTInternational.ru,SD,SD,,FALSE,c/BY;c/LV;c/US,Europe/Moscow,rus,576i
 TNTKidsTV.ba,SD,SD,,TRUE,c/BA,Europe/Sarajevo,bos,576i
 TNTLatinAmerica.us,Argentina,Argentina,,FALSE,c/AR,America/Argentina/Buenos_Aires,spa,576i
 TNTLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
-TNTLatinAmerica.us,Center,Center,,TRUE,c/PA;c/VE;r/CARIB,America/New_York,spa,480i
+TNTLatinAmerica.us,CentralAmerica,Central America,,TRUE,c/GT;c/SV;c/CR;c/NI;c/HN;c/PA,America/New_York,spa,480i
 TNTLatinAmerica.us,Chile,Chile,,FALSE,c/CL,America/Santiago,spa;eng,480i
 TNTLatinAmerica.us,Colombia,Colombia,,FALSE,c/CO,America/Bogota,eng;spa,480i
 TNTLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,spa,480i
@@ -39969,9 +39973,9 @@ TNTLatinAmerica.us,Pacific,Pacific,,FALSE,c/CL;c/PE;c/EC;c/BO,America/New_York,s
 TNTLatinAmerica.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/New_York,spa,480i
 TNTMusic.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 TNTNovelas.mx,SD,SD,,TRUE,c/MX,America/Mexico_City,spa,576i
-TNTNovelas.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,576i
-TNTNovelas.us,Panregional,Panregional,,TRUE,r/HISPAM,America/Argentina/Buenos_Aires,spa,576i
-TNTNovelas.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/Argentina/Buenos_Aires,spa,576i
+TNTNovelasLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,576i
+TNTNovelasLatinAmerica.us,Panregional,Panregional,,TRUE,r/HISPAM,America/Argentina/Buenos_Aires,spa,576i
+TNTNovelasLatinAmerica.us,South,South,,FALSE,c/AR;c/PY;c/UY,America/Argentina/Buenos_Aires,spa,576i
 TNTSeriesLatinAmerica.us,Brazil,Brazil,,FALSE,c/BR,America/Sao_Paulo,por,480i
 TNTSeriesLatinAmerica.us,Mexico,Mexico,,FALSE,c/MX,America/Mexico_City,eng;spa,480i
 TNTSeriesLatinAmerica.us,Panregional,Panregional,,TRUE,c/CO;c/CL;c/PA;c/PE;c/EC;c/BO;c/VE;r/CENAMER;r/CARIB,America/New_York,spa,480i

@@ -35,6 +35,7 @@ async function main() {
   const dataSet = parseIssueBody(body)
   if (labels.includes('channels:add')) validateAddChannelRequest(dataSet)
   if (labels.includes('channels:edit')) validateEditChannelRequest(dataSet)
+  if (labels.includes('channels:translate')) validateTranslateChannelRequest(dataSet)
   if (labels.includes('channels:remove')) validateRemoveChannelRequest(dataSet)
   if (labels.includes('feeds:add')) validateAddFeedRequest(dataSet)
   if (labels.includes('feeds:edit')) validateEditFeedRequest(dataSet)
@@ -49,6 +50,68 @@ async function main() {
   if (labels.includes('blocklist:remove')) validateRemoveBlocklistRecordRequest(dataSet)
 
   done()
+}
+
+function validateTranslateChannelRequest(dataSet: DataSet) {
+  const localeCode = dataSet.getString('locale_code')
+  if (!localeCode) {
+    errors.push('The request is missing the "Locale Code"')
+    done()
+  }
+
+  const channelId = dataSet.getString('channel_id')
+  if (!channelId) {
+    errors.push('The request is missing the "Channel ID"')
+    done()
+  }
+
+  if (dataSet.missing(['channel_name', 'alt_names', 'network', 'owners'])) {
+    errors.push('The request does not contain any changes')
+    done()
+  }
+
+  if (localeCode) {
+    errors = errors.concat(dataSet.validate('locale_code', ['noCommas', 'noDoubleQuotes']))
+    const foundLocale = data.localesKeyByCode
+      ? data.localesKeyByCode.get(localeCode)
+      : data.locales?.first((locale: any) => locale.code === localeCode)
+    if (!foundLocale) {
+      errors.push(`There is no locale with the code "${localeCode}" in the database`)
+    }
+  }
+
+  if (channelId) {
+    const foundChannel = data.channelsKeyById.get(channelId)
+    if (!foundChannel) {
+      errors.push(`There is no channel with the ID "${channelId}" in the database`)
+    }
+  }
+
+  const channelName = dataSet.getString('channel_name')
+  if (channelName) {
+    errors = errors.concat(
+      dataSet.validate('channel_name', ['noCommas', 'noDoubleQuotes', 'noSpacedHyphen'])
+    )
+  }
+
+  if (dataSet.has('alt_names')) {
+    errors = errors.concat(dataSet.validate('alt_names', ['noCommas', 'noDoubleQuotes']))
+
+    const altNames = dataSet.getArray('alt_names') || []
+    altNames.forEach(altName => {
+      if (altName.trim() === channelName) {
+        errors.push('The alternative name cannot be the same as the "Channel Name"')
+      }
+    })
+  }
+
+  if (dataSet.has('network')) {
+    errors = errors.concat(dataSet.validate('network', ['noCommas', 'noDoubleQuotes']))
+  }
+
+  if (dataSet.has('owners')) {
+    errors = errors.concat(dataSet.validate('owners', ['noCommas', 'noDoubleQuotes']))
+  }
 }
 
 function validateRemoveBlocklistRecordRequest(dataSet: DataSet) {

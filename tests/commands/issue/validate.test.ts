@@ -94,6 +94,23 @@ describe('issue:validate', () => {
     }
   })
 
+  it('can handle channels:translate request', () => {
+    const body = issues.find(issue => issue.number === 27099)?.body
+    const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,channels:translate"`
+
+    if (process.env.DEBUG === 'true') console.log(cmd)
+    try {
+      const stdout = execSync(cmd, { encoding: 'utf8' })
+      if (process.env.DEBUG === 'true') console.log(stdout)
+      process.exit(0)
+    } catch (error) {
+      if (process.env.DEBUG === 'true') console.log(error)
+      expect(content('tests/__data__/output/logs/errors.txt')).toBe(
+        content('tests/__data__/expected/issue/validate/logs/channels_translate.txt')
+      )
+    }
+  })
+
   it('can handle channels:remove request', () => {
     const body = issues.find(issue => issue.number === 31771)?.body
     const cmd = `${ENV_VAR} npm run issue:validate --- --body="${body}" --labels="approved,channels:remove"`

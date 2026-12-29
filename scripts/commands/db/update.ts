@@ -116,6 +116,9 @@ async function processIssues(issues: Collection<Issue>) {
       case issue.labels.includes('channels:edit'):
         await editChannel(issue)
         break
+      case issue.labels.includes('channels:translate'):
+        await translateChannel(issue)
+        break
       case issue.labels.includes('channels:remove'):
         await removeChannel(issue)
         break
@@ -154,6 +157,61 @@ async function processIssues(issues: Collection<Issue>) {
         break
     }
   }
+}
+
+async function translateChannel(issue: Issue) {
+  const log = createThread(issue, 'channels/translate')
+  log.start()
+
+  const dataSet: DataSet = issue.dataSet
+
+  const localeCode = dataSet.getString('locale_code')
+  const channelId = dataSet.getString('channel_id')
+
+  if (!localeCode || !channelId) {
+    log.error('The request contains incomplete data')
+    skippedIssues.add(issue)
+    return
+  }
+
+  const found: Channel = data.channels.first((channel: Channel) => channel.id === channelId)
+  if (!found) {
+    log.error(`Channel with id "${channelId}" does not exist`)
+    skippedIssues.add(issue)
+    return
+  }
+
+  const name = dataSet.getString('channel_name')
+  const altNames = dataSet.getArray('alt_names')
+  const network = dataSet.getString('network')
+  const owners = dataSet.getArray('owners')
+
+  if (!name && !altNames && !network && !owners) {
+    log.error('No translation fields provided')
+    skippedIssues.add(issue)
+    return
+  }
+
+  const filepath = `${localeCode}/channels.json`
+  const fileData = locales.get(filepath) || {}
+
+  if (name) {
+    fileData[`${channelId}/name`] = name
+  }
+  if (altNames && altNames.length > 0) {
+    fileData[`${channelId}/alt_names`] = altNames
+  }
+  if (network) {
+    fileData[`${channelId}/network`] = network
+  }
+  if (owners && owners.length > 0) {
+    fileData[`${channelId}/owners`] = owners
+  }
+
+  locales.set(filepath, fileData)
+  log.info(`Translation for channel "${channelId}" in locale "${localeCode}" added`)
+
+  processedIssues.add(issue)
 }
 
 async function addChannel(issue: Issue) {

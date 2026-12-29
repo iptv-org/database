@@ -1,0 +1,62 @@
+name: '🌐 channels/translate'
+description: Request to add a channel translation into the database
+title: 'Add: '
+labels: ['channels:translate']
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please fill out the issue form as much as you can so we could efficiently process your request
+
+  - type: input
+    id: locale_code
+    attributes:
+      label: Locale Code (required)
+      description: The locale for which this translation is intended. A list of all supported locales and their codes can be found in [data/locales.csv](https://github.com/iptv-org/database/blob/master/data/locales.csv)
+      placeholder: 'zh-Hans'
+    validations:
+      required: true
+
+  - type: input
+    id: id
+    attributes:
+      label: Channel ID (required)
+      description: The ID of the channel that should be translated
+      placeholder: 'AnhuiTV.cn'
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Channel Name
+      description: 'Official channel name in selected locale. May include any characters except `,` and `"`'
+      placeholder: '安徽卫视'
+
+  - type: input
+    id: alt_names
+    attributes:
+      label: Alternative Names
+      description: 'List of alternative channel names in selected locale separated by `;`. May include any characters except `,` and `"`'
+      placeholder: '安徽广播电视台卫星频道'
+
+  - type: input
+    id: network
+    attributes:
+      label: Network
+      description: Network in selected locale of which this channel is a part. May contain any characters except `,` and `"`
+      placeholder: '安徽'
+
+  - type: input
+    id: owners
+    attributes:
+      label: Owners
+      description: List of channel owners in selected locale separated by `;`. May contain any characters except `,` and `"`
+      placeholder: '安徽广播电视台'
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: 'Any additional information that will help us process your request more quickly'

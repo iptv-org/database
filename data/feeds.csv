@@ -22085,7 +22085,6 @@ LuzhouSciTechEducationChannel.cn,SD,SD,,TRUE,c/CN,Asia/Shanghai,zho,576i
 LuzNacienteTV.cr,SD,SD,,TRUE,c/CR,America/La_Paz,spa,480i
 LuzTV.mz,SD,SD,,TRUE,c/MZ,Africa/Maputo,por,576i
 LuzTVInternacional.ve,SD,SD,,TRUE,c/VE,America/Caracas,spa,480i
-LVM.do,SD,SD,,TRUE,c/DO,America/Santo_Domingo,spa,480i
 LVPRadioTV.ni,SD,SD,,TRUE,c/NI,America/Managua,spa,576i
 LWDTV.us,SD,SD,,TRUE,ct/USLCW,America/Chicago,eng,480i
 LychnosTV.gr,SD,SD,,TRUE,c/GR,Europe/Athens,ell,576i
@@ -33257,6 +33256,9 @@ RTVDrenthe.nl,HD,HD,,FALSE,c/NL,Europe/Amsterdam,nld,1080i
 RTVDrenthe.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 RTVDukagjini.xk,SD,SD,,TRUE,c/XK,Europe/Belgrade,sqi,576i
 RTVECC.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
+RTVECocina.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+RTVELaModerna.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+RTVELaPromesa.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 RTVELaRevuelta.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 RTVElDiario.pe,SD,SD,,TRUE,c/PE,America/Lima,spa,576i
 RTVElVendrell.es,SD,SD,,TRUE,s/ES-T,Europe/Madrid,cat,576i
@@ -33264,6 +33266,8 @@ RTVEPlayevent1.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 RTVEPlayevent2.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 RTVEPlayevent3.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
 RTVEPlayevent4.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+RTVESaberyGanar.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,576i
+RTVESomosCine.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa,480p
 RTVEume.es,SD,SD,,TRUE,c/ES,Europe/Madrid,spa;glg,576i
 RTVFocusTV.nl,SD,SD,,TRUE,c/NL,Europe/Amsterdam,nld,576i
 RTVFontana.xk,SD,SD,,TRUE,c/XK,Europe/Belgrade,sqi,576i
@@ -36612,6 +36616,14 @@ StarzInBlack.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
 StarzInBlack.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
 StarzKidsFamily.us,East,East,,TRUE,c/US,America/New_York,eng;spa,480i
 StarzKidsFamily.us,West,West,,FALSE,c/US,America/Los_Angeles,eng;spa,480i
+StarzplayAction.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
+StarzplayComedy.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
+StarzplayCricket.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
+StarzplayMovies.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
+StarzplaySeries.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,eng,576i
+StarzplaySports1.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
+StarzplaySports2.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
+StarzplaySports3.ae,SD,SD,,TRUE,c/AE,Asia/Dubai,ara,576i
 STATV.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 STB.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 STB.ua,HD,HD,,FALSE,c/UA,Europe/Kyiv,ukr,1080i
@@ -39411,6 +39423,7 @@ TheMillers.se,FI,FI,,FALSE,c/FI,Europe/Helsinki,eng;fin,720p
 TheMillers.se,NO,NO,,FALSE,c/NO,Europe/Oslo,eng;nor,720p
 TheMillers.se,SE,SE,,TRUE,c/SE,Europe/Stockholm,eng;swe,720p
 TheMontereyChannel.us,SD,SD,,TRUE,ct/USMY3,America/Los_Angeles,eng;spa,480i
+TheMorningShowTV.mt,TheMorningShowmtSD,TheMorningShow.mt@SD,,TRUE,c/MT,Europe/Malta,mlt,1080p
 TheMovie.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 TheMovieChannel.us,East,East,,TRUE,c/US,America/New_York,eng,480i
 TheMovieChannel.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
@@ -43357,6 +43370,7 @@ VaticanNewsFrancais.va,SD,SD,,TRUE,c/VA,Europe/Rome,fra,576i
 VaticanNewsItaliano.va,SD,SD,,TRUE,c/VA,Europe/Rome,ita,576i
 VaticanNewsPortugues.va,SD,SD,,TRUE,c/VA,Europe/Rome,por,576i
 VatiLao.la,SD,SD,,TRUE,c/LA,Asia/Vientiane,lao,576i
+VatraTV.ro,SD,SD,,TRUE,c/RO,Europe/Bucharest,ron,576i
 Vavoom.rs,SD,SD,,TRUE,c/RS,Europe/Belgrade,srp,576i
 VavTV.tr,SD,SD,,TRUE,c/TR,Europe/Istanbul,tur,576i
 Vayasemanita.us,Spain,Spain,,TRUE,c/ES,Europe/Madrid,spa,576i
@@ -45865,8 +45879,8 @@ Zelig.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 ZemedTV.us,SD,SD,,TRUE,c/US;c/ET,Africa/Addis_Ababa,eng;amh,576i
 ZemgalesTV.lv,SD,SD,,TRUE,c/LV,Europe/Riga,lav,576i
 Zenebutik.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
-zenith.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra;eng,1080p
 ZenLIFEbyStingray.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080p
+zenth.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra;eng,1080p
 ZeopTV.re,HD,HD,,TRUE,c/RE,Indian/Reunion,fra,720p
 ZeriTV.xk,SD,SD,,TRUE,c/XK,Europe/Belgrade,sqi,576i
 ZerounoTVMusic.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -45913,6 +45927,7 @@ ZiggoSport4.nl,HD,HD,,TRUE,c/NL,Europe/Amsterdam,nld,1080i
 ZiggoSport5.nl,HD,HD,,TRUE,c/NL,Europe/Amsterdam,nld,1080i
 ZiggoSport6.nl,HD,HD,,TRUE,c/NL,Europe/Amsterdam,nld,1080i
 ZiggoSportExtra.nl,HD,HD,,TRUE,c/NL,Europe/Amsterdam,nld,1080i
+ZikaTV.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra,720p
 ZIKPROMOTV.cm,SD,SD,,TRUE,c/CM,Africa/Douala,fra,576i
 ZillarBartaNews.in,HD,HD,,TRUE,c/IN,Asia/Kolkata,ben,720p
 ZILTV.re,SD,SD,,TRUE,c/RE,Indian/Reunion,fra,576i

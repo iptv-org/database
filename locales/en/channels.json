@@ -6721,9 +6721,12 @@
   "AngelsBroadcastTelevision.us/name": "Angels Broadcast Television",
   "AngelsBroadcastTelevision.us/alt_names": [
     "ABTV",
-    "Angels TV"
+    "Angels TV",
+    "Angels.TV"
   ],
-  "AngelsBroadcastTelevision.us/owners": [],
+  "AngelsBroadcastTelevision.us/owners": [
+    "Los Angeles Angels"
+  ],
   "AngelTV.gh/name": "Angel TV",
   "AngelTV.gh/alt_names": [],
   "AngelTV.gh/owners": [],
@@ -31067,6 +31070,14 @@
   "DetroitChannel68.us/name": "Detroit Channel 68",
   "DetroitChannel68.us/alt_names": [],
   "DetroitChannel68.us/owners": [],
+  "DetroitSportsNet.us/name": "Detroit SportsNet",
+  "DetroitSportsNet.us/alt_names": [
+    "DSN",
+    "Detroit Sports Network"
+  ],
+  "DetroitSportsNet.us/owners": [
+    "Ilitch Sports + Entertainment"
+  ],
   "DetseneshowmedChristianFuhlendorff.se/name": "Det sene show med Christian Fuhlendorff",
   "DetseneshowmedChristianFuhlendorff.se/alt_names": [],
   "DetseneshowmedChristianFuhlendorff.se/network": "Pluto TV",
@@ -39010,7 +39021,10 @@
   "FanDuelRacing.us/owners": [],
   "FanDuelSportsNetwork.us/name": "FanDuel Sports Network",
   "FanDuelSportsNetwork.us/alt_names": [],
-  "FanDuelSportsNetwork.us/owners": [],
+  "FanDuelSportsNetwork.us/network": "FanDuel Sports Network",
+  "FanDuelSportsNetwork.us/owners": [
+    "Main Street Sports Group"
+  ],
   "FanDuelSportsNetworkDetroit.us/name": "FanDuel Sports Network Detroit",
   "FanDuelSportsNetworkDetroit.us/alt_names": [
     "Bally Sports Detroit",
@@ -92611,6 +92625,13 @@
   "RangarangTV.ir/name": "Rangarang TV",
   "RangarangTV.ir/alt_names": [],
   "RangarangTV.ir/owners": [],
+  "RangersSportsNetwork.us/name": "Rangers Sports Network",
+  "RangersSportsNetwork.us/alt_names": [
+    "RSN"
+  ],
+  "RangersSportsNetwork.us/owners": [
+    "Rangers Sports Media & Entertainment Company"
+  ],
   "RangiriSriLankaTV.lk/name": "Rangiri Sri Lanka TV",
   "RangiriSriLankaTV.lk/alt_names": [],
   "RangiriSriLankaTV.lk/owners": [],

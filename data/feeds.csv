@@ -4895,6 +4895,7 @@ BlackNewsChannel.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BlackPix.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BlackSeaTV.ua,SD,SD,,TRUE,c/UA,Europe/Kyiv,ukr;rus,576i
 BlackStarNetwork.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
+BlackStreamTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 BlackThrowbacks.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 BlackVisionTV.us,K17JID,K17JI-D,,FALSE,ct/USFAT,America/Los_Angeles,eng,720p
 BlackVisionTV.us,K31GLD,K31GL-D,,FALSE,ct/USDOT,America/New_York,eng,480i
@@ -5536,7 +5537,6 @@ BST.ru,SD,SD,,TRUE,s/RU-BA,Europe/Moscow,rus,576i
 BSTBS.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 BSTBS4K.jp,SD,SD,,TRUE,c/JP,Asia/Tokyo,jpn,480i
 BSTV.bg,SD,SD,,TRUE,c/BG,Europe/Sofia,bul,576i
-BSTV.ci,SD,SD,,TRUE,c/CI,Africa/Abidjan,fra,576i
 BSTV.hk,SD,SD,,TRUE,c/HK,Asia/Hong_Kong,zho;yue,576i
 BSTV.in,SD,SD,,TRUE,c/IN,Asia/Kolkata,hin,576i
 BSTV.pk,SD,SD,,TRUE,c/PK,Asia/Karachi,urd,576i
@@ -18372,6 +18372,7 @@ INSP.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 InspectorGadget.us,Germany,Germany,,TRUE,c/DE,Europe/Berlin,deu,576i
 InspectorGadget.us,UK,UK,,FALSE,c/UK,Europe/London,eng,576i
 Inspira.ee,SD,SD,,TRUE,c/EE,Europe/Tallinn,est,576i
+Inspiranime.us,HD,HD,,TRUE,r/WW,America/Indiana/Indianapolis,spa;jpn,720p
 Inspirasi.my,SD,SD,,TRUE,c/MY,Asia/Kuala_Lumpur,msa,576i
 InspirationTV.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 InspiraTV.id,SD,SD,,TRUE,s/ID-JB,Asia/Jakarta,ind,576i
@@ -19699,6 +19700,7 @@ KabbalahforthePeopleIsrael.il,SD,SD,,TRUE,c/IL,Asia/Jerusalem,heb,576i
 KabbalaTV.ru,SD,SD,,TRUE,c/RU,Europe/Moscow,rus,576i
 KABCDT1247News.us,HD,HD,,TRUE,c/US,America/Los_Angeles,eng,1080p
 kabeleins.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
+kabeleinsADFilme.de,HD,HD,,TRUE,c/DE,Europe/Berlin,deu,720p
 kabeleinsAustria.at,HD,HD,,FALSE,c/AT,Europe/Vienna,deu,1080i
 kabeleinsAustria.at,SD,SD,,TRUE,c/AT,Europe/Vienna,deu,576i
 kabeleinsClassics.de,HD,HD,,FALSE,c/DE,Europe/Berlin,deu,1080i
@@ -22687,6 +22689,7 @@ MBCLoud.sa,SD,SD,,TRUE,c/SA,Asia/Riyadh,eng,576i
 MBCM.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 MBCMasr.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 MBCMasr2.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
+MBCMasrComedy.eg,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 MBCMasrDrama.sa,SD,SD,,TRUE,c/EG,Africa/Cairo,ara,576i
 MBCMasrUSA.us,SD,SD,,TRUE,c/US,America/New_York,ara,480i
 MBCMax.sa,SD,SD,,TRUE,r/ARAB;r/MAGHREB,Asia/Dubai,ara;eng,576i
@@ -31768,6 +31771,7 @@ RainbowSquad.us,SD,SD,,TRUE,c/US,America/New_York,eng,480i
 RainbowTV.mw,SD,SD,,TRUE,c/MW,Africa/Blantyre,eng,576i
 RaiNews24.it,HD,HD,,FALSE,c/IT,Europe/Rome,ita,1080i
 RaiNews24.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
+RAINPORT.us,HD,HD,,TRUE,r/WW,Europe/London,eng,720p
 RaiPremium.it,HD,HD,,FALSE,c/IT,Europe/Rome,ita,1080i
 RaiPremium.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 RaiRadio2Visual.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
@@ -33024,6 +33028,7 @@ RTE2.ie,Plus1,+1,,FALSE,c/IE,Europe/Dublin,eng;gle,576i
 RTE2.ie,SD,SD,,TRUE,c/IE,Europe/Dublin,eng;gle,576i
 RTECTropicana.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
 RTEE.cd,SD,SD,,TRUE,c/CD,Africa/Kinshasa,fra,576i
+RTEISL.ie,SD,SD,,TRUE,c/IE,Europe/Dublin,eng;gae,576p
 RTEjr.ie,SD,SD,,TRUE,c/IE,Europe/Dublin,eng,576i
 RTEKA.cd,SD,SD,,TRUE,c/CD,Africa/Lubumbashi,fra;lin,576i
 RTelevision.do,HD,HD,,TRUE,c/DO,America/Santo_Domingo,spa,720p
@@ -33855,6 +33860,7 @@ SastraFilm.kh,SD,SD,,TRUE,c/KH,Asia/Phnom_Penh,cam,576i
 SASTV.gt,SD,SD,,TRUE,c/GT,America/Guatemala,spa,480i
 SAT1.de,HD,HD,,FALSE,c/DE,Europe/Berlin,deu,1080i
 SAT1.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
+Sat1ADFilme.de,SD,SD,,TRUE,c/DE,Europe/Berlin,deu,576i
 SAT1Austria.at,HD,HD,,FALSE,c/AT,Europe/Vienna,deu,1080i
 SAT1Austria.at,SD,SD,,TRUE,c/AT,Europe/Vienna,deu,576i
 SAT1emotions.de,HD,HD,,FALSE,c/DE,Europe/Berlin,deu,1080i
@@ -39487,7 +39493,7 @@ TheMillers.se,FI,FI,,FALSE,c/FI,Europe/Helsinki,eng;fin,720p
 TheMillers.se,NO,NO,,FALSE,c/NO,Europe/Oslo,eng;nor,720p
 TheMillers.se,SE,SE,,TRUE,c/SE,Europe/Stockholm,eng;swe,720p
 TheMontereyChannel.us,SD,SD,,TRUE,ct/USMY3,America/Los_Angeles,eng;spa,480i
-TheMorningShowTV.mt,TheMorningShowmtSD,TheMorningShow.mt@SD,,TRUE,c/MT,Europe/Malta,mlt,1080p
+TheMorningShowTV.mt,SD,SD,,TRUE,c/MT,Europe/Malta,mlt,1080p
 TheMovie.kr,SD,SD,,TRUE,c/KR,Asia/Seoul,kor,480i
 TheMovieChannel.us,East,East,,TRUE,c/US,America/New_York,eng,480i
 TheMovieChannel.us,West,West,,FALSE,c/US,America/Los_Angeles,eng,480i
@@ -45946,8 +45952,8 @@ Zelig.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
 ZemedTV.us,SD,SD,,TRUE,c/US;c/ET,Africa/Addis_Ababa,eng;amh,576i
 ZemgalesTV.lv,SD,SD,,TRUE,c/LV,Europe/Riga,lav,576i
 Zenebutik.hu,SD,SD,,TRUE,c/HU,Europe/Budapest,hun,576i
+Zenith.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra;eng,1080p
 ZenLIFEbyStingray.ca,HD,HD,,TRUE,c/CA,America/Toronto,eng,1080p
-zenth.fr,HD,HD,,TRUE,c/FR,Europe/Paris,fra;eng,1080p
 ZeopTV.re,HD,HD,,TRUE,c/RE,Indian/Reunion,fra,720p
 ZeriTV.xk,SD,SD,,TRUE,c/XK,Europe/Belgrade,sqi,576i
 ZerounoTVMusic.it,SD,SD,,TRUE,c/IT,Europe/Rome,ita,576i
